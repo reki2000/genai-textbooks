@@ -1,0 +1,49 @@
+## 参考文献
+
+[^1]: C. E. Shannon, "Communication in the Presence of Noise", [Proceedings of the IRE, vol. 37, no. 1, pp. 10–21, 1949](https://ieeexplore.ieee.org/document/1697831). 標本化定理を通信路の文脈で定式化した原論文.
+
+[^2]: [Wikipedia『G.711』](https://en.wikipedia.org/wiki/G.711), 2026年7月10日参照. 8kHz標本化・8ビットで64kbpsの電話音声符号化の標準.
+
+[^3]: [Wikipedia『Compact Disc Digital Audio』](https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio), 2026年7月10日参照. 44.1kHz・16ビットの標本化と、CIRCによる誤り訂正.
+
+[^4]: [Wikipedia『IEEE 802.11ac』](https://en.wikipedia.org/wiki/IEEE_802.11ac), 2026年7月10日参照. 256QAMの採用.
+
+[^5]: [Wikipedia『Wi-Fi 6』](https://en.wikipedia.org/wiki/Wi-Fi_6), 2026年7月10日参照. 1024QAMの採用.
+
+[^6]: [Bell System Technical Journal『A Mathematical Theory of Communication』（C. E. Shannon, 1948）](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf), 2026年7月10日参照. 雑音のある通信路の容量と、容量に迫る符号の存在を示した原論文.
+
+[^7]: C. Berrou, A. Glavieux, P. Thitimajshima, "Near Shannon Limit Error-Correcting Coding and Decoding: Turbo-Codes (1)", [Proc. IEEE International Conference on Communications (ICC '93), Geneva, pp. 1064–1070, 1993](https://ieeexplore.ieee.org/document/397441). ターボ符号の初出.
+
+[^8]: R. G. Gallager, "Low-Density Parity-Check Codes", [IRE Transactions on Information Theory, vol. 8, no. 1, pp. 21–28, 1962](https://ieeexplore.ieee.org/document/1057683). LDPC符号の原論文.
+
+[^9]: [arXiv『Channel polarization: A method for constructing capacity-achieving codes for symmetric binary-input memoryless channels』（E. Arıkan, 2008）](https://arxiv.org/abs/0807.3917), 2026年7月10日参照. ポーラ符号の原論文.
+
+[^10]: [Wikipedia『Polar code (coding theory)』](https://en.wikipedia.org/wiki/Polar_code_%28coding_theory%29), 2026年7月10日参照. 5G NRの制御チャネルでの採用.
+
+[^11]: [Wikipedia『5G NR』](https://en.wikipedia.org/wiki/5G_NR), 2026年7月10日参照. サブキャリア間隔15〜120kHzの可変化（ニューメロロジー）.
+
+[^12]: [Wikipedia『IEEE 802.11n』](https://en.wikipedia.org/wiki/IEEE_802.11n), 2026年7月10日参照. 民生機器でMIMOを普及させた無線LAN規格.
+
+[^13]: [一般社団法人 電気通信事業者協会『JAPANローミング™（非常時事業者間ローミング）について』](https://www.tca.or.jp/information/japan-roaming.html), 2026年9月24日参照. 国内の携帯電話4事業者が2026年4月1日に始めた非常時の事業者間ローミング。フルローミング方式ではデータ通信が最大300kbpsに制限される。本文の星環通信の臨時受け入れは架空の設定.
+
+[^14]: [Wikipedia『Advanced Mobile Phone System』](https://en.wikipedia.org/wiki/Advanced_Mobile_Phone_System), 2026年7月10日参照. 1通話あたり30kHzのFDMA.
+
+[^15]: [Wikipedia『GSM』](https://en.wikipedia.org/wiki/GSM), 2026年7月10日参照. 200kHzの搬送波を8タイムスロットに分けるTDMA.
+
+[^16]: [Wikipedia『CdmaOne』](https://en.wikipedia.org/wiki/CdmaOne), 2026年7月10日参照. IS-95の高速な送信電力制御.
+
+[^17]: [Wikipedia『LTE (telecommunication)』](https://en.wikipedia.org/wiki/LTE_%28telecommunication%29), 2026年7月10日参照. 下りにOFDMA、12サブキャリアを単位とするリソースブロック.
+
+[^18]: [Wikipedia『History of mobile phones』](https://en.wikipedia.org/wiki/History_of_mobile_phones), 2026年7月10日参照. セル方式の構想（1947年、ベル研究所）と1979年のNTTによる商用化.
+
+[^19]: [NTTドコモ『令和6年能登半島地震に伴う「船上基地局」運用の実施について』](https://www.docomo.ne.jp/info/news_release/detail/20240106_00_m.html), 2026年9月24日参照. 2024年1月6日、NTTドコモとKDDIが海底ケーブル敷設船「きずな」に両社の基地局設備を載せ、輪島市町野町の沿岸で共同運用した.
+
+[^20]: [Wikipedia『Freedom of Mobile Multimedia Access』](https://en.wikipedia.org/wiki/Freedom_of_Mobile_Multimedia_Access), 2026年7月10日参照. 2001年に始まったNTTドコモのW-CDMAによる3Gサービス.
+
+[^21]: [Wikipedia『Evolution-Data Optimized』](https://en.wikipedia.org/wiki/Evolution-Data_Optimized), 2026年7月10日参照. クアルコムによるUMB開発の中止（2008年）.
+
+[^22]: [Wikipedia『Geostationary orbit』](https://en.wikipedia.org/wiki/Geostationary_orbit), 2026年7月10日参照. 静止軌道の高度約35,786km.
+
+[^23]: [Wikipedia『Starlink』](https://en.wikipedia.org/wiki/Starlink), 2026年7月10日参照. 高度約550kmの低軌道衛星群と、Ku帯・Ka帯の使い分け.
+
+[^24]: [Wikipedia『Iridium satellite constellation』](https://en.wikipedia.org/wiki/Iridium_satellite_constellation), 2026年7月10日参照. 66機の低軌道衛星による1990年代の全球通信と、運営会社の経営破綻.

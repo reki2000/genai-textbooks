@@ -1,0 +1,13 @@
+## 参考文献
+
+[^1]: D. J. Griffiths, *Introduction to Electrodynamics*, Cambridge University Press. 静電場、電位、磁場、電磁誘導、マクスウェル方程式、電磁波を一貫したベクトル解析で扱う標準的教科書。
+
+[^2]: Edward M. Purcell and David J. Morin, *Electricity and Magnetism*, Cambridge University Press. 電気と磁気の関係を特殊相対論の観点も含めて説明する。
+
+[^3]: Richard P. Feynman, Robert B. Leighton, and Matthew Sands, *The Feynman Lectures on Physics, Vol. II*, Addison-Wesley. 電磁場、回路、エネルギー流、電磁波について物理的直観を重視して論じる。
+
+[^4]: James Clerk Maxwell, *A Treatise on Electricity and Magnetism*, 1873. 電気・磁気・光を統一する古典的理論体系。
+
+[^5]: Michael Faraday, *Experimental Researches in Electricity*. 電磁誘導と場の概念の形成に関する実験的研究。
+
+[^6]: John David Jackson, *Classical Electrodynamics*, Wiley. 電磁場の高度な数学的構造、放射、相対論的定式化を扱う。

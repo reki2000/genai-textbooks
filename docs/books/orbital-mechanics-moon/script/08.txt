@@ -1,0 +1,22 @@
+## 参考文献
+
+[^1]: [Wikipedia『From the Earth to the Moon』](https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon), 2026年7月9日参照. ヴェルヌの小説と、砲弾を撃ち出す大砲コロンビアードの設定。
+[^2]: [Wikipedia『Newton's cannonball』](https://en.wikipedia.org/wiki/Newton%27s_cannonball), 2026年7月9日参照. 山頂から水平に撃つ砲弾の思考実験。
+[^3]: [Wikipedia『Gemini 4』](https://en.wikipedia.org/wiki/Gemini_4), 2026年7月9日参照. 1965年6月、ロケット上段への接近を試みて果たせなかった経緯。
+[^4]: [Wikipedia『Saturn V』](https://en.wikipedia.org/wiki/Saturn_V), 2026年9月24日参照. 離陸質量約2,820〜2,970 t、低軌道へ約140 t、月遷移へ約43.5 t、第3段J-2エンジンの比推力約4.2 km/s。
+[^5]: [Wikipedia『Hohmann transfer orbit』](https://en.wikipedia.org/wiki/Hohmann_transfer_orbit), 2026年7月9日参照. 1925年にホーマンが示した、2つの円軌道を接する楕円と2回の噴射でつなぐ乗り換え。
+[^6]: [Wikipedia『Apollo 11』](https://en.wikipedia.org/wiki/Apollo_11), 2026年9月24日参照. 打ち上げ後に方位72.058°の飛行経路へ向けて機体を回転させた。
+[^7]: [Wikipedia『Sphere of influence (astrodynamics)』](https://en.wikipedia.org/wiki/Sphere_of_influence_(astrodynamics)), 2026年9月24日参照. ラプラスによる影響圏半径の式。表では月の影響圏を約6.4万 kmとしている。
+[^8]: [Wikipedia『Free-return trajectory』](https://en.wikipedia.org/wiki/Free-return_trajectory), 2026年9月24日参照. アポロ8号・10号・11号の自由帰還、12号以降のハイブリッド軌道、13号の自由帰還への復帰。
+[^9]: [Wikipedia『Apollo 13』](https://en.wikipedia.org/wiki/Apollo_13), 2026年9月24日参照. 降下エンジンによる約34秒の自由帰還への復帰噴射、PC+2噴射、地球の昼夜の境界を目印にした14秒の修正噴射。
+[^10]: [Wikipedia『Apollo command and service module』](https://en.wikipedia.org/wiki/Apollo_command_and_service_module), 2026年9月24日参照. 司令船約5,560 kg、機械船は総質量約24.5 tのうち推進剤約18.4 t、主エンジンの比推力約3.08 km/s。
+[^11]: [Wikipedia『Gemini 6A』](https://en.wikipedia.org/wiki/Gemini_6A), 2026年9月24日参照. 1965年12月、ジェミニ7号と約30 cmまで接近した会合。
+[^12]: [Wikipedia『Lunar orbit rendezvous』](https://en.wikipedia.org/wiki/Lunar_orbit_rendezvous), 2026年7月9日参照. ホーボルトの主張と1962年の採用。
+[^13]: [Wikipedia『Earth ellipsoid』](https://en.wikipedia.org/wiki/Earth_ellipsoid), 2026年7月9日参照. 地球の赤道半径と極半径の差約21 km、扁平率約1/298。
+[^14]: [Wikipedia『Skylab』](https://en.wikipedia.org/wiki/Skylab), 2026年7月9日参照. 大気抵抗で高度を失い、1979年に大気圏へ再突入した。
+[^15]: [Wikipedia『Apollo 16』](https://en.wikipedia.org/wiki/Apollo_16), 2026年7月9日参照. 小型衛星PFS-2の月面衝突。
+[^16]: [Wikipedia『Kalman filter』](https://en.wikipedia.org/wiki/Kalman_filter), 2026年9月24日参照. シュミットによる最初の実装と、アポロの航法計算機への組み込み。
+[^17]: [Wikipedia『Atmospheric entry』](https://en.wikipedia.org/wiki/Atmospheric_entry), 2026年9月24日参照. 月からの帰還の突入速度約11 km/s、NASAの突入境界高度122 km。
+[^18]: [Wikipedia『Delta-v budget』](https://en.wikipedia.org/wiki/Delta-v_budget), 2026年8月5日参照. 月着陸ミッションの区間別Δv（TLI・LOI・降下・上昇・TEI）の代表値。
+[^19]: [Wikipedia『Lunar Laser Ranging experiments』](https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments), 2026年9月24日参照. アポロ11号の反射鏡の設置、往復約2.5秒、月の後退年約3.8 cm、現在も続く測距。
+[^20]: [Wikipedia『Low-energy transfer』](https://en.wikipedia.org/wiki/Low-energy_transfer), 2026年7月9日参照. 三体の重力を利用して少ない燃料で月に捕まる遷移と、1991年の「ひてん」での利用。

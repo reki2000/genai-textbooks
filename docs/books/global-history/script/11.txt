@@ -1,0 +1,45 @@
+## 参考文献
+
+[^1]: 文部科学省『高等学校学習指導要領解説 地理歴史編』2022年。日本の「世界史探究」が、諸地域の歴史的特質、交流・再編、結合・変容、地球世界の課題を、日本史との関連も意識しながら探究する構成であることを参照した。https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf
+
+[^2]: 大韓民国教育部, “2022 Revised National Curriculum for primary, secondary and special schools announced,” 2022年。韓国の教育課程が国民的基礎教養だけでなく、学習者の主体性、多文化社会、世界との関係を含めて改訂されていることを確認した。https://english.moe.go.kr/boardCnts/viewRenewal.do?boardID=265&boardSeq=93810&lev=0&m=0201&opType=N&s=english&statusYN=W
+
+[^3]: Singapore Ministry of Education, *2023 History Upper Secondary Syllabus*. 歴史的探究、史料評価、異なる解釈を重視し、植民地主義、世界大戦、冷戦、脱植民地化を東南アジアと世界の関係として扱う構成を参照した。https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/2023%20History%20Upper%20Secondary%20Syllabus.pdf
+
+[^4]: National Council of Educational Research and Training, *Themes in Indian History* I–III および NCERT Textbooks Portal. 古代から植民地期までを、考古資料、旅行記、宗教、王権、農村、帝国、植民地支配など複数の主題から扱うインドの高等学校教材を参照した。https://ncert.nic.in/textbook.php?lehs1=0-4
+
+[^5]: South African Department of Basic Education, *Curriculum and Assessment Policy Statement: History Grades 10–12*. 1600年頃の中国、ムガル帝国、西アフリカ、ヨーロッパの比較から始め、植民地化、人種思想、アパルトヘイト、独立アフリカ、冷戦を「現在の世界をどう理解するか」という問いで接続する構成を参照した。https://www.education.gov.za/LinkClick.aspx?fileticket=F99lepqD6vs%3D
+
+[^6]: National Council for Curriculum and Assessment, Ghana, *History of Ghana Curriculum for Primary Schools*, 2019年。自国の共同体、人物、国家形成、植民地化、独立を初等段階から系統的に学ぶ例として参照した。https://nacca.gov.gh/wp-content/uploads/2019/04/HISTORY-B1-B6.pdf
+
+[^7]: College Board, *AP World History: Modern Course and Exam Description*. 1200年頃以降の世界史を、環境、文化交流、統治、経済、社会組織、技術などの横断的テーマと史料分析で構成する北米の一例として参照した。APは米国全体の統一教育課程ではない点に注意が必要である。https://apcentral.collegeboard.org/media/pdf/ap-world-history-modern-course-and-exam-description.pdf
+
+[^8]: British Columbia Ministry of Education and Child Care, “Social Studies 9 1750–1919” および “B.C. First Peoples 12.” 植民地主義の先住民への継続的影響、口承の証拠としての位置、自治・自己決定を扱うカナダの州教育課程の例として参照した。https://curriculum.gov.bc.ca/curriculum/social-studies/9/core および https://curriculum.gov.bc.ca/curriculum/social-studies/12/bc-first-peoples
+
+[^9]: Australian Curriculum, Assessment and Reporting Authority, “Aboriginal and Torres Strait Islander Histories and Cultures.” 6万年以上にわたる先住民文化、Country/Placeとの関係、植民地化の継続的影響、現在の貢献を横断的に扱う構成を参照した。https://www.australiancurriculum.edu.au/curriculum-information/understand-this-cross-curriculum-priority/aboriginal-and-torres-strait-islander-histories-and-cultures
+
+[^10]: New Zealand Ministry of Education, “Aotearoa New Zealand’s Histories.” 地域史、マオリの経験、ワイタンギ条約、異なる視点、現在の生活とのつながりを重視する教育課程を参照した。https://aotearoahistories.education.govt.nz/ および https://newzealandcurriculum.tahurangi.education.govt.nz/aotearoa-new-zealand-s-histories-content-overview/5637168648.p
+
+[^11]: Ministério da Educação, Brasil, *Base Nacional Comum Curricular*. 歴史を含む人文社会科学で、複数の史料・語り、権力関係、民族中心主義、人種、近代性などを批判的に検討する枠組みを参照した。https://basenacionalcomum.mec.gov.br/
+
+[^12]: Ministerio de Educación de Chile, Currículum Nacional, Historia, Geografía y Ciencias Sociales. 征服が欧州とアメリカ双方へ与えた影響、スペイン人とマプチェの抵抗・共存、国家領域形成と先住民との関係を扱う学習目標を参照した。https://www.curriculumnacional.cl/614/w3-article-18191.html および https://www.curriculumnacional.cl/614/w3-article-80826.html
+
+[^13]: Türkiye Cumhuriyeti Millî Eğitim Bakanlığı, “Tarih Dersi Öğretim Programı,” Türkiye Yüzyılı Maarif Modeli, 2024年。古代・中世文明、トルコ・イスラム史、オスマン史、共和国史を、証拠に基づく探究、歴史的共感、変化と連続性などの技能と結ぶ現行課程の例として参照した。https://tymm.meb.gov.tr/ogretim-programlari/ders/tarih-dersi
+
+[^14]: UNESCO, *General History of Africa*. アフリカ史を植民地化以前から、考古学、言語学、口承、文字史料を組み合わせてアフリカ側の視点から再構成する国際的研究事業として参照した。https://www.unesco.org/en/general-history-africa
+
+[^15]: Jürgen Osterhammel, *The Transformation of the World: A Global History of the Nineteenth Century*, Princeton University Press, 2014. 国民国家別の並列だけでなく、移動、帝国、都市、労働、知識などの関係から世界史を構成する際の参考とした。
+
+[^16]: Sebastian Conrad, *What Is Global History?*, Princeton University Press, 2016. 世界史・グローバルヒストリーが中心を消す作業ではなく、分析単位、関係、因果の空間的範囲を問い直す作業であるという整理を参考にした。
+
+[^17]: [University of Maryland, Early Americas Digital Archive『Journal』](https://eada.lib.umd.edu/text-entries/journal/), 2026年8月9日参照. ラス・カサスが抄録・引用した航海日誌を伝える英訳版。1492年10月13日・16日の項に金の出所や産地を探す記述があり、同じ10月16日の項には改宗への言及もある。原日誌そのものは現存しない。
+
+[^18]: [U.S. Department of State, Office of the Historian『Angola』](https://history.state.gov/countries/angola/summary) および [『The Congo, Decolonization, and the Cold War, 1960–1965』](https://history.state.gov/milestones/1961-1968/congo-decolonization), 2026年8月9日参照. アンゴラでは解放運動間の内戦へ東西両陣営と周辺国が関与し、コンゴでは独立直後の国家危機へ米ソ・ベルギー・国連が関与した経緯を参照した。
+
+[^19]: [U.S. Department of State, Office of the Historian『The Allende Years and the Pinochet Coup, 1969–1973』](https://history.state.gov/milestones/1969-1976/allende), [『The Bay of Pigs Invasion and its Aftermath, April 1961–October 1962』](https://history.state.gov/milestones/1961-1968/bay-of-pigs), [『Central America, 1981–1993』](https://history.state.gov/milestones/1981-1988/central-america), 2026年8月9日参照. チリの選挙による改革と軍事クーデター、キューバ革命後の米ソ対立、ニカラグア革命後のコントラ戦争という経路の違いを参照した。
+
+[^20]: [U.S. Department of State, Office of the Historian『The Status of Soviet Relations with Egypt and the Palestinians』](https://history.state.gov/historicaldocuments/frus1969-76v25/d66), [『Soviet Policy in the Middle East』](https://history.state.gov/historicaldocuments/frus1977-80v18/d35), 2026年8月9日参照. エジプトの対ソ関係の後退、シリアへのソ連製兵器供与、革命後のイランが米国との関係を断ちながらソ連陣営にも入らなかった差を参照した。
+
+[^21]: [U.S. Department of State, Office of the Historian『The South Asia Crisis and the Founding of Bangladesh, 1971』](https://history.state.gov/milestones/1969-1976/south-asia), 2026年8月9日参照. 東パキスタンの選挙・弾圧・独立運動と、インド・パキスタンをめぐる米ソ中の関与が重なった経緯を参照した。
+
+[^22]: [U.S. Department of State, Office of the Historian『Foreign Relations of the United States, 1964–1968, Volume XXVI, Indonesia; Malaysia-Singapore; Philippines』](https://history.state.gov/historicaldocuments/frus1964-68v26/pressrelease), 2026年8月9日参照. インドネシアで1965年の政変後に共産党勢力が排除され、スハルト体制が西側との関係を強めた過程を参照した。

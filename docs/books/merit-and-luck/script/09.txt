@@ -1,0 +1,39 @@
+## 参考文献
+
+思想の側は原典を、実証の側は一次資料または原論文を優先して挙げる。
+
+[^1]: [CNBC『Warren Buffett: "If I had been a female, my life would have been entirely different"』](https://www.cnbc.com/2018/10/16/warren-buffett-says-being-a-white-man-helped-him-succeed.html), 2026年7月25日参照. 本文の「卵巣の宝くじ」の出どころ。バフェットは、自分と同等の頭脳と気力を持つ姉妹が、女性であるという理由で同じ機会を与えられなかったと繰り返し語っている。1997年のバークシャー年次総会や1998年のフロリダ大学講演での発言は[Conversable Economist の再録](https://conversableeconomist.com/2022/11/25/warren-buffett-on-the-ovarian-lottery/)にまとまっており、米国に生まれる確率を30分の1から50分の1と述べた箇所もここにある。
+
+[^2]: Bernard Williams and Thomas Nagel, "Moral Luck," *Proceedings of the Aristotelian Society, Supplementary Volume* 50 (1976). ネーゲル版は Thomas Nagel, *Mortal Questions* (Cambridge University Press, 1979) 所収、ウィリアムズ版は Bernard Williams, *Moral Luck* (Cambridge University Press, 1981) 所収。本文2-3・2-4の四分類（構成の運、状況の運、原因の運、結果の運）と、「制御できたことだけで評価する」という原理が実際の道徳判断と衝突したまま残るという論点は、ネーゲルの整理による。
+
+[^3]: [Eric Turkheimer,『Three Laws of Behavior Genetics and What They Mean』, *Current Directions in Psychological Science* 9(5), 2000](https://journals.sagepub.com/doi/10.1111/1467-8721.00084), 2026年7月25日参照. 本文3-1の「遺伝率は集団のばらつきの説明率であって、一人の中の取り分ではない」に対応。環境を均質にするほど遺伝率が上がるという含意も同論文の枠組みから来ている。同じ論点を一般向けに展開したものに Kathryn Paige Harden, *The Genetic Lottery* (Princeton University Press, 2021) がある。
+
+[^4]: [Nature Genetics『Gene discovery and polygenic prediction from a genome-wide association study of educational attainment in 1.1 million individuals』(Lee et al., 2018)](https://www.nature.com/articles/s41588-018-0147-3), 2026年7月25日参照. 本文3-1の「11〜13%」の出どころ。110万人規模のゲノムワイド関連解析から作ったポリジェニックスコアが、教育年数のばらつきのうち説明できるのは11〜13%程度にとどまる。
+
+[^5]: [内閣府 政府税制調査会『所得・資産等からみた社会環境の変化 ── 家庭のSESによる学力格差』（耳塚寛明、2022年9月9日）](https://www.cao.go.jp/zei-cho/content/4zen15kai1.pdf), 2026年7月25日参照. 本文3-2の、家庭の社会経済的背景（SES）と平均正答率の関係、および学力を最も強く規定する要因としてSESが挙げられることの根拠。
+
+[^6]: [国立教育政策研究所『保護者に対する調査の結果と学力等との関係の専門的な分析に関する調査研究』（平成29年度）](https://www.nier.go.jp/17chousa/pdf/17hogosha_factorial_experiment.pdf), 2026年7月25日参照. 全国学力・学習状況調査に保護者調査を接続した分析。文部科学省がお茶の水女子大学へ委託した平成25年度の分析（研究代表・耳塚寛明）の後継にあたり、家庭状況と学力の関係を全国規模の標本で扱っている。
+
+[^7]: [NBER Working Paper 31492『Diversifying Society's Leaders? The Determinants and Causal Effects of Admission to Highly Selective Private Colleges』(Chetty, Deming and Friedman, 2023)](https://www.nber.org/papers/w31492), 2026年7月25日参照. 本文3-2の「同じ試験の点数でも2倍以上」の出どころ。所得上位1%の家庭の子は、SAT/ACTが同水準の中間層の子に比べ最難関私大への進学確率が2倍以上あり、要因は卒業生子女優遇、学力以外の評価、スポーツ推薦の三つ。州立の旗艦大学ではこの優位はほぼ観測されない。
+
+[^8]: John Rawls, *A Theory of Justice* (Harvard University Press, 1971). 本文4-2から4-4の原初状態、無知のヴェール、形式的な機会均等と公正な機会均等の区別、二つの原理と辞書式優先、格差原理はすべて本書による。才能の生まれつきの分布を「道徳的に恣意的」と呼び、それを共通の資産のように扱うという言い回しも同書のもの。
+
+[^9]: John C. Harsanyi, "Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls's Theory," *American Political Science Review* 69(2), 1975. 本文4-3のマキシミン批判に対応。等確率が仮定できるなら期待効用の最大化こそ合理的であり、マキシミンは極端な結論を導くという反論。
+
+[^10]: Robert Nozick, *Anarchy, State, and Utopia* (Basic Books, 1974). 本文4-5の自己所有権と、「自発的なやりとりの結果として分配の形は必ず崩れる」という議論に対応。原典では当時のバスケットボール選手ウィルト・チェンバレンを例に、100万人が25セントずつ自発的に払った結果として生じた不平等を論じている。本文の島の歌い手は、この議論を4人の島に置き換えたもの。
+
+[^11]: Ronald Dworkin, *Sovereign Virtue: The Theory and Practice of Equality* (Harvard University Press, 2000). 本文4-5の「才能ある者を奴隷にする税」に対応。稼いだ額ではなく潜在的な稼得能力へ課税すると、才能ある者が高収入の職に就くことを強いられるという難点（slavery of the talented）を論じている。
+
+[^12]: Michael Young, *The Rise of the Meritocracy, 1870–2033* (Thames and Hudson, 1958). 本文5-1に対応。「メリトクラシー」はこの風刺小説の中で造語された。2033年から過去を振り返る未来史の体裁を取り、知能と努力の合計で地位を配る社会が2034年に暴動で崩れるところまで書かれている。ヤング自身は後年、この語が肯定的な意味で使われるようになったことを繰り返し嘆いた。
+
+[^13]: Michael J. Sandel, *The Tyranny of Merit: What's Become of the Common Good?* (Farrar, Straus and Giroux, 2020). 本文5-2の能力主義の傲慢、5-3の貢献的正義と労働の尊厳、5-4の「資格を満たした志願者からくじで選ぶ」入試案は、いずれも本書による。
+
+[^14]: [Raj Chetty et al.,『The fading American dream: Trends in absolute income mobility since 1940』, *Science* 356(6336), 2017](https://www.science.org/doi/10.1126/science.aal4617), 2026年7月25日参照. 本文6-2の「90%から50%へ」の出どころ。30歳時点の所得を親と比べたとき、親を上回った子の割合は1940年生まれのおよそ90%から1980年生まれのおよそ50%へ低下した。主因は成長率の鈍化ではなく、成長の分配がより不平等になったこと。
+
+[^15]: [Miles Corak『Here is the source for the "Great Gatsby Curve" in the Alan Krueger speech at the Center for American Progress』](https://milescorak.com/2012/01/12/here-is-the-source-for-the-great-gatsby-curve-in-the-alan-krueger-speech-at-the-center-for-american-progress/), 2026年7月25日参照. 本文6-2のグレート・ギャツビー曲線に対応。名付けは2012年1月のクルーガー講演だが、下敷きになった各国の世代間所得弾力性の推計はコラックらの研究による。北欧諸国が0.2前後、米国が0.5近いという水準もここに由来する。
+
+[^16]: [James J. Heckman, Seong Hyeok Moon, Rodrigo Pinto, Peter A. Savelyev and Adam Yavitz,『The Rate of Return to the HighScope Perry Preschool Program』, *Journal of Public Economics* 94(1-2), 2010](https://heckmanequation.org/wp-content/uploads/2017/01/HeckmanMoonPintoSavelyevYavitz_RateofReturnPerryPreschool_2010.pdf), 2026年7月25日参照. 本文6-4の「年7〜10%程度」の出どころ。1960年代に低所得層の3〜4歳児を対象に行われた就学前教育計画の追跡データから、社会的な収益率を年7〜10%程度と推計している。
+
+[^17]: [財務省『税率・税負担等に関する資料』](https://www.mof.go.jp/tax_policy/summary/income/b02.htm), 2026年7月25日参照. 本文6-3の税率の根拠。所得税の最高税率45%と住民税10%、株式等の譲渡益・配当への申告分離課税（所得税15.315%と住民税5%で合計20.315%）、および申告納税者の所得税負担率が申告所得1億円あたりを境に低下する「1億円の壁」の推移がこの区分の資料に収録されている。
+
+[^18]: [財務省『相続税・贈与税に係る基本的計数に関する資料』](https://www.mof.go.jp/tax_policy/summary/property/e07.htm), 2026年7月25日参照. 本文6-3の相続税に対応。相続税の最高税率は55%だが、税収に占める割合は国税全体の数%にとどまる。基礎控除、財産評価、生前贈与の扱いが実際の負担を左右する。

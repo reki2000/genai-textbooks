@@ -1,0 +1,15 @@
+## 参考文献
+
+[^1]: [Wikipedia『Nicolas Minorsky』](https://en.wikipedia.org/wiki/Nicolas_Minorsky), 2026年7月22日参照. 1922年、軍艦の自動操舵の設計で、操舵手の動作の観察からPID制御則を初めて定式化。1923年に戦艦USS New Mexicoで試験された。
+
+[^2]: [Wikipedia『Kalman filter』](https://en.wikipedia.org/wiki/Kalman_filter), 2026年7月22日参照. R. E. Kalman が1960年に発表。プロセス雑音と観測雑音を統計的に最適に折り合わせる状態推定器で、アポロ計画の航法に用いられた。
+
+[^3]: [Wikipedia『Zero moment point』](https://en.wikipedia.org/wiki/Zero_moment_point), 2026年7月22日参照. Vukobratović らが1970年前後に定式化。1984年に早稲田大学・加藤一郎研究室のWABOT系列（WL-10RD）が世界初の動的二足歩行を実現。
+
+[^4]: [Passive Dynamic Walking, Tad McGeer, The International Journal of Robotics Research 9(2), 1990](https://journals.sagepub.com/doi/10.1177/027836499000900206), 2026年7月22日参照. 動力なしの二足機械が、ゆるい坂で自然な歩行モード（安定な極限周期軌道）に落ち着くことを示した。
+
+[^5]: [3D One-Leg Hopper (1983-1984), MIT Leg Laboratory](http://www.ai.mit.edu/projects/leglab/robots/3D_hopper/3D_hopper.html), 2026年7月22日参照. Marc Raibert らの一本足ホッパー。制御を「跳躍高さ」「前進速度」「胴体姿勢」の3つにほぼ独立に分解した。前進速度は接地時の足の着地位置で制御する。
+
+[^6]: [Capture Point: A Step toward Humanoid Push Recovery, J. Pratt et al., IEEE-RAS Humanoids 2006](https://ieeexplore.ieee.org/document/4115602), 2026年7月22日参照. 外乱を受けた際に、そこへ足を継げば静止できる点（捕捉点）を倒立振子モデルから与える。
+
+[^7]: [K. J. Åström and K. Furuta, "Swinging up a pendulum by energy control," Automatica 36(2), 2000](https://www.sciencedirect.com/science/article/abs/pii/S0005109899001405), 2026年7月22日参照. 振り子のエネルギーを目標値へ整形して振り上げ、倒立近傍で線形安定化制御へ切り替える手法。

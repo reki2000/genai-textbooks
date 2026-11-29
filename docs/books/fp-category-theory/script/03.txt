@@ -1,0 +1,307 @@
+## 第3幕　nilの荒野 ── mapとflatMapの再発明
+
+@u97ac やらない夫
+次の題材は、お前の通知バッチの心臓部だ。
+『新しい上司のお知らせ』を送るには、社員ごとに上司の連絡先が要る。
+仕様：社員IDを受け取り、その社員の **上司のメールアドレス** を返す。
+ただし、IDに該当する社員がいないかもしれない。
+社員に上司がいないかもしれない（社長だ）。
+上司がメールアドレスを登録していないかもしれない。
+@end
+
+@u7209 やる夫
+Goの日常だお。ポインタとnilで書くお
+
+```go
+type Employee struct {
+    Name  string
+    Boss  *Employee
+    Email *string
+}
+
+func FindEmployee(id int) *Employee { /* 社内APIを叩く */ }
+
+func BossEmail(id int) *string {
+    e := FindEmployee(id)
+    if e == nil {
+        return nil
+    }
+    if e.Boss == nil {
+        return nil
+    }
+    if e.Boss.Email == nil {
+        return nil
+    }
+    return e.Boss.Email
+}
+```
+
+動くけど、本音を言えばうんざりだお。
+やりたいことは『社員 → 上司 → メール』の3ステップなのに、
+行数の大半が nil チェックだお。
+しかも1個でもチェックを忘れると、本番で panic が出るお。
+先月それで本番が落ちて、運用のできる子が夜中に呼び出されたお。
+@end
+
+@u427a やらない夫
+nil参照はそれを発明した本人が『10億ドルの過ち』と呼んで謝罪している代物だ[^5]。
+で、呼び出された当人は、どう書けと言っている？
+@end
+
+@u64e6 できる子
+nil を返さない案。
+Go ならゼロ値を使える。
+社員が見つからなければ空の Employee、メールがなければ "" を返す。
+nil チェックは消える。夜中の panic も防止。
+@end
+
+@u81d1 やる夫
+それでいくお。できる子のレビューも一発で通りそうだお。
+@end
+
+@uf9a5 やらない夫
+では、お前の通知バッチで確かめよう。
+メール未登録の上司のゼロ値は ""。
+社員が見つからなかった場合のゼロ値も ""。
+この2つを受け取った呼び出し側は、何と何を区別できなくなった？
+@end
+
+@ufcda やる夫
+『上司はいるがメール未登録』と『そもそも社員がいない』が同じ "" に潰れるお。
+通知バッチなら『未登録者リストに載せる』のと『データ不整合のアラートを上げる』で
+やることが違うのに、区別できないお。
+@end
+
+@ua564 できる子
+文字列なら運用で決定可能。
+"" は未登録、という約束。
+@end
+
+@ucc77 やる夫
+でも int のフィールドだと 0 が **正当な値** かもしれないお。
+有休の残日数が 0 なのか、データが欠けてるのか、ゼロ値だと区別できないお。
+@end
+
+@u994c できる子
+……それは問題。
+残0日で申請を弾けば、データ欠けの人まで弾く。
+「ない」を型で持つ案なら、レビューは私。
+@end
+
+@u5778 やる夫
+『値がない』は、値の世界の中の1個の値じゃ表現できないんだお。
+@end
+
+@uab3d やらない夫
+その言語化ができたなら、正しい道具は自分で作れる。
+『T型の値があるかもしれないし、ないかもしれない』は、型として書けるか。
+第2幕でお前が言った『値がないかもしれない値』だ。
+@end
+
+@u3268 やる夫
+Goのジェネリクスで書くお
+
+```go
+type Option[T any] struct {
+    val T
+    ok  bool
+}
+
+func Some[T any](v T) Option[T] { return Option[T]{val: v, ok: true} }
+func None[T any]() Option[T]    { return Option[T]{} }
+
+// 取り出すときは必ず「ない」場合と向き合わされる
+func (o Option[T]) Get() (T, bool) { return o.val, o.ok }
+```
+
+ポインタと違って、**中身を使うには ok を見るしかない** 構造だから、
+チェック忘れがコンパイル時に締め出されるお。
+じゃあ社内APIも `FindEmployee(id) Option[Employee]` に直して……
+
+あれ。でも待つお。これ、中身に触るたびに `Get()` して if を書くなら、
+nilチェックピラミッドが okチェックピラミッドに変わっただけだお？
+@end
+
+@ue5a1 やらない夫
+そのとおり、入れ物だけでは何も解決しない。
+解決するのは入れ物に付ける **操作** のほうだ。
+一番単純な操作から考えよう。
+『中身があれば関数を適用し、なければないまま』はどう書く。
+@end
+
+@u1575 やる夫
+スライスの各要素に関数をかける Map と同じノリだお。
+Option は『要素数が0か1のコンテナ』だと思えばいいお
+
+```go
+func MapOpt[T, U any](o Option[T], f func(T) U) Option[U] {
+    if v, ok := o.Get(); ok {
+        return Some(f(v))
+    }
+    return None[U]()
+}
+```
+
+これで `MapOpt(FindEmployee(42), func(e Employee) string { return e.Name })` みたいに
+if なしでつなげるお。よし、本丸の BossEmail を Map の連鎖で書き直すお。
+上司を取る関数は `GetBoss(e Employee) Option[Employee]` になってるから……
+
+```go
+e := FindEmployee(id)             // Option[Employee]
+b := MapOpt(e, GetBoss)           // Option[Option[Employee]] ← ！？
+```
+
+……コンパイルは通るけど、型がおかしいお。
+**Option[Option[Employee]]** って何だお。オプショナルのオプショナルだお。
+この上さらにメールを取ったら Option[Option[Option[string]]] だお。
+層が1段ずつ増えて、最後に3段の okチェックをやらされるお。本末転倒だお。
+@end
+
+@ufdb3 やらない夫
+なぜ二重になった。
+@end
+
+@uac3c やる夫
+Map に渡す関数の約束は `T → U`、つまり **失敗しない関数** だお。
+そこに `Employee → Option[Employee]` っていう **失敗するかもしれない関数** を
+渡したから、Map が包む Option と、関数が自前で返す Option で二重包装になったお。
+悪いのは Map じゃなくて、用途に合わない道具を使ったやる夫だお。
+@end
+
+@u14e0 やらない夫
+では要るものは何だ。
+@end
+
+@ud045 やる夫
+二重包装を一重に潰す操作だお。名前は……Flatten でいいお
+
+```go
+func Flatten[T any](oo Option[Option[T]]) Option[T] {
+    if o, ok := oo.Get(); ok {
+        return o
+    }
+    return None[T]()
+}
+```
+
+外が Some なら中身をそのまま返す、外が None なら None。
+それで、Map してすぐ Flatten するのがワンセットになるなら、
+最初から合体させた操作を作るお。名前は flatMap、HaskellやScalaで見たやつだお
+
+```go
+func FlatMap[T, U any](o Option[T], f func(T) Option[U]) Option[U] {
+    if v, ok := o.Get(); ok {
+        return f(v)
+    }
+    return None[U]()
+}
+```
+
+これで書き直すと──
+
+```go
+func BossEmail(id int) Option[string] {
+    return FlatMap(FlatMap(FindEmployee(id), GetBoss), GetEmail)
+}
+```
+
+**3段のピラミッドが1行になったお！**
+nilチェックは FlatMap の中に1回だけ書いてあって、使う側には二度と現れないお。
+@end
+
+@u7141 やらない夫
+エラー理由も運びたければ、`ok bool` を `err error` に替えた
+`Result[T]` を作れば同じ FlatMap がそのまま書ける。
+失敗の種類が増えただけで、**形は完全に同じ** だ。
+もう一つ。
+組織改編の通知は、部長の配下全員にも出すだろう。
+『社員 → その部下たち』を2段たどって『部下の部下』まで全員並べるとしたら、スライスで同じことができるか。
+@end
+
+@u0e5d やる夫
+Map だと `[][]Employee` になっちゃうから、appendで平らに潰しながら集めるお
+
+```go
+func FlatMapSlice[T, U any](xs []T, f func(T) []U) []U {
+    var out []U
+    for _, x := range xs {
+        out = append(out, f(x)...)
+    }
+    return out
+}
+
+grandReports := FlatMapSlice(FlatMapSlice([]Employee{e}, Reports), Reports)
+```
+
+……いま書いた Option とスライス、それにさっきお前が言ってた Result も。
+中身も用途も全然違うのに、
+**Map があって、二重包装ができて、Flatten で潰して、FlatMap になる**。
+同じ映画を何度も見せられてる気分だお。これは偶然じゃないお。
+@end
+
+@u4e77 やらない夫
+偶然ではない。だが名前を与えるのはまだ先だ。
+先にこの幕で観察した事実を、法則の形で棚卸ししておく。
+まず、Map を2回続けて呼ぶのと、合成した関数で1回呼ぶの、結果は同じか？
+@end
+
+@uac2b やる夫
+`MapOpt(MapOpt(o, f), g)` と `MapOpt(o, gとfの合成)` かお。
+Some(v) なら両方 Some(g(f(v)))、None なら両方 None。**同じだお**。
+スライス版でも同じだお。
+実務的には大事な話で、1億件のスライスに Map を2回かけると
+中間スライスが1個丸ごと余分に生まれるから、
+やる夫はいつも1回にまとめるリファクタをやってるお。
+……あれは **結果が変わらないと信じてるから** できるリファクタだったんだお。
+@end
+
+@u918d やらない夫
+その『信じてる』の根拠には、第5幕で数学の名前がつく。
+FlatMap の連鎖はどうだ。`FlatMap(FlatMap(m, f), g)` と、
+『f してから g する合成関数』を一発で FlatMap するのと、同じか？
+@end
+
+@ub289 やる夫
+BossEmail で言えば、
+『(社員を引いて、上司を取る) してから、メールを取る』と
+『社員を引いて、(上司を取ってからメールを取る)』……
+途中で None が出たらどっちも None で落ちるし、
+全部 Some ならどっちも同じ値に届く。**同じに見えるお**。
+証明はできないけど、少なくとも Option では成り立ってそうだお。
+
+忘れないうちに、モニタに付箋を貼っておくお。
+
+- **観察1**：Map は2回がけと合成1回がけが一致する（Option・スライスで確認）
+- **観察2**：結合法則＋単位元＝モノイドが並列集計を支えている（第2幕）
+- **観察3**：FlatMap の連鎖は括り方を変えても結果が変わらない **らしい**（未証明）
+@end
+
+@u5d9f やらない夫
+いい付箋だ。
+それから、お前はさっき見逃せないことを言った。
+『f **してから** g する』と言ったな。
+`GetBoss` の型は `Employee → Option[Employee]`、
+`GetEmail` は `Employee → Option[string]`。
+この2つを『してから』でつなぐのは、普通の関数合成 g∘f か？
+@end
+
+@u9e53 やる夫
+……違うお。合成しようにも **型が食い違ってる** お。
+GetBoss の出力は `Option[Employee]` で、GetEmail の入力は `Employee`。
+包装1枚分ズレてて、そのままじゃ刺さらないお。
+なのに FlatMap を挟むと、あたかも合成できてるかのように数珠つなぎになる。
+
+……やる夫たちは一体 **何を** 合成してるんだお？
+@end
+
+@uca83 やらない夫
+この旅で最良の問いだ。
+答えは後でお前が自分で見つける。それも付箋にして、観察の隣に貼っておけ。
+次の幕では、お前が一度挫折した場所に戻る。Haskellのモナドの章だ。
+@end
+
+@u8976 やる夫
+うっ……古傷だお。
+@end
+
+---

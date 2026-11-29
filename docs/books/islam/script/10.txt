@@ -1,0 +1,21 @@
+## 参考文献
+
+[^1]: The Metropolitan Museum of Art, *Art of the Islamic World: A Resource for Educators*, Unit 1, Five Pillars of Islam. 五行を信仰告白、礼拝、喜捨、断食、巡礼として整理し、イスラムの中核的な信仰実践として説明する資料。本文1-1、1-3に対応する。
+
+[^2]: M. Cherif Bassiouni, *The Shari'a and Islamic Criminal Justice in Time of War and Peace*, Cambridge University Press, Chapter 1, “Sharia: The Flowing Stream.” シャリーアが礼拝と社会関係を含む広い規範概念であり、フィクフという人間の法学的理解と区別されることを扱う。本文2-1に対応する。
+
+[^3]: Anver M. Emon, “Codification and Islamic Law: The Ideology Behind a Tragic Narrative,” 2016; Eirik Hovden, “Understanding and Framing Change in Islamic Law,” *Oxford Journal of Law and Religion*, 2023. 古典的な法学伝統と、近代国家による法典化・解釈権集中を区別する議論。本文2-2に対応する。
+
+[^4]: Oxford Reference, “Religious Scholars,” *The Oxford Dictionary of Islam*; Andrew F. Marchほか、イスラムの宗教権威に関する概説。イスラムには正式に叙任された単一の聖職者組織がない一方、イマーム、ウラマー、ムフティーなど多様な権威が存在することを扱う。本文3-1に対応する。
+
+[^5]: Nathan J. Brown, *Official Islam in the Arab World: The Contest for Religious Authority*, Carnegie Endowment for International Peace, 2017. 国家がモスク、教育、説教、寄進、放送を管理する一方、公式宗教機関にも独自の権威と利害があることを分析する。本文3-2、7-1に対応する。
+
+[^6]: The Metropolitan Museum of Art, *Art of the Islamic World: A Resource for Educators*, Introduction; Pew Research Center, “Appendix B: Glossary,” *The World’s Muslims: Unity and Diversity*, 2012. ムハンマド死後の継承問題からスンナ派とシーア派が形成され、双方がイスラムの基本的信仰を共有することを整理する。本文4-1に対応する。
+
+[^7]: Pew Research Center, *Mapping the Global Muslim Population*, 2009; *The World’s Muslims: Unity and Diversity*, 2012. スンナ派・シーア派の推計分布と、国によっては多くの人が宗派名より単にムスリムと自己認識することを示す。数値は調査時点の推計である。本文4-1に対応する。
+
+[^8]: Thomas Pierret, *The Reluctant Sectarianism of Foreign States in the Syrian Conflict*, United States Institute of Peace, 2013. 宗派連合、国内政治、外国介入が相互に作用して紛争を宗派化する構造を扱う。本文6-2、7-2に対応する。
+
+[^9]: Pew Research Center, *The World’s Muslims: Religion, Politics and Society*, 2013. 39か国・地域の調査を通じ、民主主義、信教の自由、シャリーア、宗教指導者の政治的影響への態度が国と論点で大きく異なることを示す。調査結果は2011年前後の態度を中心とし、現在の全ムスリムを固定的に代表するものではない。本文7-1、8-2に対応する。
+
+[^10]: Oxford Reference, “Ahl al-Kitab”; Heather J. Sharkey, *A History of Muslims, Christians, and Jews in the Middle East*, Cambridge University Press, 2017. ユダヤ教徒・キリスト教徒を啓典の民と位置づける概念、保護と従属を併せ持つズィンミー制度、近代市民権への移行を扱う。本文6-1に対応する。

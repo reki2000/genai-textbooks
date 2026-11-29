@@ -1,0 +1,19 @@
+## 参考文献
+
+[^1]: [Wikipedia『Quantitative easing』](https://en.wikipedia.org/wiki/Quantitative_easing), 2026年7月9日参照.（日銀による世界初の量的緩和（2001年）、2013年4月の量的・質的金融緩和（QQE）とマネタリーベース倍増方針。約135兆円→約670兆円という規模の推移は日本銀行の公表統計に基づく。）
+[^2]: [Wikipedia『Abenomics』](https://en.wikipedia.org/wiki/Abenomics), 2026年7月9日参照.（2013年のQQE開始、2%物価目標、その未達。）
+[^3]: [Wikipedia『Liquidity trap』](https://en.wikipedia.org/wiki/Liquidity_trap), 2026年7月9日参照.（ケインズ『一般理論』（1936年）による指摘、理論的珍品としての扱い、1990年代日本での再来。）
+[^4]: [日本銀行『「マイナス金利付き量的・質的金融緩和」の導入』（2016年1月29日）](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2016/k160129a.pdf), 2026年7月9日参照.（政策金利−0.1%の導入。）
+[^5]: [European Central Bank『Monetary policy decisions』（2019年9月12日）](https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.mp190912~08de50b4d2.en.html), 2026年7月9日参照.（預金ファシリティ金利を−0.50%へ引き下げ。）
+[^6]: [Wikipedia『Irving Fisher』](https://en.wikipedia.org/wiki/Irving_Fisher), 2026年7月9日参照.（1933年の負債デフレ理論、1929年株価暴落による資産喪失。）
+[^7]: [Wikipedia『Knut Wicksell』](https://en.wikipedia.org/wiki/Knut_Wicksell), 2026年7月9日参照.（1898年『利子と物価』、自然利子率と累積過程。）
+[^8]: [Federal Reserve History『The Treasury-Fed Accord』](https://www.federalreservehistory.org/essays/treasury-fed-accord)／[Federal Reserve Bank of St. Louis, FRED『Consumer Price Index for All Urban Consumers: All Items in U.S. City Average』](https://fred.stlouisfed.org/series/CPIAUCSL), 2026年8月5日参照.（戦時の国債金利釘付け、1951年アコード、1947〜48年の米CPI系列。）
+[^9]: [Federal Reserve History『Paul A. Volcker』](https://www.federalreservehistory.org/people/paul-a-volcker)／[FRED『Federal Funds Effective Rate』](https://fred.stlouisfed.org/series/FEDFUNDS)／[FRED『Unemployment Rate』](https://fred.stlouisfed.org/series/UNRATE), 2026年8月5日参照.（1979年就任、1980年代初頭の高金利、1982年の失業率10.8%。）
+[^10]: [Wikipedia『Taylor rule』](https://en.wikipedia.org/wiki/Taylor_rule), 2026年7月9日参照.（1993年のジョン・テイラーによる提唱、係数とテイラー原理。）
+[^11]: [Wikipedia『Dynamic inconsistency』](https://en.wikipedia.org/wiki/Dynamic_inconsistency), 2026年7月9日参照.（Kydland–Prescott（1977年）による時間非整合性の定式化、ルール対裁量論争。）
+[^12]: [Wikipedia『Friedman's k-percent rule』](https://en.wikipedia.org/wiki/Friedman%27s_k-percent_rule), 2026年7月9日参照.（フリードマンのk%ルールとマネタリズム。）
+[^13]: [Reserve Bank of Australia『Monetary Policy Regimes: Past and Future』（1997年9月29日, I.J. Macfarlane）](https://www.rba.gov.au/speeches/1997/sp-gov-290997.html), 2026年7月9日参照.（カナダ銀行ブーイー総裁の「貨幣供給量が我々を見捨てた」の一句を引用。）
+[^14]: [Wikipedia『Bank of Japan』](https://en.wikipedia.org/wiki/Bank_of_Japan), 2026年7月9日参照.（1999年ゼロ金利政策、2001年量的緩和、2016年マイナス金利・YCC、2024年の解除と17年ぶりの利上げ。）
+[^15]: [Paul Krugman『Japan's Trap』（1998年5月）](https://www.princeton.edu/~pkrugman/japans_trap.pdf), 2026年7月9日参照.（流動性の罠の分析と「信じてもらえる形で無責任を約束せよ（credibly promise to be irresponsible）」。）
+[^16]: [Wikipedia『Inflation targeting』](https://en.wikipedia.org/wiki/Inflation_targeting), 2026年7月9日参照.（1990年ニュージーランドが世界初、カナダ・英国・スウェーデンが追随。）
+[^17]: [U.S. Bureau of Labor Statistics『Consumer Price Index — June 2022』](https://www.bls.gov/news.release/archives/cpi_07132022.htm)／[Eurostat『Euro area annual inflation up to 10.7%』](https://ec.europa.eu/eurostat/documents/2995521/15131946/2-31102022-BP-EN.pdf), 2026年8月5日参照.（米国9.1%（2022年6月）、ユーロ圏10.7%（2022年10月）。）

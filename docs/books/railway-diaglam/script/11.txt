@@ -1,0 +1,9 @@
+## 参考文献
+
+[^1]: Jörn Pachl, *Railway Operation and Control*, VTD Rail Publishing, 2002. 線路・車両・運転規則を結び、時間距離図、閉塞、信号、運用計画を安全な鉄道運行の基礎として解説する。本文第1幕、第5幕および終幕に対応する。
+
+[^2]: [国土交通省『鉄道の技術基準の整備』](https://www.mlit.go.jp/tetudo/tetudo_fr7_000036.html), 2026年8月1日参照. 鉄道技術基準省令とその解釈基準を案内する。本文第2幕の閉塞、信号、連動および故障時に安全側へ導く設備の位置づけに対応する。
+
+[^3]: Ingo A. Hansen and Jörn Pachl, eds., *Railway Timetabling & Operations: Analysis, Modelling, Optimisation, Simulation, Performance Evaluation*, 2nd ed., Eurailpress, 2014. ダイヤ設計、容量、余裕時分、運行分析、シミュレーションを扱う。本文第1幕、第3幕、第4幕の実行可能な時刻表と余裕時分の議論に対応する。
+
+[^4]: Rob M. P. Goverde, “A Delay Propagation Algorithm for Large-Scale Railway Traffic Networks,” *Transportation Research Part C: Emerging Technologies*, 18(3), 269–287, 2010, DOI: 10.1016/j.trc.2010.01.002. 初発遅延が時刻表ネットワークに二次遅延として波及する仕組みと、安定性の評価を扱う。本文第4幕および第6幕の遅延波及と運転整理に対応する。

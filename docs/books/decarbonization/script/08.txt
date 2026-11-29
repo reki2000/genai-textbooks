@@ -1,0 +1,65 @@
+## 参考文献
+
+本文中の物理・制度・数値に関する主要な典拠を挙げる。教材中のやる夫商事の数値（排出量、投資額、対策の費用対効果、ブラケット1個の算定、材料係数の幅、金額ベースの係数、限界係数の水準、冷媒の補充量）は、実在企業の実績ではなく、公開されている排出係数と一般的な相場から組み立てた架空の事例である。
+
+[^1]: [IPCC『AR6 第1作業部会報告書（自然科学的根拠）政策決定者向け要約』](https://www.ipcc.ch/report/ar6/wg1/), 2026年7月24日参照. 産業革命前と比べた人為起源の昇温（2011〜2020年平均で約1.1℃）、累積CO2排出量と昇温がほぼ比例するという知見（TCRE、1兆t炭素あたり約1.65℃＝1兆tCO2あたり約0.45℃）、および1.5℃に50%の確率で収めるための2020年初時点の残余カーボンバジェット約5,000億tCO2の出典。本文第2幕の「$1$ 兆tで $0.45\ \mathrm{℃}$」「$2.4$ 兆tで $1.08\ \mathrm{℃}$」の計算はここに基づく。メタンの地球温暖化係数（100年でおよそ28、20年でおよそ80）もこの報告書の評価の水準による。
+
+[^2]: [Global Carbon Project『Global Carbon Budget』](https://globalcarbonbudget.org/), 2026年7月24日参照. 世界の年間CO2排出量（化石燃料由来約370億t、土地利用変化を含め約410億t）と、排出のおよそ半分が海洋と陸域生態系に吸収されるという収支。本文の「年 $2.6\ \mathrm{ppm}$」の検算に対応する。
+
+[^3]: [NOAA Global Monitoring Laboratory『Trends in Atmospheric Carbon Dioxide』](https://gml.noaa.gov/ccgg/trends/), 2026年7月24日参照. 大気中CO2濃度の実測。産業革命前の約280 ppmから現在の420 ppm台への推移と、近年の年増加率がおよそ2.4〜2.5 ppmであることの出典。
+
+[^4]: [NASA NSSDCA『Venus Fact Sheet』](https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html), 2026年7月24日参照. 金星の太陽放射照度2601 W/m²、ボンドアルベド0.77、平均地表温度464℃。本文2-1で「太陽に近いから暑い」という説明が成り立たないことを示す反例に用いた。
+
+[^5]: [気象庁『気候変動監視レポート』](https://www.data.jma.go.jp/cpdinfo/monitor/), 2026年7月24日参照. 日本国内の猛暑日日数の長期増加傾向と冬日の減少傾向。本文2-3の「平均が動くと裾が跳ねる」という議論の実測的裏づけ。
+
+[^6]: [環境省『大気汚染防止法の概要』](https://www.env.go.jp/air/osen/), 2026年7月24日参照. 1968年制定、1970年のいわゆる公害国会での抜本改正、1974年の改正による総量規制の導入という経緯。本文3-1と終幕で、ばい煙規制が1970年代に段階的に強化された事例として参照した。
+
+[^7]: Garrett Hardin, "The Tragedy of the Commons", *Science*, Vol.162, No.3859 (1968), pp.1243-1248. 共有資源が個々の合理的行動によって過剰利用される構造を定式化した古典。本文3-1でやる夫が作った4社の利得表は、この構造を最小の数値例に落としたもの。
+
+[^8]: A. C. Pigou, *The Economics of Welfare*, Macmillan, 1920. 外部不経済に対して、その社会的費用に等しい課税を行うという考え方（ピグー税）の原典。炭素税の理論的な出発点にあたる。
+
+[^9]: [欧州委員会『EU Emissions Trading System (EU ETS)』](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_en), 2026年7月24日参照. 2005年開始の世界最大級のキャップ・アンド・トレード制度。本文3-2の価格水準（近年おおむね1tあたり60〜100ユーロ）の出典。
+
+[^10]: [World Bank『Carbon Pricing Dashboard』](https://carbonpricingdashboard.worldbank.org/), 2026年7月24日参照. 各国の炭素税・排出量取引の導入状況と価格水準の横断データ。スウェーデンが1991年から炭素税を導入し、現在1tあたり100ユーロを超える水準にあることを含む。
+
+[^11]: [環境省『地球温暖化対策のための税』](https://www.env.go.jp/policy/tax/), 2026年7月24日参照. 2012年10月導入、2016年4月に完全実施された税率はCO2排出量1tあたり289円。本文3-2でEU水準との桁の違いを示す数値。
+
+[^12]: [GXリーグ](https://gx-league.go.jp/), 2026年7月24日参照. 日本のGX推進枠組みと排出量取引制度（GX-ETS）の設計。一定規模以上の排出者を対象とする制度化の経緯を含む。
+
+[^13]: [欧州委員会『Carbon Border Adjustment Mechanism (CBAM)』](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en), 2026年7月24日参照. 2023年10月からの移行期間（報告義務のみ）を経て2026年から証書購入義務が始まる制度。対象は鉄鋼、アルミニウム、セメント、肥料、電力、水素。本文3-3のカーボンリーケージ対策として参照した。
+
+[^14]: [UNFCCC『What is the Kyoto Protocol?』](https://unfccc.int/kyoto_protocol), 2026年7月24日参照. 1997年採択、2005年発効。附属書I国のみに数値目標を課す設計、米国の未批准、カナダの2011年脱退。本文4-1の「削減率×カバー率」の議論の前提。
+
+[^15]: [UNFCCC『The Paris Agreement』](https://unfccc.int/process-and-meetings/the-paris-agreement), 2026年7月24日参照. 2015年採択、2016年発効。各国が自ら決定する貢献（NDC）の提出義務、透明性枠組みによる報告と専門家審査、5年ごとの更新と後退禁止、グローバル・ストックテイク。本文4-1・4-2の「緩くして何を強くしたか」の設計の出典。
+
+[^16]: [外務省『気候変動』](https://www.mofa.go.jp/mofaj/gaiko/kankyo/kiko/), 2026年7月24日参照. 日本のNDC（2030年度に2013年度比46%減、2035年度60%減、2040年度73%減）を含む、日本の気候外交上の立場。
+
+[^17]: [国立環境研究所 温室効果ガスインベントリオフィス](https://www.nies.go.jp/gio/), 2026年7月24日参照. 日本の温室効果ガス排出・吸収量の公式集計。本文4-1で用いた2013年度約14.1億t、2023年度約10.7億tという実績値の出典。
+
+[^18]: [GHG Protocol『Corporate Accounting and Reporting Standard』](https://ghgprotocol.org/corporate-standard), 2026年7月24日参照. スコープ1・2・3という三層の区分を定めた企業排出量算定の事実上の世界標準。本文5-1でやる夫が自力で組み立てた三層構造は、この規格の設計思想に対応する。
+
+[^19]: [GHG Protocol『Corporate Value Chain (Scope 3) Standard』](https://ghgprotocol.org/corporate-value-chain-scope-3-standard), 2026年7月24日参照. スコープ3の15カテゴリの定義。本文5-2で用いた購入した製品・サービス（カテゴリ1）、資本財（2）、輸送・配送（4）、廃棄物（5）、出張（6）、通勤（7）の区分。
+
+[^20]: [GHG Protocol『Scope 2 Guidance』](https://ghgprotocol.org/scope-2-guidance), 2026年7月24日参照. 電力由来排出のロケーション基準とマーケット基準という二つの算定方法と、両者の併記を求める規定。本文5-4と6-2の議論の前提。
+
+[^21]: [環境省・経済産業省『温室効果ガス排出量算定・報告・公表制度』](https://ghg-santeikohyo.env.go.jp/calc), 2026年7月24日参照. 都市ガス、ガソリン、軽油などの燃料別排出係数、電気事業者別排出係数、冷媒などに使われるハイドロフルオロカーボン類の地球温暖化係数の公表。本文で用いた都市ガス2.23 kg-CO2/m³、ガソリン2.32 kg-CO2/L、軽油2.58 kg-CO2/L、電力0.43 kg-CO2/kWh、業務用空調の冷媒1 kgあたりCO2およそ2 t分は、この体系に基づく代表的な値。
+
+[^22]: [RE100『Technical Criteria』](https://www.there100.org/), 2026年7月24日参照. 事業活動で使う電力を100%再生可能エネルギーにすることを目指す国際イニシアティブ。調達手段の要件と、追加性をめぐる基準の議論を含む。本文5-4の「追加性の階段」に対応。
+
+[^23]: [J-クレジット制度](https://japancredit.go.jp/), 2026年7月24日参照. 省エネルギー設備の導入や森林経営による排出削減・吸収量を国が認証しクレジット化する制度。方法論、認証量、平均落札価格が公開されている。本文3-2と5-4でやる夫が参照した価格水準の出典。
+
+[^24]: [Science Based Targets initiative『Corporate Net-Zero Standard』](https://sciencebasedtargets.org/), 2026年7月24日参照. ネットゼロを名乗る条件として、排出量の大部分をバリューチェーン内の実削減で達成し、残余排出のみを恒久的な除去で中和することを求める枠組み。本文5-4の回避と除去の区別、5-6の削減の順番に対応する。
+
+[^25]: [欧州議会・理事会指令 (EU) 2024/825](https://eur-lex.europa.eu/eli/dir/2024/825/oj), 2026年7月24日参照. 消費者のグリーン移行に向けた権利強化に関する指令。温室効果ガスのオフセットを根拠として製品が環境に中立・低負荷・正の影響を持つと主張することを禁じ、2026年9月27日から加盟国で適用される。本文5-4で参照した。
+
+[^26]: [ETH Zurich『Cost of direct air carbon capture to remain higher than hoped』](https://ethz.ch/en/news-and-events/eth-news/news/2024/03/cost-of-direct-air-carbon-capture-to-remain-higher-than-hoped.html), 2026年9月24日参照. 大気から直接CO2を回収する装置の費用について、稼働中の実機で1tあたり1,000〜1,300ドル、2050年でも230〜540ドルと見積もった研究の紹介。本文2-1と5-4の「1t 15万円ほど」はこの水準に基づく概算。
+
+[^27]: [就職みらい研究所『就職白書』](https://shushokumirai.recruit.co.jp/), 2026年7月24日参照. 学生の就職活動における企業選択の重視点や入社予定企業の決定理由を尋ねる調査。本文6-1で、意識を尋ねる設問と実際の決定行動を分けて読む必要があるという議論の参考として挙げた。
+
+[^28]: [International Aluminium Institute『Primary Aluminium Greenhouse Gas Emissions Intensity』](https://international-aluminium.org/statistics/greenhouse-gas-emissions-primary-aluminium/), 2026年9月24日参照. 一次アルミニウム地金の排出原単位の世界平均（2023年で1tあたり約14.8t CO2e）と、その値が製錬に使う電源によって大きく異なること。本文5-2の係数の幅と、5-5で再生地金との差を論じた根拠。再生地金の排出が新地金の数%から1割程度にとどまるという水準も、同協会の公表資料の範囲による。
+
+[^29]: [環境省『グリーン購入法』](https://www.env.go.jp/policy/hozen/green/g-law/), 2026年7月24日参照. 国等が物品を調達する際に環境負荷の低い製品を優先することを定めた法律。本文第4幕で、官公需向けの取引に要請が「入札の資格要件」という形で来る例として参照した。
+
+[^30]: [GHG Protocol『Product Life Cycle Accounting and Reporting Standard』](https://ghgprotocol.org/product-standard), 2026年9月24日参照. 製品1単位の排出を原材料から製造・輸送・使用・廃棄まで算定する規格。本文5-3の機能単位、配分の前に工程の細分化を検討する手順、配分法と感度の開示は、この規格とISO 14067が示す考え方に沿って組み立てた。
+
+[^31]: [環境省『排出原単位データベース』（グリーン・バリューチェーンプラットフォーム）](https://www.env.go.jp/earth/ondanka/supply_chain/gvc/estimate_05.html), 2026年9月24日参照. サプライチェーン排出量の算定に使う排出原単位集。積み上げベースの原単位と、産業連関表に基づく金額あたりの原単位があり、併用が望ましいとされる。本文5-3の「購入金額×平均係数」の算定はこの種の金額ベース原単位を想定した架空の数値例。

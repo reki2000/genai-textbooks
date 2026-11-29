@@ -1,0 +1,322 @@
+## 第4幕　形の道具箱（前編） ── 繰り返しとタイプ
+
+---
+### 4-1　手当12種 ── JSONBの誘惑
+
+@uae7b やらない夫
+カモメ製作所は好調で、従業員が30人から120人になった。
+人事制度も育って、手当が12種類に増えた。
+通勤、住宅、家族、資格、役職、寒冷地、夜勤、……。
+現行の設計は第1幕でお前が正規化した `employee_allowances`、
+1人1手当1行の縦持ちだ。現場から苦情が来ている。
+
+『社員1人の手当を見るのに、画面もSQLも12行相手にするのが面倒』
+『手当の種類を1個増やすたびにマスタ登録の手続きが要るのが面倒』。
+@end
+
+@u7d7e やる夫
+ふむ……最近のDBならこう書けるお。PostgreSQLには `jsonb` 型があるお[^10]
+
+```sql
+ALTER TABLE employees ADD COLUMN allowances jsonb;
+
+UPDATE employees SET allowances =
+    '{"通勤": 12000, "住宅": 20000, "資格": 5000}' WHERE emp_id = 101;
+```
+
+1人1行に戻って、手当は中に畳み込まれる。
+画面は1行取ればいいし、新しい手当はキーを増やすだけ。
+マスタ登録も要らない。**現場の苦情が両方消える**お。
+スキーマレス万歳だお。
+@end
+
+@u9de4 やらない夫
+半年運用したデータを、集計の前に検品しろ。
+
+```sql
+-- 半年後の実データ（の一部）
+-- emp_id=101: {"通勤": 12000, "住宅": 20000}
+-- emp_id=115: {"通勤": 8000, "住宅手当": 20000}
+-- emp_id=122: {"住宅 ": 20000, "通勤": "10,000"}
+```
+@end
+
+@u2de4 やる夫
+まずキーの種類を見るお
+
+```sql
+SELECT DISTINCT key AS 手当
+  FROM employees, jsonb_each_text(allowances)
+ ORDER BY key;
+```
+
+| 手当 |
+|--|
+| 住宅 |
+| 住宅手当 |
+| 住宅  |
+| 通勤 |
+
+『住宅』と『住宅手当』と『住宅 』（末尾に空白）が
+**別の手当として3種類に割れてる**お。
+
+次に月次集計を実行するお
+
+```sql
+SELECT key AS 手当, SUM(value::numeric) AS 総額
+  FROM employees, jsonb_each_text(allowances)
+ GROUP BY key;
+-- ERROR: invalid input syntax for type numeric: "10,000"
+```
+
+今度は結果表すら出ないお。122番の通勤が文字列 `"10,000"` だから、
+`::numeric` のキャストが **実行時エラーで集計全体を止めた**お。
+キーは名寄せで壊れ、値は型で壊れた。別々の事故だったんだお。
+
+……原因は分かるお。
+『マスタ登録が要らない』って喜んでたのは、
+**『DBがキーの綴りも値の型も検査しない』の言い換え** だったんだお。
+外部キー（foreign key）もCHECKもNOT NULLも、JSONの中には届かない。
+第2幕の武器庫の武器が、JSONの壁の内側では全部使えないお。
+@end
+
+@ucfa0 やらない夫
+そうだ。ではJSONBは常に悪か？
+逆の例を出す。給与明細の画面レイアウト設定──
+『どの項目をどの順で表示するか、ユーザーごとのカスタマイズ』を
+保存したいとする。これも縦持ちの正規化テーブルにするか？
+@end
+
+@ub81b やる夫
+レイアウト設定かお……。
+集計しない。検索もしない。他のテーブルと結合もしない。
+アプリが丸ごと読んで丸ごと書くだけ。
+構造はアプリの画面の都合でころころ変わる。
+
+……これは **JSONBでいい** お。
+むしろ正規化して `user_layout_items` テーブルなんか作ったら、
+画面の都合が変わるたびにALTER TABLEするお。
+
+見えてきたお。分かれ目は
+**『DBがその中身を理解する必要があるか』** だお。
+集計・検索・制約・結合の対象＝DBが意味を理解すべきもの → 列と行に開く。
+丸ごと預かって丸ごと返すだけの荷物 → JSONBの袋に入れていい。
+手当は源泉徴収にも社会保険の算定にも使う集計対象ど真ん中だから、
+行に開くのが正解。**やる夫のJSONB案は適用場所を間違えてた**んだお。
+@end
+
+@u62ce やらない夫
+配列型（array type）や複合型（composite type）も同じ物差しで測れる。
+順序だけが本質で個々の要素をDBが検索しない値──
+たとえば操作の座標列のようなもの──なら配列でいい。
+要素ごとに集計や参照整合が要るなら行だ。
+
+もう一つ、『マスタ登録が面倒』への正しい返答をしておけ。
+手当種別のような列挙は、CHECK制約やenum型で縛る手と、
+マスタテーブル＋外部キーで縛る手がある。違いは？
+@end
+
+@ub7d0 やる夫
+CHECKやenumは種別の追加が **ALTER（スキーマ変更）** になる。
+マスタテーブルなら追加は **INSERT（データ）** で済むお。
+手当は業務の人が増やしたい種類のものだから、
+スキーマ変更なしで増やせるマスタテーブル＋外部キーが合ってるお。
+『登録が面倒』の答えは検査を捨てることじゃなくて、
+**登録を安くすること** だったんだお
+
+```sql
+CREATE TABLE allowance_types (
+    type_id   integer PRIMARY KEY,
+    type_name text NOT NULL UNIQUE,
+    taxable   boolean NOT NULL     -- 課税対象か（通勤手当は非課税枠あり）
+);
+
+CREATE TABLE employee_allowances (
+    emp_id     integer REFERENCES employees,
+    type_id    integer REFERENCES allowance_types,
+    amount     numeric NOT NULL CHECK (amount >= 0),
+    valid_from date NOT NULL,
+    valid_to   date NOT NULL DEFAULT 'infinity',
+    PRIMARY KEY (emp_id, type_id, valid_from)
+);
+```
+
+あ、有効期間も最初からつけたお。
+手当だって『4月から住宅手当が変わる』が絶対来るお。第3幕と同じ病気だお。
+@end
+
+@u23a6 やらない夫
+転移が早くなってきたな。その調子だ。
+@end
+
+---
+### 4-2　正社員・パート・役員 ── タイプとテーブルの数
+
+@u26e0 やらない夫
+次の事件だ。カモメ製作所が工場ラインにパートタイマーを雇い始めた。
+さらに役員の報酬もシステムで扱いたいと言ってきた。
+整理するとこうなる。
+
+| 項目 | 正社員 | パート | 役員 |
+|--|--|--|--|
+| 氏名・振込口座 | ○ | ○ | ○ |
+| 基本給（月給） | ○ | − | − |
+| 等級 | ○ | − | − |
+| 時給・週所定時間 | − | ○ | − |
+| 役員報酬・就任日 | − | − | ○ |
+| 残業代 | ○ | ○ | −（対象外） |
+
+共通部分も大きいが、タイプ固有の項目もそれなりにある。どう持つ。
+@end
+
+@u63c7 やる夫
+全部 `employees` に足すお。使わない列はNULLにしておけばいいお
+
+```sql
+ALTER TABLE employees ADD COLUMN emp_type text;      -- '正社員' 'パート' '役員'
+ALTER TABLE employees ADD COLUMN grade integer;       -- 等級（正社員のみ）
+ALTER TABLE employees ADD COLUMN hourly_rate numeric; -- 時給（パートのみ）
+ALTER TABLE employees ADD COLUMN weekly_hours numeric;
+ALTER TABLE employees ADD COLUMN officer_since date;  -- 役員のみ
+```
+@end
+
+@ud621 やらない夫
+この行を受け入れられるか試せ
+
+```sql
+INSERT INTO employees (emp_id, name, emp_type, grade, hourly_rate)
+VALUES (201, '高橋', 'パート', 5, 1300);
+```
+@end
+
+@u29e2 やる夫
+パートなのに **等級5が入ってる**お。
+等級は正社員の給与テーブルを引くときのキーだから、
+うっかり参照されたら高橋さんに正社員の給与が計算されかねないお。
+NULLにすべき列に値が入るのを、この設計は止められない……。
+
+あと逆も嫌だお。正社員なのに `grade` がNULLの行。
+このNULLは『未入力のミス』なのか『何かの理由で非該当』なのか、
+見ただけじゃ区別できないお。
+@end
+
+@ud67d やらない夫
+NULLの病理も踏んだな。NULLは少なくとも3つの意味──
+**非該当**（パートに等級はそもそも無い）、**未入力**（あるはずだがまだ無い）、
+**不明**（あるが分からない）──を1つの記号に潰す。
+非該当のNULLだけでも設計から追い出せると、残りのNULLの意味が引き締まる。
+
+照会でも実害が出る。`WHERE grade = 5` に対して、
+`grade` がNULLの行は偽ではなくUNKNOWNになり、結果から落ちる。
+`grade <> 5` に変えても同じ行は戻らない。
+「5ではない全員」を取るならNULLの意味を決めたうえで
+`grade IS DISTINCT FROM 5` など、三値論理（three-valued logic）を意識して書く必要がある。
+
+選択肢を並べろ。テーブルをいくつにするかで3案ある。
+@end
+
+@ub80a やる夫
+整理するお。
+
+**案1：単一テーブル**（今の案）。全タイプ1テーブル、固有項目はNULL許容。
+
+**案2：クラステーブル**。共通部分を親テーブルに、固有部分をタイプ別の子テーブルに
+
+```sql
+CREATE TABLE employees (          -- 共通部分
+    emp_id   integer PRIMARY KEY,
+    name     text NOT NULL,
+    emp_type text NOT NULL
+);
+CREATE TABLE employee_regular (   -- 正社員の固有部分
+    emp_id integer PRIMARY KEY REFERENCES employees,
+    grade  integer NOT NULL
+);
+CREATE TABLE employee_parttime (  -- パートの固有部分
+    emp_id integer PRIMARY KEY REFERENCES employees,
+    hourly_rate numeric NOT NULL,
+    weekly_hours numeric NOT NULL
+);
+```
+
+**案3：具象テーブル**。共通テーブルを作らず、
+`regular_employees` `parttime_employees` `officers` の3テーブルを
+それぞれ全項目入りで独立に立てる。
+@end
+
+@u25b0 やらない夫
+トレードオフを表にしろ。行き当たりばったりで選ぶな。
+@end
+
+@u0782 やる夫
+書くお。
+
+| 観点 | 案1 単一テーブル | 案2 クラステーブル | 案3 具象テーブル |
+|--|--|--|--|
+| 不正データ（パートに等級） | 防げない | **NOT NULLで防げる** | **防げる** |
+| 全員の一覧・件数 | SELECT一発 | SELECT一発（親だけ） | **3テーブルのUNION** |
+| 給与明細からの外部キー | 張れる | 張れる（親へ） | **張れない**（相手が3つ） |
+| 1人の全情報 | 1行 | JOIN1回 | 1行 |
+| タイプ追加 | 列追加 | 子テーブル追加 | テーブル追加 |
+| タイプの移動 | UPDATE1発 | 子の行を差し替え | **行の引っ越し＝IDも変わる？** |
+
+案3は表を書いた時点で脱落だお。
+『全従業員』という概念がSQLから消えるのと、
+外部キーが張れないのが致命傷だお。給与明細は誰を指せばいいんだお。
+@end
+
+@uea20 やらない夫
+案1と案2は？　実は案1も、まだ弁護の余地がある。
+@end
+
+@ucc48 やる夫
+固有項目が少ないなら、案1にCHECK制約で防壁を作れるお
+
+```sql
+ALTER TABLE employees ADD CONSTRAINT type_shape CHECK (
+    (emp_type = '正社員' AND grade IS NOT NULL AND hourly_rate IS NULL)
+ OR (emp_type = 'パート' AND grade IS NULL AND hourly_rate IS NOT NULL)
+ OR (emp_type = '役員'   AND grade IS NULL AND hourly_rate IS NULL)
+);
+```
+
+タイプごとの『形』をCHECKで書き下すお。
+高橋さんの不正行は **これで弾ける**（✓不合格判定）し、
+正しい行は通る（✓合格判定）。
+固有項目が2〜3個ならこれで十分で、JOINも増えない。
+固有項目がタイプごとに5個も10個もあるなら、
+CHECKが化け物になるから案2に分ける。
+……つまり案1か案2かは、**固有部分の厚さで決める量の問題** だお。
+@end
+
+@ub7fd やらない夫
+良い整理だ。案1は単一テーブル継承（single table inheritance）、
+案2はクラステーブル継承（class table inheritance）として
+オブジェクトとリレーショナルの対応づけの定番に載っている[^11]。
+
+だが表の最下段、まだ答えていないな。**タイプの移動**。
+工場のパート高橋さんが、優秀だから正社員に登用されることになった。
+現実に頻発するイベントだ。案2で何が起きる。
+@end
+
+@u5815 やる夫
+`employee_parttime` の行を消して `employee_regular` に行を作る。
+親の `employees` の行は残るから、`emp_id` は変わらない……
+
+でも待つお。時給1,300円だった歴史はどこに行くんだお？
+子の行をDELETEしたら **原則IIに違反** だお。事実を消してるお。
+それに、そもそも……登用の前と後で高橋さんは『同じ従業員』なのかお？
+`emp_id` が変わらないのは当然のことなのかお？
+**IDが変わらないとは、何が同じだと言ってることなんだお？**
+@end
+
+@u89ce やらない夫
+────それだ。
+その問いが答えられないと、連絡3の田中──退職して戻ってくる男──も扱えない。
+保留にしておけ、3本目だ。第6幕で全部まとめて崩す。
+
+その前に、会社のほうが先に大事件を起こす。次の幕だ。
+@end
+
+---

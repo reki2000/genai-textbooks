@@ -1,0 +1,37 @@
+## 参考文献
+
+[^1]: [United States Postal Service『Airmail: A Brief History』](https://about.usps.com/who-we-are/postal-history/airmail.pdf), 2026年9月23日参照. 1918年から1927年までに航空郵便のパイロット34人が殉職した。回転灯による大陸横断の夜間航空路は1923年に着工し、1925年までにニューヨーク〜サンフランシスコ間が照明された（本文は年を省いた）。
+[^2]: [This Day in Aviation『24 September 1929』](https://www.thisdayinaviation.com/24-september-1929/), 2026年9月23日参照. ドゥーリトルが幌で覆った操縦席から計器だけで離陸・周回・着陸した。
+[^3]: [Federal Aviation Administration『AC 90-48D Pilots' Role in Collision Avoidance』](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-48D.pdf), 2026年9月23日参照. 物体を見て、航空機と認識し、衝突コースと判断し、回避を決め、操作して機体が反応するまでを合計12.5秒と見積もる。
+[^4]: [Wikipedia『Boeing Model 299』](https://en.wikipedia.org/wiki/Boeing_Model_299), 2026年9月23日参照. 1935年10月30日、突風ロックを掛けたまま離陸して墜落し、パイロット用チェックリストが生まれた。
+[^5]: [Wikipedia『Archie League』](https://en.wikipedia.org/wiki/Archie_League), 2026年9月23日参照. 1929年にセントルイスのランバート飛行場で旗を使って管制を始めた。
+[^6]: [National Air Traffic Controllers Association『Early Air Traffic Control Challenges』](https://natca.org/2017/05/12/early-air-traffic-control-challenges-2/), 2026年9月23日参照. 航空会社4社が1935年12月1日にニューアークで航空路交通管制の拠点を開き、1936年7月に商務省航空局が引き継いだ。
+[^7]: [Wikipedia『International Civil Aviation Organization』](https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization), 2026年9月23日参照. シカゴ条約は1944年12月7日に署名され、1947年4月4日の発効とともにICAOが発足した。
+[^8]: [Wikipedia『1956 Grand Canyon mid-air collision』](https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision), 2026年9月23日参照. 1956年6月30日、TWA2便とユナイテッド718便が管制空域外で衝突し128人が死亡した。1958年の連邦航空法制定の契機となった。
+[^9]: [Wikipedia『1960 New York mid-air collision』](https://en.wikipedia.org/wiki/1960_New_York_mid-air_collision), 2026年9月23日参照. 1960年12月16日、両機の128人と地上の6人の計134人が死亡した。
+[^10]: [Wikipedia『BOAC Flight 781』](https://en.wikipedia.org/wiki/BOAC_Flight_781), 2026年9月23日参照. 1954年1月のエルバ島沖と4月のナポリ沖（南アフリカ航空が英国海外航空から借りたコメット）の墜落。ファーンバラの水槽試験で、客室の開口部の角から始まる金属疲労が突き止められた。
+[^11]: [ICAO『Annex 13 — Aircraft Accident and Incident Investigation』](https://www.icao.int/sites/default/files/postalhistory/annex_13_aircraft_accident_and_incident_investigation.htm), 2026年9月23日参照. 調査の唯一の目的は事故・インシデントの防止であり、罪や責任を割り振ることではない、とする。
+[^12]: [Wikipedia『日本航空の歴史』](https://ja.wikipedia.org/wiki/日本航空の歴史), 2026年9月23日参照. 1951年8月1日設立、同年10月25日にノースウエスト航空から借りた機体と乗員で運航を始めた。
+[^13]: [Wikipedia『東京航空交通管制部』](https://ja.wikipedia.org/wiki/東京航空交通管制部), 2026年9月23日参照. 1959年7月1日、在日米軍から航空路管制業務の移管を完了した。
+[^14]: [Wikipedia『BOAC Flight 911』](https://en.wikipedia.org/wiki/BOAC_Flight_911), 2026年9月23日参照. 1966年3月5日、富士山の風下の激しい乱気流で空中分解し124人が死亡した。前月の全日空60便（133人）、前日のカナダ太平洋航空402便（64人）、11月の全日空533便（50人）の事故が同じ年に続いた。
+[^15]: [Wikipedia『全日空機雫石衝突事故』](https://ja.wikipedia.org/wiki/全日空機雫石衝突事故), 2026年9月23日参照. 1971年7月30日、全日空58便と航空自衛隊のF-86Fが衝突し162人が死亡した。同年8月7日の航空安全緊急対策要綱で訓練空域と航空路の分離、特別管制空域の拡大が決められた。
+[^16]: [Wikipedia『航空事故調査委員会』](https://ja.wikipedia.org/wiki/航空事故調査委員会), 2026年9月23日参照. 1974年1月11日に発足した常設の事故調査機関。2001年に航空・鉄道事故調査委員会、2008年に運輸安全委員会へ改組された。
+[^17]: [Wikipedia『Tenerife airport disaster』](https://en.wikipedia.org/wiki/Tenerife_airport_disaster), 2026年9月23日参照. 1977年3月27日、583人が死亡。以後「takeoff」は離陸許可とその取消にだけ使い、それ以外は「departure」と言うよう用語が改められた。
+[^18]: [NASA Technical Reports Server『Resource Management on the Flightdeck』（NASA CP-2120）](https://ntrs.nasa.gov/citations/19800013796), 2026年9月23日参照. 1979年6月にNASAが開いたワークショップの報告。
+[^19]: [Wikipedia『United Airlines Flight 173』](https://en.wikipedia.org/wiki/United_Airlines_Flight_173), 2026年9月23日参照. 1978年12月28日、車輪の表示の不具合への対応中に燃料が尽きて墜落し10人が死亡した。事故調査機関の勧告と1981年のユナイテッド航空のCRM訓練の開始も記す。
+[^20]: [Wikipedia『Japan Air Lines Flight 123』](https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_123), 2026年9月23日参照. 1985年8月12日、520人が死亡し4人が生存した。1978年6月2日の伊丹での尻もち事故後、ボーイング社による後部圧力隔壁の修理で当て板が二枚に分かれて入れられ、強度が不足した。
+[^21]: [Federal Register『Terrain Awareness and Warning System』（2000年3月29日）](https://www.govinfo.gov/content/pkg/FR-2000-03-29/html/00-7595.htm), 2026年9月23日参照. 背景説明で、1974年12月18日の規則により大型ジェット旅客機へ対地接近警報装置が義務づけられた経緯を述べる。
+[^22]: [Federal Aviation Administration『Delta Air Lines Flight 191, N726DA』](https://www.faa.gov/lessons_learned/transport_airplane/accidents/N726DA), 2026年9月23日参照. 1985年8月2日のダラスでのマイクロバースト事故と、地上のドップラー気象レーダーや機上のウィンドシア警報の導入の経緯。
+[^23]: [Federal Register『Traffic Alert and Collision Avoidance System』（2001年11月1日）](https://www.govinfo.gov/content/pkg/FR-2001-11-01/html/01-27340.htm), 2026年9月23日参照. 1987年の法律でTCAS IIの搭載が定められ、期限はのちに1993年12月30日まで延ばされた。セリトスの事故（1986年8月31日、82人死亡）の概要は [Wikipedia『1986 Cerritos mid-air collision』](https://en.wikipedia.org/wiki/1986_Cerritos_mid-air_collision) による。
+[^24]: [Wikipedia『China Airlines Flight 140』](https://en.wikipedia.org/wiki/China_Airlines_Flight_140), 2026年9月23日参照. 1994年4月26日、着陸復行モードに入った自動操縦と機首を下げようとする乗員が対立し、264人が死亡した。
+[^25]: [Wikipedia『日本航空機駿河湾上空ニアミス事故』](https://ja.wikipedia.org/wiki/日本航空機駿河湾上空ニアミス事故), 2026年9月23日参照. 2001年1月31日、907便で100人が負傷した。2002年の事故調査報告はICAOに回避勧告の優先を明確にするよう求めた。管制官2人は2008年の二審で有罪となり、2010年に最高裁が維持した。
+[^26]: [Wikipedia『2002 Überlingen mid-air collision』](https://en.wikipedia.org/wiki/2002_%C3%9Cberlingen_mid-air_collision), 2026年9月23日参照. 2002年7月1日、71人が死亡した。2003年にICAOは回避勧告を管制指示に優先させる規則を整えた。管制官は2004年2月24日に遺族の一人に殺害された。
+[^27]: [NASA『ASRS Immunity Policies』](https://asrs.arc.nasa.gov/overview/immunity.html), 2026年9月23日参照. 期限内に報告した過失による違反に限られた免責を与え、事故・犯罪・故意の違反は除く。TWA514便（1974年12月1日、92人死亡）と六週間前のユナイテッド機の事例は [Wikipedia『TWA Flight 514』](https://en.wikipedia.org/wiki/TWA_Flight_514) による。
+[^28]: [国土交通省『航空安全情報自発報告制度（VOICES）の運用開始について』](https://www.mlit.go.jp/report/press/kouku02_hh_000075.html), 2026年9月23日参照. 2014年7月10日に運用を始め、航空輸送技術研究センターが運営する。
+[^29]: [ICAO『Annex 19 — Safety Management』](https://www.icao.int/sites/default/files/postalhistory/annex_19_safety_management.htm), 2026年9月23日参照. 2013年2月25日に採択され、同年11月14日から適用された。
+[^30]: [国土交通省『運輸安全マネジメント制度の概要』](https://www.mlit.go.jp/unyuanzen/outline.html), 2026年9月23日参照. 2006年10月に導入された。国の航空安全プログラム（2014年4月適用）は [国土交通省『航空安全プログラム』](https://www.mlit.go.jp/koku/koku_tk2_000003.html) による。
+[^31]: [EUROCONTROL『Celebrating 20 years of Reduced Vertical Separation Minimum』](https://www.eurocontrol.int/article/celebrating-20-years-reduced-vertical-separation), 2026年9月23日参照. ヨーロッパは2002年1月24日に導入した（アメリカは2005年1月、日本の国内空域は2005年9月）。安全目標値は [ICAO『AFI Reduced Vertical Separation Minimum (RVSM) Safety Policy』](https://www.icao.int/sites/default/files/ESAF/Documents/RVSM/safety_policy.pdf) による。ICAOの指針に従い、垂直方向の衝突リスクを飛行1時間あたり $5 \times 10^{-9}$ 回、そのうち高度維持性能に起因する分を $2.5 \times 10^{-9}$ 回の致命的事故以下とする。
+[^32]: [Wikipedia『航空交通管制部』](https://ja.wikipedia.org/wiki/航空交通管制部), 2026年9月23日参照. 2018年に神戸航空交通管制部が発足し、2025年3月20日に高い空と低い空の上下分離による再編が完了した。長期計画CARATSは [国土交通省『CARATS 将来の航空交通システムに関する長期ビジョン』](https://www.mlit.go.jp/koku/koku_CARATS.html) による。
+[^33]: [Wikipedia『2024 Haneda Airport runway collision』](https://en.wikipedia.org/wiki/2024_Haneda_Airport_runway_collision), 2026年9月23日参照. 経過報告の要点、乗客乗員379人が8つのうち3つの非常口から脱出したこと、機内放送が使えずメガホンと肉声で誘導したこと、脱出完了が当初発表の18分後ではなく衝突の約11分後だったことを記す。
+[^34]: [国土交通省『羽田空港航空機衝突事故を受けた緊急対策について』](https://www.mlit.go.jp/report/press/kouku13_hh_000139.html), 2026年9月23日参照. 出発機への離陸順番の伝達の停止、管制の監視体制の強化などの緊急対策。
+[^35]: [運輸安全委員会『航空事故の調査状況』](https://jtsb.mlit.go.jp/jtsb/aircraft/investigation.php?sort=desc), 2026年9月23日参照. 2026年9月時点で本件は調査中。経過報告は2024年12月25日と2025年12月25日に公表された。

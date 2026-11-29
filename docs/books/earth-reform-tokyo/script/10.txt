@@ -1,0 +1,59 @@
+## 参考文献
+
+[^1]: [NOAA National Centers for Environmental Information『Hypsographic Curve of Earth's Surface from ETOPO1』](https://www.ncei.noaa.gov/sites/default/files/2023-01/Hypsographic%20Curve%20of%20Earth%E2%80%99s%20Surface%20from%20ETOPO1.pdf), 2026年8月29日参照. 地球表面の高度分布は二峰性で、頻度の山は海面のすぐ上と水深4000m台の二つに分かれる。海洋が地球表面の約71%を占めること、深海底の大部分が水深4km前後にあることを確認した。元データは[NOAA NCEI『ETOPO Global Relief Model』](https://www.ncei.noaa.gov/products/etopo-global-relief-model)。
+
+[^2]: [U.S. Geological Survey『How does present glacier extent and sea level compare to the extent of glaciers and global sea level during the Last Glacial Maximum (LGM)?』](https://www.usgs.gov/faqs/how-does-present-glacier-extent-and-sea-level-compare-extent-glaciers-and-global-sea-level), 2026年8月29日参照. 最終氷期最盛期の海面が現在よりおよそ120〜130m低かったこと、そのとき大陸棚が広く陸化したことを確認した。本文の露出面積2000万km²台は、この低海面と大陸棚の広がりからの概算である。
+
+[^3]: [U.S. Geological Survey『What is a tectonic plate?（This Dynamic Earth）』](https://pubs.usgs.gov/gip/dynamic/tectonic.html), 2026年8月29日参照. 海洋地殻が薄く（およそ5〜7km）、大陸地殻がはるかに厚い（場所により100km近い）こと、氷山のように大陸が深い「根」を持つことを確認した。本文の密度2.8・2.9・3.3g/cm³は教科書的な代表値であり、実際の値には幅がある。
+
+[^4]: [Ge, R. et al.『Earth's early continental crust formed from wet and oxidizing arc magmas』Nature 623, 334–339](https://www.nature.com/articles/s41586-023-06552-0), 2023年. 太古代の花崗岩質マグマが現代の島弧マグマに近い含水量と酸化状態を持っていたとする研究。初期大陸地殻の成因をめぐる議論の一例として本文で触れた。決着した問題ではない。
+
+[^5]: [Hawkesworth, C. J. et al.『Growth, destruction, and preservation of Earth's continental crust』Earth-Science Reviews](https://nora.nerc.ac.uk/id/eprint/517413/1/EARTH_2017_71_Original_V1.pdf), 2017年. 大陸地殻の生成・破壊・保存の速度は見積もりの幅が大きく、正味の成長率は年に数km³のオーダーで議論されている。本文の20億年はこの桁を用いた概算である。
+
+[^6]: [U.S. Geological Survey『Alfred Lothar Wegener: Moving continents（This Dynamic Earth）』](https://pubs.usgs.gov/gip/dynamic/wegener.html), 2026年8月29日参照. 1912年に32歳の気象学者ウェゲナーが大陸移動説を2本の論文で提示し、離れた大陸に一致する化石、地質構造の対応などを証拠として挙げたこと、約2億年前に超大陸パンゲアが分裂を始めたと論じたことを確認した。
+
+[^7]: [U.S. Geological Survey『Historical perspective（This Dynamic Earth）』](https://pubs.usgs.gov/gip/dynamic/historical.html), 2026年8月29日参照. ウェゲナーの説が、大陸を動かす機構を示せなかったために広く嘲笑されたこと、第二次大戦後の技術がもたらした証拠と合わさって初めてプレートテクトニクスとして受け入れられたことを確認した。
+
+[^8]: [和達清夫「深層地震の存在と其の研究」『気象集誌』第2輯5巻6号, 119–145](https://www.jstage.jst.go.jp/article/jmsj1923/5/6/5_6_119/_article/-char/ja/), 1927年. 深さ数百kmの地震が実在することを、観測網のデータから示した論文。当時は地下深部の岩石は流動するので地震は起きないとされていた。
+
+[^9]: Benioff, H.「Seismic evidence for the fault origin of oceanic deeps」*Geological Society of America Bulletin* 60(12), 1837–1856, 1949年. 海溝から大陸側の地下へ傾斜する巨大構造を、トンガ・ケルマデックや南米の地震分布から論じた。和達の先行研究と合わせ、この地震帯は現在「和達―ベニオフ帯」と呼ばれ、沈み込む冷たいスラブの内部で起きていると理解されている。
+
+[^10]: [American Institute of Physics『Marie Tharp's Discovery of the Mid Ocean Ridge Rift Valley in 1952』](https://www.aip.org/library/marie-tharps-discovery-of-the-mid-ocean-ridge-rift-valley-in-1952), 2026年8月29日参照. サープが1952年に大西洋中央海嶺の中軸谷を測深断面から見いだしたこと、当初ヒーゼンに退けられたこと、海底の震源分布が同じ谷に沿うと分かったことが転機となったことを確認した。
+
+[^11]: Hess, H. H.「History of Ocean Basins」*Petrologic Studies: A Volume in Honor of A. F. Buddington*, Geological Society of America, 599–620, 1962年. 海嶺で新しい海洋底が作られ、左右へ運ばれ、海溝で内部へ戻るという海洋底拡大の筋書きを示した。ヘス自身はこれを「地球の詩（geopoetry）」と呼び、仮説であることを断っている。
+
+[^12]: [Geological Society of London『Frederick Vine and Drummond Matthews』](https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Vine-and-Matthews.html), 2026年8月29日参照. 1963年の論文「Magnetic anomalies over oceanic ridges」（*Nature* 199, 947–949）で、海嶺をはさむ対称な磁気異常の縞を、地磁気逆転と海洋底拡大の組合せで説明した。
+
+[^13]: [Government of Canada『87. Seafloor Spreading (1963)』](https://science.gc.ca/site/science/en/educational-resources/history-geological-survey-canada-175-objects/87-seafloor-spreading-1963), 2026年8月29日参照. モーリーが1963年初頭に同じ着想を投稿したが掲載されず、ヴァインとマシューズが先に公表されたこと、現在は三者の名を冠して呼ばれることを確認した。
+
+[^14]: McKenzie, D. and Parker, R. L.「The North Pacific: an example of tectonics on a sphere」*Nature* 216, 1276–1280, 1967年. 球面上の剛体ブロックの運動をオイラーの定理で記述し、北太平洋の地震のすべり方向のデータで検証した。解説は[European Geosciences Union『TS Must-Read – McKenzie and Parker (1967)』](https://blogs.egu.eu/divisions/ts/2020/09/30/ts-must-read-papers-mckenzie-and-parker-1967/)を参照した。
+
+[^15]: [Geological Society of London『Plate Tectonic Stories』](https://blog.geolsoc.org.uk/2017/10/12/plate-tectonic-stories/), 2026年8月29日参照. 1960年代後半にプレートテクトニクスがまとまるまでの経緯。マッケンジーとパーカーの数か月前に、ジェイソン・モーガンが同じ剛体プレートの枠組みへ独立に到達している。
+
+[^16]: [Schellart, W. P.『Driving Forces: Slab Pull, Ridge Push』Encyclopedia of Earth Sciences Series, Springer](https://link.springer.com/content/pdf/10.1007/978-94-007-6644-0_105-1.pdf), 2026年8月29日参照. スラブプル、リッジプッシュ、マントル対流など駆動力の整理。多くの見積もりでスラブプルが最大の寄与とされること、沈み込む縁を多く持つプレートほど速いことを確認した。
+
+[^17]: [Hillier, J. K. and Watts, A. B.『Global distribution of seamounts from ship-track bathymetry data』ほか海洋底の深さ―年代関係に関する研究](https://academic.oup.com/gji/article/166/2/553/562527), 2026年8月29日参照. 海洋底の水深が年代の平方根に比例して増えること、比例係数が100万年の平方根あたりおよそ350m（近年の再解析では320m前後とする見積もりもある）、海嶺軸の深さが約2500mであることを確認した。この関係は約8000万年より古い海底ではずれてくる。
+
+[^18]: [U.S. Geological Survey『The Himalayas: Two continents collide（This Dynamic Earth）』](https://pubs.usgs.gov/gip/dynamic/himalaya.html), 2026年8月29日参照. インドとユーラシアの衝突が約4000万〜5000万年前に始まったこと、両者の密度がほぼ等しいため一方が沈み込めず、上方への衝上でヒマラヤができたこと、衝突後にインドの北上速度がおよそ半減したことを確認した。
+
+[^19]: [Gallen, S. F., Wegmann, K. W. and Bohnenstiehl, D. R.『Miocene rejuvenation of topographic relief in the southern Appalachians』GSA Today 23(2), 4–10](https://www.geosociety.org/gsa-today/february-2013/miocene-rejuvenation-of-topographic-relief-in-the-southern-appalachians), 2013年. 2億年以上テクトニックな駆動を受けていないとされる南部アパラチアの地形が、中新世以降に起伏を150%以上増していると論じた研究。本文の「$U=0$ という仮定こそがあやしい」に対応する。決着した問題ではない。
+
+[^20]: [NASA Earth Observatory『The Braided Brahmaputra』](https://earthobservatory.nasa.gov/images/147591/the-braided-brahmaputra), 2026年8月29日参照. ブラマプトラ川が急峻な高山地帯を出て勾配の緩い谷に入ると流路が網状に分かれ、砂州を作ること、単位面積あたりの土砂量が世界有数であることを確認した。
+
+[^21]: [NASA Earth Observatory『Bangladesh』](https://science.nasa.gov/earth/earth-observatory/bangladesh-77364/), 2026年8月29日参照. バングラデシュを覆う堆積物の大部分が、この1万年ほどのあいだに置かれた若いものであることを確認した。
+
+[^22]: [Dunn, F. E. et al.『Sediment delivery to sustain the Ganges-Brahmaputra delta under climate change and anthropogenic impacts』Nature Communications 14, 2429](https://www.nature.com/articles/s41467-023-38057-9), 2023年. ガンジス・ブラマプトラ水系の年間土砂量が10億tの桁であること、供給源の内訳（ブラマプトラ約52%、ガンジス約35%）を確認した。本文の年0.38km³はこの値と岩石密度2.65t/m³からの換算で、堆積物の間隙は考慮していない。
+
+[^23]: [International Ocean Discovery Program『Expedition 354 summary: Bengal Fan』](https://publications.iodp.org/proceedings/354/101/354_101.html), 2026年8月29日参照. ベンガル海底扇状地が世界最大の海底扇状地で、体積が1250万km³の桁であることを確認した。ヒマラヤの削剥量と堆積量の収支については[Métivier, F. et al.『The Himalaya-Bengal Fan Denudation-Accumulation System during the past 20 Ma』The Journal of Geology 104(2)](https://www.journals.uchicago.edu/doi/abs/10.1086/629812), 1996年も参照した（過去2000万年で削剥7.1×10⁶km³、堆積7.4×10⁶km³とほぼ釣り合う）。
+
+[^24]: [産業技術総合研究所 地質調査総合センター『都市域の地質地盤図「東京都区部」 第6章 沖積層』](https://gbank.gsj.jp/urbangeol/data/explanatory/Tokyo/GSJ_DBS_URG_Explanatory_Tokyo_Chapter6_20210521.pdf), 2026年8月29日参照. 5万本を超えるボーリング資料から、最終氷期に刻まれた埋没谷の地形と、その上を埋めた軟らかい沖積層の分布を復元している。現在の荒川付近に沿う古東京川の谷などが本文に対応する。
+
+[^25]: [小松原純子「東京低地の沖積層」『GSJ地質ニュース』Vol.10 No.7, 148–152](https://www.gsj.jp/data/gcn/gsj_cn_vol10.no7_p148-152.pdf), 2021年. 谷底の礫層、三角州の堆積物、縄文海進期の内湾の泥、高海面期以後の堆積物という重なりと、それぞれの年代を確認した。本文の埋積速度は、この層厚と年代からの概算である。
+
+[^26]: [国土地理院『土地の成り立ちから災害リスクを知る』](https://maps.gsi.go.jp/help/intro/school/naritachi.html), 2026年8月29日参照. 台地・段丘と谷底平野では河川氾濫のリスクが大きく異なるなど、地形分類が身のまわりの災害リスクに直結することを確認した。地形分類の閲覧手段は[国土地理院『ベクトルタイル「地形分類」』](https://www.gsi.go.jp/bousaichiri/lfc_index.html)も参照した。
+
+[^27]: [Encyclopædia Britannica『Coastline paradox』](https://www.britannica.com/science/coastline-paradox), 2026年8月29日参照. 物差しを100kmにするとイギリスの海岸線は約2800km、50kmにすると約3400kmになること、一般に採用されるフラクタル次元が約1.25であることを確認した。リチャードソンがこの問題に気づいた発端は、ポルトガルとスペインが自国と相手国の国境長を987kmと1214kmと別々に報告していたことだった。
+
+[^28]: [NASA Jet Propulsion Laboratory『NASA's Magellan Mission Reveals Possible Tectonic Activity on Venus』](https://www.jpl.nasa.gov/news/nasas-magellan-mission-reveals-possible-tectonic-activity-on-venus/), 2026年8月29日参照. 金星には地球のようなプレートに分かれた構造は無いが、地下からの物質によって表面が変形し続けていることを確認した。
+
+[^29]: [Lowell Observatory『Olympus Mons: The Biggest Hotspot in the Solar System』](https://lowell.edu/olympus-mons-the-biggest-hotspot-in-the-solar-system/), 2026年8月29日参照. オリンポス山の高さが約22kmであること、火星にはプレート運動が無いため火山が同じ位置に積み上がり続けたのに対し、地球ではプレートが古い火山を熱源から運び去るため一つの山が巨大化しにくいことを確認した。

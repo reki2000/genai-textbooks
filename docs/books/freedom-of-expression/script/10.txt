@@ -1,0 +1,41 @@
+## 参考文献
+
+[^1]: John Milton, *Areopagitica*, 1644; John Stuart Mill, *On Liberty*, 1859, Chapter II. 出版前許可制への批判と、反論可能性を残すことが真理認識に果たす役割について、本文3-1に対応する。
+
+[^2]: Alexander Meiklejohn, *Free Speech and Its Relation to Self-Government*, Harper, 1948. 表現の自由を民主的自治の成立条件として捉える議論。本文3-1に対応する。
+
+[^3]: 衆議院・参議院の国会会議録に残る1961年の嶋中事件をめぐる議論、および表現への脅迫が出版社・媒体へ与える萎縮効果に関する議論を参照。本文3-2では事件の被害状況を再現せず、暴力による拒否権という制度的問題に限定した。
+
+[^4]: Joel Feinberg, *The Moral Limits of the Criminal Law, Volume 2: Offense to Others*, Oxford University Press, 1985. 不快を理由とする規制について、回避可能性、強度、持続時間、社会的価値などを考慮する枠組み。本文4-1に対応する。
+
+[^5]: Catharine A. MacKinnon, *Only Words*, Harvard University Press, 1993; *American Booksellers Association, Inc. v. Hudnut*, 771 F.2d 323 (7th Cir. 1985), aff'd, 475 U.S. 1001 (1986). 性的表現を社会的従属の実践として捉える議論と、思想内容を理由とする規制への憲法上の反論。本文4-1に対応する。
+
+[^6]: 日本国憲法21条。集会、結社、言論、出版その他一切の表現の自由を保障し、検閲を禁止する。e-Gov法令検索「日本国憲法」 https://laws.e-gov.go.jp/law/321CONSTITUTION
+
+[^7]: 「児童買春、児童ポルノに係る行為等の規制及び処罰並びに児童の保護等に関する法律」7条。自己の性的好奇心を満たす目的での所持等を処罰対象とする。e-Gov法令検索 https://laws.e-gov.go.jp/law/411AC0100000052/
+
+[^8]: *New York v. Ferber*, 458 U.S. 747 (1982); *Ashcroft v. Free Speech Coalition*, 535 U.S. 234 (2002). 前者は実在児童を用いた性的虐待記録の規制を認め、後者は実在児童を用いない仮想表現を広く含む規制の過度の広汎性を問題とした。本文6-1に対応する。
+
+[^9]: 刑法175条。わいせつな文書、図画、電磁的記録に係る記録媒体等の頒布、公然陳列等を処罰する。e-Gov法令検索「刑法」。
+
+[^10]: 最高裁判所大法廷判決1957年3月13日、いわゆるチャタレー事件。刑法175条と憲法21条の関係、およびわいせつ概念について判断した。裁判所ウェブサイト判例集。
+
+[^11]: *Miller v. California*, 413 U.S. 15 (1973); European Convention on Human Rights, Article 10; European Court of Human Rights, *Handyside v. the United Kingdom*, Judgment of 7 December 1976. 欧州人権条約10条は表現の自由と、法律に基づく必要かつ比例的な制限の枠組みを置く。https://www.echr.coe.int/documents/d/echr/convention_ENG
+
+[^12]: Convention on the Rights of Persons with Disabilities, Articles 8 and 21. 固定観念・偏見への対抗と、障害者の表現・情報アクセスの保障を併せて定める。United Nations, https://social.desa.un.org/issues/disability/crpd/convention-on-the-rights-of-persons-with-disabilities-articles
+
+[^13]: International Covenant on Civil and Political Rights, Article 19; Human Rights Committee, General Comment No. 34, CCPR/C/GC/34, 2011. 表現制限について法律上の根拠、正当な目的、必要性を要求し、意見を持つ自由への制限を認めない。https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+
+[^14]: 最高裁判所大法廷判決1986年6月11日、いわゆる北方ジャーナル事件。表現行為の事前差止めが厳格な要件の下でのみ許されることを示した。裁判所ウェブサイト判例集。
+
+[^15]: European Convention on Human Rights, Article 10; European Court of Human Rights, *Handyside v. the United Kingdom*. 表現の自由が、好意的・無害な情報だけでなく、衝撃や反感を呼ぶ表現にも及ぶという原則と、民主社会で必要な比例的制限の枠組み。Council of Europe, https://www.coe.int/en/web/human-rights-convention/expression
+
+[^16]: Human Rights Committee, General Comment No. 34, para. 48. 冒涜禁止法等について、自由権規約20条2項に該当する場合などを除き、宗教・信条への不敬を禁ずる一般的規制は規約と両立しにくいとする。
+
+[^17]: Office of the United Nations High Commissioner for Human Rights, *Rabat Plan of Action*, 2012. 扇動判断について、文脈、発言者、意図、内容、到達範囲、危害発生の可能性という6要素の高い閾値を示す。https://www.ohchr.org/en/documents/outcome-documents/rabat-plan-action
+
+[^18]: Constitution of the People's Republic of China, Articles 35, 51, 53 and 54. 言論・出版等の自由と、国家・社会・集団の利益、公共秩序、社会道徳、国家の安全・名誉・利益に関する規定。中国政府英訳 https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html
+
+[^19]: Constitution of India, Article 19. 表現の自由を保障するとともに、国家の安全、公共秩序、品位・道徳、名誉毀損、犯罪扇動等を合理的制限の根拠として列挙する。Government of India, Legislative Department, https://www.legislative.gov.in/
+
+[^20]: American Convention on Human Rights, Article 13. 表現の自由を保障し、原則として事前検閲を禁じ、事後責任を中心とする。公的興行について児童・青少年の道徳的保護を目的としたアクセス規制の例外を置く。Organization of American States, https://www.oas.org/dil/treaties_b-32_american_convention_on_human_rights.pdf

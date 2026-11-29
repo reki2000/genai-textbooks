@@ -1,0 +1,258 @@
+## 第6幕　光が方程式から現れる
+
+---
+### 6-1　源がなくても場は残れるか
+
+@u3141 やる夫
+電荷がなければ電場はなく、電流や磁石がなければ磁場もない。
+真空は空っぽだお。
+@end
+
+@uf768 やらない夫
+変化する磁場が電場を作り、変化する電場が磁場を作る。
+一度、変化する電磁場を作った後、源から離れた場所ではどうなる。
+@end
+
+@u7d97 やる夫
+電荷も電流もない場所でも、変化する電場が磁場を作り、その磁場の変化が電場を作れる。
+互いを生みながら進めるかもしれない。
+@end
+
+@u5494 やらない夫
+これまでの法則をまとめろ。
+@end
+
+@u884c やる夫
+電荷が電場の源になるガウスの法則。
+
+$$\nabla\cdot\mathbf E=\frac{\rho}{\varepsilon_0}$$
+
+磁気単極子が存在しないことを表す法則。
+
+$$\nabla\cdot\mathbf B=0$$
+
+変化する磁場が渦状の電場を作るファラデーの法則。
+
+$$\nabla\times\mathbf E
+=-\frac{\partial\mathbf B}{\partial t}$$
+
+電流と変化する電場が渦状の磁場を作るアンペール＝マクスウェルの法則。
+
+$$\nabla\times\mathbf B
+=\mu_0\mathbf J
++\mu_0\varepsilon_0\frac{\partial\mathbf E}{\partial t}$$
+@end
+
+@uc58f やらない夫
+4本をまとめてマクスウェル方程式（Maxwell's equations）と呼ぶ。
+@end
+
+@u75c9 やる夫
+最初から完成形を暗記するとバラバラに見えるけど、ここまでの失敗を並べると意味が違うお。
+
+1. 電荷は電場の湧き出しになる。
+2. 磁場には湧き出しがなく、線は閉じる。
+3. 磁束の変化は電場の渦を作る。
+4. 電流と電束の変化は磁場の渦を作る。
+@end
+
+@ue3ea やらない夫
+真空中で電荷密度 $\rho=0$、電流密度 $\mathbf J=0$ とすると。
+@end
+
+@u7942 やる夫
+源の項が全部落ちるお。
+
+$$\nabla\cdot\mathbf E=0$$
+
+$$\nabla\cdot\mathbf B=0$$
+
+$$\nabla\times\mathbf E
+=-\frac{\partial\mathbf B}{\partial t}$$
+
+$$\nabla\times\mathbf B
+=\mu_0\varepsilon_0\frac{\partial\mathbf E}{\partial t}$$
+
+源がなくても、時間変化する電場と磁場は結びついている。
+@end
+
+---
+### 6-2　電場の波動方程式
+
+@udf8a やらない夫
+ファラデーの法則の両辺に、さらに回転 $\nabla\times$ を作用させろ。
+@end
+
+@u3dc6 やる夫
+左辺は渦の渦になるお。
+右辺は時間微分と順番を入れ替えて、
+
+$$\nabla\times(\nabla\times\mathbf E)
+=-\frac{\partial}{\partial t}(\nabla\times\mathbf B)$$
+
+右辺の $\nabla\times\mathbf B$ にアンペール＝マクスウェルの法則を入れると、$\mathbf B$ が消えて $\mathbf E$ だけになるお。
+
+$$\nabla\times(\nabla\times\mathbf E)
+=-\mu_0\varepsilon_0\frac{\partial^2\mathbf E}{\partial t^2}$$
+
+でも左辺の「渦の渦」が何なのか分からないお。
+@end
+
+@u22ec やらない夫
+そこは電磁気ではなく、ベクトル解析側で片付いている恒等式を借りる。
+
+$$\nabla\times(\nabla\times\mathbf E)
+=\nabla(\nabla\cdot\mathbf E)-\nabla^2\mathbf E$$
+
+$\nabla^2$ は各成分を2階微分して足す演算子で、その点の値が周囲の平均からどれだけずれているかを測る。
+@end
+
+@u4a68 やる夫
+導出はしないで、道具として使うということかお。
+@end
+
+@ua7d9 やらない夫
+そうだ。
+どの成分で書き下しても等しくなることは確かめられる。
+第1項に、さっき真空で消した式が使える。
+@end
+
+@u3af4 やる夫
+真空では $\nabla\cdot\mathbf E=0$ だから、第1項が丸ごと落ちるお。
+
+$$-\nabla^2\mathbf E
+=-\mu_0\varepsilon_0\frac{\partial^2\mathbf E}{\partial t^2}$$
+
+したがって、
+
+$$\nabla^2\mathbf E
+-\mu_0\varepsilon_0\frac{\partial^2\mathbf E}{\partial t^2}=0$$
+@end
+
+@u18c4 やらない夫
+これはどんな方程式だ。
+@end
+
+@uf634 やる夫
+一般的な波動方程式（wave equation）、
+
+$$\nabla^2\psi-\frac{1}{v^2}\frac{\partial^2\psi}{\partial t^2}=0$$
+
+と同じ形だお。
+だから電場は速度、
+
+$$v=\frac{1}{\sqrt{\mu_0\varepsilon_0}}$$
+
+で伝わる波を持つ。
+@end
+
+@u7e32 やらない夫
+磁場についても同様に。
+@end
+
+@ud79d やる夫
+
+$$\nabla^2\mathbf B
+-\mu_0\varepsilon_0\frac{\partial^2\mathbf B}{\partial t^2}=0$$
+
+磁場も同じ速度の波になる。
+@end
+
+@u0b44 やらない夫
+$\mu_0$ と $\varepsilon_0$ は、磁気と電気の実験から測定できる定数だ。
+値を代入すると。
+@end
+
+@u7baf やる夫
+
+$$\frac{1}{\sqrt{\mu_0\varepsilon_0}}
+\approx3.00\times10^8,\mathrm{m/s}$$
+
+……光速と同じだお。
+@end
+
+@uec8b やらない夫
+偶然だと思うか。
+@end
+
+@u34a5 やる夫
+電荷、電流、磁石、誘導を説明するために方程式を整えただけなのに、そこから波が出て、その速度が光速になった。
+光が電磁波だと考えるしかないお。
+@end
+
+@u78d0 やらない夫
+マクスウェルが到達した統一だ。
+@end
+
+@u8df0 やる夫
+電気と磁気を統合したら、その外側にあると思っていた光まで同じ現象だった。
+かなり大きな再発見だお。
+@end
+
+---
+### 6-3　電場と磁場はどう波打つか
+
+@uf235 やらない夫
+真空中を $x$ 方向へ進む平面波を考える。
+電場が $y$ 方向に振動すると、磁場はどちら向きになる。
+@end
+
+@u4163 やる夫
+ファラデーの法則とアンペール＝マクスウェルの法則を満たすには、磁場は $z$ 方向。
+$\mathbf E$、$\mathbf B$、進行方向は互いに直交する。
+@end
+
+@u042d やらない夫
+進行方向は。
+@end
+
+@u1cc1 やる夫
+
+$$\mathbf S=\frac{1}{\mu_0}\mathbf E\times\mathbf B$$
+
+だから $\mathbf E\times\mathbf B$ の向き。
+電磁波はエネルギーを運ぶ。
+@end
+
+@u3aae やらない夫
+電場と磁場の大きさの関係は。
+@end
+
+@uc702 やる夫
+
+$$E=cB$$
+
+電場と磁場は同じ位相で振動し、一方だけが先に生まれて他方が遅れて追いかけるわけではない。
+互いに整合した1つの波だお。
+波の形は図9の通りだお。
+@end
+
+[![電磁波では電場と磁場が同じ位相で直交して振動し、E×Bの向きへ進む](figs/fig6-3-em-wave.svg)](figs/fig6-3-em-wave.svg)
+図9：電磁波の電場と磁場。両者は同じ位相で直交して振動し、波はE×Bの向きへ進む。
+
+@u60b0 やらない夫
+周波数を変えると何が変わる。
+@end
+
+@ua06f やる夫
+低い周波数から順に、電波、マイクロ波、赤外線、可視光、紫外線、X線、ガンマ線。
+すべて電磁波で、違いは主に周波数と波長。
+
+$$c=f\lambda$$
+@end
+
+@u913a やらない夫
+目が見ている光と、通信に使う電波は、本質的に別物ではない。
+@end
+
+@u3a1b やる夫
+やる夫の無線通信機は、見えない光を作って送る装置になるんだお。
+@end
+
+@u1755 できる子
+第6幕の性能記録。
+装置の実測値は到達距離 $5\,\mathrm m$、通信速度約 $2\,\mathrm{bit/s}$ のまま。
+方程式上の伝播速度は $3.00\times10^8\,\mathrm{m/s}$。送信機はまだない。
+@end
+
+---

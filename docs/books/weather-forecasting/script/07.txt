@@ -1,0 +1,15 @@
+## 参考文献
+
+[^lorenz]: Edward N. Lorenz, “Deterministic Nonperiodic Flow,” *Journal of the Atmospheric Sciences*, 20(2), 1963.
+
+[^richardson]: Lewis Fry Richardson, *Weather Prediction by Numerical Process*, Cambridge University Press, 1922.
+
+[^analog]: Huug van den Dool, “Searching for Analogues, How Long Must We Wait?”, *Tellus A*, 46(3), 1994.
+
+[^graphcast]: Rémi Lam et al., “Learning skillful medium-range global weather forecasting,” *Science*, 382(6677), 2023.
+
+[^gencast]: Ilan Price et al., “Probabilistic weather forecasting with machine learning,” *Nature*, 637, 2025（オンライン公開は2024年12月）.
+
+[^neuralgcm]: Stephan Hoyer Kochkov et al., “Neural general circulation models for weather and climate,” *Nature*, 632, 2024.
+
+[^aifs]: ECMWF, “ECMWF’s AI forecasts become operational,” 2025年2月25日.
