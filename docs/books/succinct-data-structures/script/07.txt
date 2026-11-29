@@ -218,13 +218,13 @@ Roaringビットマップ（Roaring bitmap）。
 @end
 
 @u59ce できる夫
-ベンチマークを持ってきました！
-避難所集合、1億ビット、1の比率1%です！
+ベンチマークを持ってきたよ。
+避難所集合、1億ビット、1の比率1%。
 
-Plain、12.5MB、rank 4.2ns、select 38ns！
-RRR、1.6MB、rank 18ns、select 61ns！
-Elias–Fano、1.9MB、select 24ns、rank相当の前者数計算46ns！
-Roaring、2.4MB、contains 9ns、集合ANDが高速です！
+Plain、12.5MB、rank 4.2ns、select 38ns。
+RRR、1.6MB、rank 18ns、select 61ns。
+Elias–Fano、1.9MB、select 24ns、rank相当の前者数計算46ns。
+Roaring、2.4MB、contains 9ns、集合ANDが高速だよ。
 @end
 
 @u2773 やる夫
@@ -232,7 +232,7 @@ Roaring、2.4MB、contains 9ns、集合ANDが高速です！
 @end
 
 @u2ad0 できる夫
-競技が違います！
+競技が違うんだ。
 @end
 
 @ueede やる夫

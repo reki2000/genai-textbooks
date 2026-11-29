@@ -349,7 +349,7 @@ $$\text{種} \subset \text{属} \subset \text{科} \subset \text{目} \subset \t
 @end
 
 @u97d1 できる子
-それ。……素手で持ってきたの？
+それ。……素手で？
 @end
 
 @uad8f やる夫
