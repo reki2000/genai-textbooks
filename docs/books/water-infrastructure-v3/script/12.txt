@@ -1,0 +1,10 @@
+## 参考文献
+
+[^1]: U.S. Environmental Protection Agency, [Combined Sewer Overflow Basics](https://www.epa.gov/npdes/combined-sewer-overflow-basics), 2026年9月8日参照。合流式下水道が豪雨時に未処理の越流を生じる構造の一次資料。本文4-3の $L=QC$ と越流負荷の議論はこの構造を前提とする。
+[^2]: 国土交通省、[流域治水関連法](https://www.mlit.go.jp/river/kasen/ryuiki_hoan/index.html)、2026年9月8日参照。貯留、浸透、土地利用、避難を流域単位で組み合わせる考え方の公的資料。本文の幕間-2「流域という単位」と第8幕の組合せ案に対応する。
+[^3]: Centers for Disease Control and Prevention, [History of Drinking Water Treatment](https://archive.cdc.gov/www_cdc_gov/healthywater/drinking/history.html), 2026年9月8日参照。ろ過と消毒を重ねる飲料水処理の成立史。本文3-1の多重防御の背景。
+[^4]: The National Archives, [Coping with Cholera](https://www.nationalarchives.gov.uk/education/resources/coping-with-cholera/), 2026年9月8日参照。19世紀ロンドンのコレラと給水経路をめぐる一次史料。本文3-2で扱った、競合する説を分布で比べる手続きの実例。
+[^5]: 環境省、[Conservation of Ground Environment](https://www.env.go.jp/en/water/wq/wemj/ground.html)、2026年9月8日参照。地下水利用と地盤沈下・塩水侵入を含む地盤環境問題の公的整理。本文6-3の三つの回復率の背景。
+[^6]: 東京都下水道局、[下水道の歴史](https://www.gesui.metro.tokyo.lg.jp/pr/kids/corner/history)、2026年9月8日参照。都市下水道の整備と処理の歴史。本文5-2で触れた、汚物を下流へ移した段階の記録。
+
+本文の都市、施設、管路、検査値、費用、時刻はすべて学習用の仮想設定である。実在の水道事業体の運転条件、水質基準、更新計画、非常時手順を再現したものではない。実際の判断は、各事業体と自治体の公表資料および法令に従うこと。

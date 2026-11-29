@@ -1,0 +1,467 @@
+## 第5幕　壁より低いのに向こうへ出る
+
+---
+### 5-1　壁の中の波 ── しみ出す振幅
+
+〜〜 午前2時半 〜〜
+
+@ud99f やる夫
+でも、やっぱり変だお。
+ふたご井戸の電子のエネルギーは、左右の井戸を仕切る壁より低いお。
+ボールなら、壁より低いエネルギーでは絶対に越えられないお。
+右で37回も見つかるのは、やっぱりどこか壊れてるんだお。
+@end
+
+@u7609 やらない夫
+ボールなら、な。
+さっきの$\hat Hu=Eu$を、壁の中で書いてみよう。
+壁の中では$V(x)$が一定の高さ$V_0$で、$V_0>E$だ。
+
+$$-\frac{\hbar^2}{2m}u''+V_0u=Eu\quad\Longrightarrow\quad u''=\frac{2m(V_0-E)}{\hbar^2}u$$
+@end
+
+@u6d60 やる夫
+$V_0-E$は正だから、二回微分すると、元の関数の正の数倍になる関数を探せばいいお。
+@end
+
+@u4fb2 やる夫
+$\sin$や$\cos$は二回微分するとマイナス倍だから違うお。
+$e^{ax}$なら、二回微分で$a^2e^{ax}$だお。
+$a^2$は正だお！
+@end
+
+@ub645 やる夫
+$a^2=2m(V_0-E)/\hbar^2$だから、$a=\pm\kappa$、$\kappa=\sqrt{2m(V_0-E)}/\hbar$だお。
+左の井戸から壁に入っていく向きなら、壁の奥で大きくなり続けるほうは変だから、減るほうをとるお。
+
+$$u(x)\propto e^{-\kappa x}$$
+@end
+
+@u8cef やる夫
+0じゃないお。
+壁に入ったとたんに消えるんじゃなくて、壁の中で細っていくんだお。
+@end
+
+@u750b やらない夫
+井戸の中は$E>V$だから、同じ式でマイナス倍になって$\sin$と$\cos$だ。
+井戸の中で波打って、壁の中ですそを引いて細る。
+@end
+
+@ua7cc やる夫
+ふたご井戸の壁は薄いお。
+細りきる前に、すそが右の井戸まで届いてるお。
+@end
+
+---
+### 5-2　二つの山で近似する ── 結合の項を選ぶ
+
+@u7e74 やる夫
+左の井戸には、左で波打って右へすそを引く山があるお。
+右の井戸にも、同じ形の山があるお。
+これを$u_L(x)$と$u_R(x)$にするお。
+電子の波は、この二つの山を足したものだと思えば……。
+
+$$\psi(x,t)\approx\alpha(t)\,u_L(x)+\beta(t)\,u_R(x)$$
+@end
+
+@ua07c やる夫
+$\alpha$と$\beta$は、第2幕の左右の振幅だお！
+形の話は山に押しこんで、時間で変わるのは$\alpha$と$\beta$の二つの数だけになったお。
+@end
+
+@u166d やらない夫
+壁が厚くて、二つの山がほとんど重ならない、という条件つきの近似だ。
+その条件で、時間を進める式を$\alpha$と$\beta$の式に縮めよう。
+まず、壁が無限に厚くて、すそが相手に届かない場合は。
+@end
+
+@ud721 やる夫
+左の山は左の井戸のエネルギー$E_L$の状態だから、4-4のとおり角度だけ回るお。
+右も同じだお。
+
+$$i\hbar\,\dot\alpha=E_L\,\alpha,\qquad i\hbar\,\dot\beta=E_R\,\beta$$
+@end
+
+@u0824 やる夫
+点は時間の微分だお。
+これだと、左に置いた電子は永久に左だお。
+右37回と合わないお。
+@end
+
+@uf830 やらない夫
+すそが重なる分だけ、相手の振幅が自分を動かす項を足す。
+強さを$J$として、どう足す。
+@end
+
+@u8c3e やる夫
+左の式に$-J\beta$を足すお。
+右の式には……逆向きに$+J\alpha$だお。
+左から出た分が右に入るんだから、符号は逆だお。
+それか、両方とも$-J$にするか。
+候補は二つだお。
+
+$$\text{候補イ}:\ i\hbar\dot\alpha=E_L\alpha-J\beta,\quad i\hbar\dot\beta=E_R\beta+J\alpha$$
+
+$$\text{候補ウ}:\ i\hbar\dot\alpha=E_L\alpha-J\beta,\quad i\hbar\dot\beta=E_R\beta-J\alpha$$
+@end
+
+@u46c7 やらない夫
+何を基準に選ぶ。
+@end
+
+@u439d やる夫
+三つ目の約束だお。
+確率の合計$|\alpha|^2+|\beta|^2$が、時間で変わっちゃだめだお。
+@end
+
+@ue44f やらない夫
+複素数の絶対値の二乗は、$i$の符号を変えた相棒と掛けると出る。
+$\alpha=a+bi$なら、相棒$\alpha^*=a-bi$で、$\alpha^*\alpha=a^2+b^2$だ。
+これを複素共役（complex conjugate）という。
+@end
+
+@u4758 やる夫
+じゃあ$|\alpha|^2=\alpha^*\alpha$を積の微分で微分するお。
+
+$$\frac{d}{dt}|\alpha|^2=\dot\alpha^*\alpha+\alpha^*\dot\alpha$$
+@end
+
+@u077a やる夫
+左の式は、候補イもウも同じだお。
+$\dot\alpha=-\frac{i}{\hbar}(E_L\alpha-J\beta)$、相棒は$i$の符号が変わって$\dot\alpha^*=\frac{i}{\hbar}(E_L\alpha^*-J\beta^*)$だお。
+入れると$E_L|\alpha|^2$の項は打ち消し合って、残りはこうだお。
+
+$$\frac{d}{dt}|\alpha|^2=\frac{iJ}{\hbar}(\alpha^*\beta-\alpha\beta^*)$$
+@end
+
+@u71ab やる夫
+右の式を$i\hbar\dot\beta=E_R\beta+K\alpha$と書いて、$K$を$+J$か$-J$にするお。
+同じ計算で、こうなるお。
+
+$$\frac{d}{dt}|\beta|^2=\frac{iK}{\hbar}(\alpha^*\beta-\alpha\beta^*)$$
+@end
+
+@uf5fc やる夫
+足すと、$\frac{i(J+K)}{\hbar}(\alpha^*\beta-\alpha\beta^*)$だお。
+候補ウの$K=-J$なら0だお！
+候補イの$K=+J$だと、$2J$が残るお。
+@end
+
+@u513b やらない夫
+候補イで、残った項が本当に0でない例はあるか。
+@end
+
+@u6bea やる夫
+$\alpha=1/\sqrt2$、$\beta=i/\sqrt2$にするお。
+$\alpha^*\beta=i/2$、$\alpha\beta^*=-i/2$で、差は$i$だお。
+合計の変化は$\frac{2iJ}{\hbar}\times i=-\frac{2J}{\hbar}$で、確率の合計が減っていくお。
+候補イは、電子が消えていくお。
+@end
+
+@u498a やる夫
+「左から出た分が右に入るから符号は逆」って思ったのに、逆だったお……。
+@end
+
+@u966a やらない夫
+振幅は確率じゃないからな。
+出入りの勘定は、二乗したあとでやるものだ。
+@end
+
+@ubc6e やらない夫
+候補ウの二本の式を、係数だけ表に並べてみよう。
+
+$$\begin{pmatrix}E_L&-J\\-J&E_R\end{pmatrix}$$
+@end
+
+@u1dc0 やらない夫
+二本の式の略記だ。
+一行目が$\alpha$の式、二行目が$\beta$の式で、列が$\alpha$と$\beta$に掛かる数だ。
+行と列を入れ替えて複素共役をとっても同じになる表を、エルミート（Hermitian）という。
+確率の合計を保つ表は、この形になっている。
+@end
+
+@ud403 やる夫
+候補イの表は、左下が$+J$で右上が$-J$だから、入れ替えると違うお。
+@end
+
+@u11d5 やらない夫
+もう一つ整理できる。
+両方の底に同じ数$c$を足したら、どうなる。
+@end
+
+@u1671 やる夫
+二本の式の両方に$c\alpha$、$c\beta$が足されるから、$\alpha$にも$\beta$にも同じ$e^{-ict/\hbar}$が掛かるだけだお。
+全体位相だお。
+確率は変わらないお。
+@end
+
+@ud7fb やる夫
+じゃあ、底の真ん中を0にしていいお。
+左右の底の差を$\Delta=E_L-E_R$と書けば、左が$+\Delta/2$、右が$-\Delta/2$だお。
+
+$$\begin{pmatrix}\Delta/2&-J\\-J&-\Delta/2\end{pmatrix}$$
+@end
+
+@ubc1e やらない夫
+$J$の符号は、右の山$u_R$の符号をどう選ぶかで変わる。
+右の山全体に$-1$を掛けても同じ山だからな。
+ここでは$J>0$に揃える。
+$\Delta$は左右の底のずれで、離調（detuning）と呼ぶ。
+@end
+
+@uff19 やる夫
+底が揃った$\Delta=0$から解くお。
+@end
+
+---
+### 5-3　底が揃えば半周期1 ns ── トンネル結合の振動
+
+@u5363 やる夫
+$\Delta=0$なら二本の式はこうだお。
+
+$$i\hbar\dot\alpha=-J\beta,\qquad i\hbar\dot\beta=-J\alpha$$
+@end
+
+@ueb38 やる夫
+左と右を行ったり来たりするなら、$\cos$と$\sin$だお。
+$\alpha=\cos(Jt/\hbar)$、$\beta=x\sin(Jt/\hbar)$で試すお。
+$x$は後で決めるお。
+@end
+
+@u7b69 やる夫
+一本目の左辺は、$i\hbar\times\left(-\frac{J}{\hbar}\sin\frac{Jt}{\hbar}\right)=-iJ\sin\frac{Jt}{\hbar}$だお。
+右辺は$-Jx\sin\frac{Jt}{\hbar}$だお。
+合わせるには$x=i$だお。
+@end
+
+@ua8a1 やる夫
+二本目も確かめるお。
+$\beta=i\sin(Jt/\hbar)$なら、左辺は$i\hbar\times i\frac{J}{\hbar}\cos\frac{Jt}{\hbar}=-J\cos\frac{Jt}{\hbar}$で、右辺の$-J\alpha$と同じだお。
+
+$$\alpha=\cos\frac{Jt}{\hbar},\qquad\beta=i\sin\frac{Jt}{\hbar},\qquad P_R=\sin^2\frac{Jt}{\hbar}$$
+@end
+
+@u5544 やる夫
+$\beta$に付く$i$は、飾りじゃなくて、式に入れたら勝手に決まったお。
+$P_L+P_R=\cos^2+\sin^2=1$も守ってるお。
+@end
+
+@ud107 やらない夫
+右へ全部移るのはいつだ。
+@end
+
+@u75a4 やる夫
+$Jt/\hbar=\pi/2$のときだお。
+$t_\pi=\pi\hbar/2J$、$\hbar=h/2\pi$だから$t_\pi=h/4J$だお。
+@end
+
+@u1650 やらない夫
+$J$を測る手掛かりは、もう持ってるはずだ。
+@end
+
+@ud89a やる夫
+4-4の「差が揺れの速さ」だお。
+角度だけ回る状態を探すお。
+$\alpha=\beta$なら、一本目は$i\hbar\dot\alpha=-J\alpha$で、エネルギー$-J$の状態だお。
+$\alpha=-\beta$なら$+J$だお。
+左右を足した$(|L\rangle+|R\rangle)/\sqrt2$が低いほう、引いた$(|L\rangle-|R\rangle)/\sqrt2$が高いほうで、差は$2J$だお。
+@end
+
+@u8629 やらない夫
+七本の線のうち、一番細い二本は。
+@end
+
+@u4c34 できる子
+5.00と5.50 GHz。差は0.50 GHz。
+@end
+
+@u5b6e やらない夫
+その二本が、低いほうと高いほうから、同じ一つの上の段へ上がる線だとする。
+上の段が共通なら、二本の周波数の差は、下の二つの段の差そのものだ。
+@end
+
+@u7eef やる夫
+じゃあ$2J/h=0.50$ GHzで、$J/h=0.25$ GHzだお。
+
+$$t_\pi=\frac{h}{4J}=\frac{1}{4\times0.25\ \mathrm{GHz}}=1.00\ \mathrm{ns}$$
+@end
+
+@u3733 やる夫
+1 nsで全部右へ移るお！
+やったお！
+@end
+
+@u4eef やらない夫
+壁より低いエネルギーの電子が、すその重なりを通って向こうの井戸へ移る。
+これをトンネル効果（tunnel effect）と呼ぶ。
+ただし、壁を下げっぱなしにすると、読むときも電子は右に落ち着かないぞ。
+@end
+
+@u5513 やる夫
+あ、振動し続けるお。
+じゃあ1 nsだけ壁を下げて結合を開いて、すぐ閉じるお。
+壁を厚くすれば、すそが届かなくなって$J\to0$だから、右に置いたまま読めるお。
+@end
+
+@u179c やらない夫
+……。
+@end
+
+@uc0f9 やる夫
+やらない夫？
+@end
+
+@u1497 やらない夫
+今の話は、左右の底が揃っていれば、だ。
+俺の回路は、壁を下げるパルスを入れると、隣の底も少し引っ張られる。
+それを戻す補正の機能はある。
+だが、昨日一回で右へ行ったから、調整していない。
+@end
+
+---
+### 5-4　底がずれていたら ── 離調つきの振動
+
+@uc320 やる夫
+底がちょっとずれても、1 nsで右に行く量が少し減るだけじゃないかお。
+@end
+
+@ub20f やらない夫
+俺の回路の話だ。
+一緒に計算させてくれ。
+まず、底がずれたときに角度だけ回る状態を探す。
+$\alpha=ae^{-iEt/\hbar}$、$\beta=be^{-iEt/\hbar}$と置いて入れる。
+@end
+
+@u963d やる夫
+微分で$-iE/\hbar$が出て、$i\hbar$を掛けると$E$倍になるお。
+
+$$Ea=\frac{\Delta}{2}a-Jb,\qquad Eb=-Ja-\frac{\Delta}{2}b$$
+@end
+
+@u248f やらない夫
+$a=b=0$なら何でも成り立つが、それじゃ電子がいない。
+0でない$a$、$b$が要る。
+@end
+
+@uac83 やる夫
+一本目から$b/a$を出すお。
+$b/a=(\Delta/2-E)/J$だお。
+二本目からも出すお。
+$b(E+\Delta/2)=-Ja$だから$b/a=-J/(E+\Delta/2)$だお。
+二つが等しくないといけないお。
+
+$$\frac{\Delta/2-E}{J}=-\frac{J}{E+\Delta/2}\quad\Longrightarrow\quad\frac{\Delta^2}{4}-E^2=-J^2$$
+
+$$E=\pm\sqrt{J^2+\frac{\Delta^2}{4}}$$
+@end
+
+@ue29c やらない夫
+この計算を一般にやるのが、行列式（determinant）を0にするという手続きだ。
+極限で確かめよう。
+@end
+
+@ua450 やる夫
+$\Delta=0$なら$\pm J$で、さっきと同じだお。
+$J=0$なら$\pm\Delta/2$で、左右の井戸がばらばらの底に戻るお。
+二つのエネルギーの差は$\sqrt{\Delta^2+4J^2}$だお。
+揺れの速さはこれで、$\hbar\Omega=\sqrt{\Delta^2+4J^2}$と書くお。
+@end
+
+@uc852 やらない夫
+$\Delta=0$なら$\hbar\Omega=2J$で、さっきの$\cos(Jt/\hbar)$は$\cos(\Omega t/2)$と書ける。
+同じ形で、今度は左の振幅にも$i$の混ざった項を許して試してみよう。
+
+$$\alpha=\cos\frac{\Omega t}{2}+iA\sin\frac{\Omega t}{2},\qquad\beta=iB\sin\frac{\Omega t}{2}$$
+@end
+
+@u29f0 やる夫
+$A$と$B$を決めるお。
+二本目の式$i\hbar\dot\beta=-J\alpha-\frac{\Delta}{2}\beta$に入れるお。
+左辺は$i\hbar\times iB\frac{\Omega}{2}\cos=-\frac{\hbar\Omega B}{2}\cos$だお。
+右辺は$-J\cos-i\left(JA+\frac{\Delta B}{2}\right)\sin$だお。
+@end
+
+@u28f8 やる夫
+$\cos$の係数を比べて$B=2J/\hbar\Omega$だお。
+$\sin$の係数は左辺にないから、$JA+\Delta B/2=0$で$A=-\Delta/\hbar\Omega$だお。
+@end
+
+@uf6b5 やらない夫
+一本目の式にも入れて、矛盾しないか見ておこう。
+@end
+
+@u7768 やる夫
+$\cos$の係数から$-\hbar\Omega A/2=\Delta/2$で、$A=-\Delta/\hbar\Omega$、同じだお。
+$\sin$の係数は$JB-\Delta A/2=\hbar\Omega/2$で……$\frac{2J^2}{\hbar\Omega}+\frac{\Delta^2}{2\hbar\Omega}=\frac{4J^2+\Delta^2}{2\hbar\Omega}=\frac{\hbar\Omega}{2}$だお。
+合ってるお！
+@end
+
+@u5900 やる夫
+右にいる確率は$|\beta|^2$だお。
+
+$$P_R(t)=\frac{4J^2}{\Delta^2+4J^2}\sin^2\frac{\Omega t}{2},\qquad\hbar\Omega=\sqrt{\Delta^2+4J^2}$$
+@end
+
+@u53ce やらない夫
+合計は。
+@end
+
+@u0452 やる夫
+$\cos^2+(A^2+B^2)\sin^2$で、$A^2+B^2=(\Delta^2+4J^2)/(\hbar\Omega)^2=1$だから1だお。
+@end
+
+@u9b0e やる夫
+前の分数が、右へ行ける最大の割合だお。
+$\Delta\to0$で1、$\Delta$がすごく大きいと0だお。
+底がずれるほど、どんなに待っても全部は移らないお。
+$\sin^2$の中は揺れの速さで、ずれるほど$\Omega$が大きくなって、揺れは速くなるお。
+@end
+
+@u8998 やらない夫
+$\Delta=J$で数字を出すと。
+@end
+
+@u333e やる夫
+最大は$4/5=0.80$だお。
+最大になる時刻は$\Omega t/2=\pi/2$、$t=\pi/\Omega=\pi\hbar/\sqrt5J$だお。
+揃ってるときの$\pi\hbar/2J$の$2/\sqrt5\approx0.894$倍だお。
+@end
+
+@u7b8e やる夫
+つまり、ずれてると二重に損するお。
+最大値が下がる上に、1 nsちょうどで止めると最大の時刻も通り過ぎてるお。
+@end
+
+@u501a やらない夫
+つまみが二つ要るわけだ。
+電圧で底を揃えて最大値を上げる。
+パルスの長さで最大の時刻に合わせる。
+@end
+
+@ue271 できる子
+パルス中の電圧で、吸収線を掃引し直せる。
+一番細い二本の間隔が0.50 GHzからどれだけ開くかで、ずれが読める。
+所要時間は一時間ほど。
+@end
+
+@u1e94 やらない夫
+頼む。
+@end
+
+@u4e47 やる夫
+37回の半分は、やらない夫の回路だお。
+@end
+
+@u40c5 やらない夫
+半分、な。
+@end
+
+@ue155 やる夫
+……残りの半分は？
+@end
+
+@u3735 やらない夫
+まだ分からない。
+@end
+
+---

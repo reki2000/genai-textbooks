@@ -1,0 +1,254 @@
+## 参考文献
+
+[^1]: Computer History Museum, Zuse Z3および初期リレー計算機に関する資料。Z3は約2300個のリレーを用い、64語×22bitのデータ記憶を持った。([CHM][1])
+
+[^2]: Nokia Bell Labs, 真空管・電話増幅技術およびトランジスタ開発史。通信網が真空管とリレーの改良を強く要求した背景について。([Nokia Bell Labs][2])
+
+[^3]: W. H. EcclesとF. W. Jordanによるトリガ継電器の系譜。本文では、真空管増幅器から双安定回路、レジスタへ至る論理的連続性を扱った。
+
+[^4]: EDSACの水銀遅延線は当初数百語規模で、後に1024語へ拡張された。遅延線ではビットが時間方向に循環し、目的ビットが到着するまで待つ必要があった。([Wikipedia][3])
+
+[^5]: Computer History MuseumのWhirlwindコアメモリ資料。1953年のWhirlwindを磁気コア実用化の主要な節目としている。コアメモリは複数の研究者・企業による発展であり、単独人物の発明として扱わない。([CHM][4])
+
+[^6]: IBM, *The IBM 1401*. 1959年登場。最小構成で月額\$2500からリースできたとIBMが記録している。([IBM][5])
+
+[^7]: 磁気コアメモリの価格は技術寿命中におよそ\$1/ビット級から1¢/ビット級まで低下したとする歴史資料。また1967年の大容量コアメモリが極めて高価だった例も知られる。([Wikipedia][6])
+
+[^8]: Nokia Bell Labs, *1956 Nobel Prize in Physics*. Bell Labsの半導体研究は、電話網で使われていた信頼性の低い真空管と低速な電気機械式リレーを置き換える耐久性の高い素子を求めたものだったと説明している。1947年の点接触トランジスタの実演では増幅が示された。([Nokia Bell Labs][2])
+
+[^9]: MOSFET成立にはSi/SiO₂界面の不動態化が重要であり、Mohamed AtallaとDawon Kahngらの仕事が転換点となった。本文ではMOSFETを単なる「小型BJT」ではなく、絶縁ゲートの電界でチャネルを制御する別原理の素子として扱った。
+
+[^10]: IBM ResearchのRobert Dennard追悼記事およびIBM DRAM史。Dennardは1966年に1トランジスタ＋1コンデンサのDRAMセルへ到達し、IBMは1968年に特許を取得した。([IBM][7])
+
+[^11]: Intel, *The Intel 1103 DRAM*. 1103は1970年に投入され、1971年末には非常に重要な半導体製品となり、コアメモリから半導体メモリへの転換を促した。([Intel][8])
+
+[^12]: Computer History Museumの年表ではIntel 1103を1Kbit級DRAMとして扱い、価格が約1¢/ビットとなったことが急速な普及要因として記されている。([CHM][4])
+
+[^13]: John C. McCallum由来の歴史的メモリ価格資料に含まれる2005年の例として、公称1GB DDR2-533 DIMM \$119などが記録されている。長期価格比較では名目価格と物価調整価格を区別する必要がある。([USPTO][9])
+
+[^14]: 2026年8月9日時点の価格.com検索では、DDR5 32GB（16GB×2）で5万円台から、64GB（32GB×2）では10万円前後からの例が確認できる。小売価格は日々変化するため本文では「価格感」として使用した。([価格.com][10])
+
+[^15]: Computer History Museumの舛岡富士雄口述史。舛岡はNANDをHDD領域と価格で競争するための方向として語っている。また初期の4Mbit NAND×8を用いたカメラ試作や約\$20,000というシステム価格についての証言がある。([CHM][11])
+
+[^16]: Computer History Museumのメモリ／記憶装置年表。IBM RAMACは50枚のディスクを用いて約500万文字を保存した。磁気ドラムからディスクへ進む際には、多数の固定ヘッド方式から可動ヘッド方式への構造変化が重要だった。([CHM][4])
+
+[^17]: Stanford University DAM, *Memory Prices*. HBMは演算加速器メーカーとの非公開契約が中心で公開された現物市場がなく、公開価格系列は業界分析者による推定値であると明記している。([DAM][12])
+
+[^18]: Reutersによれば、通常のEUV露光装置は2026年時点で約\$2億級、High-NA EUVは2024年段階で約€3.5億／\$3.5億級と報じられている。ASML TWINSCAN EXE:5000は開口数0.55のHigh-NA EUV装置である。([Reuters][13])
+
+[^19]: Open NAND Flash Interface, ONFI 1.0および現行仕様。ONFIはNANDの命令集合、レジスタ、端子配列、電気的特性などを標準化する。([ONFI][14])
+
+[^20]: NVM Express仕様。PCIe上のNVMeではホストメモリ上の投入待ち行列／完了待ち行列を用い、DMA、ドアベル、MSI-Xなどを組み合わせる。NVMeは大量の並列I/Oを扱う待ち行列構造を持つ。([NVM Express][15])
+
+[^21]: 2025年末から2026年にかけて、DDR5の小売・契約価格高騰と、サーバー／HBMへの供給配分が消費者向けDRAM価格へ波及する状況が報じられている。価格は地域・製品・契約条件で大きく異なる。([TechRadar][16])
+
+[^22]: 本文のHBMの\$1当たりの記憶量は**推定値**であり、公表された取引価格ではない。HBM3を公称80GB搭載するAI向けGPUの取引価格として報じられる\$25,000～\$30,000級を出発点に、HBMが原価に占める割合を1/4と仮定して逆算した。この比率は公表されておらず、1/3なら約73Mbit、1/6なら約147Mbitと2倍近く振れる。桁の比較（同世代のDDR5より1桁近く高い）以上の精度を持たせてはならない。HBMに公開現物市場が存在しないことは[^17]による。
+
+[^23]: [Computer History Museum『1932: Tauschek patents magnetic drum storage』](https://www.computerhistory.org/storageengine/tauschek-patents-magnetic-drum-storage/), 2026年8月9日参照. ERAが米海軍の暗号部門向けに磁気ドラムを開発し、1950年のAtlas Iでは直径8.5インチ、200ヘッド、16,384語×24bitの装置を用いたことを記録している。
+
+[^24]: [Computer History Museum『MOS DRAMs Replace Magnetic Core Arrays』](https://www.computerhistory.org/revolution/story/368), 2026年8月9日参照. DRAM密度が1973年の4Kbit、1976年の16Kbit、1979年の64Kbitへ進み、おおむね3年ごとに4倍となったこと、および1985年の256Kbit世代で日本企業が優位を強めた経緯を示す。
+
+[^25]: [米国通商代表部『1996 National Trade Estimate - Japan』](https://ustr.gov/archive/Document_Library/Reports_Publications/1996/1996_National_Trade_Estimate/1996_National_Trade_Estimate-Japan.html), 2026年8月9日参照. 1986年の日米半導体協定が日本市場へのアクセスとダンピング問題を扱い、1991年の協定へ引き継がれた経緯を記録している。
+
+[^27]: [Computer History Museum所蔵Dataquest資料『PC semiconductors and applications, 1995』](https://archive.computerhistory.org/resources/access/text/2013/04/102723312-05-01-acc.pdf), 2026年8月9日参照. 専用VRAMのシリアル・ラインバッファと通常ポートの役割、EDO DRAMが非同期方式で出力保持を延ばし、1990年代後半にSDRAMへ置き換えられていく見通しを解説している。
+
+[^28]: Wm. A. Wulf and Sally A. McKee, [University of Virginia『Hitting the Memory Wall: Implications of the Obvious』](https://libraopen.lib.virginia.edu/downloads/4b29b598d), 2026年8月9日参照. CPU速度の向上がメモリ速度の向上を上回り、待ち時間がシステム性能を制約する問題を論じた1994年の報告。
+
+[^29]: [Micron Technology『Introduction to Memory』](https://www.micron.com/content/dam/micron/educatorhub/intro-to-memory/MicronIntroduction-to-Memory-Presentation.pdf), 2026年8月9日参照. NANDセルの浮遊ゲートへ電子を保持し、トンネル酸化膜を介して電子を出し入れする書き込み・消去構造を図解している。
+
+[^30]: [AMD『HBM Topology』](https://docs.amd.com/r/en-US/pg313-network-on-chip/HBM-Topology), 2026年8月9日参照. HBM 1積層のデータ幅が1024bitで、8本の128bitチャネルに分かれる構成を示す。
+
+[^31]: [Samsung Electronics『Samsung Develops Industry-First 36GB HBM3E 12H DRAM』](https://news.samsung.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram), 2026年8月9日参照. 24Gbit DRAMダイの12層TSV積層による36GB構成と、最大1,280GB/sの帯域を発表している。
+
+[^32]: [Computer History Museum所蔵Dataquest資料『Memories Worldwide, 1997』](https://archive.computerhistory.org/resources/access/text/2013/04/102723347-05-01-acc.pdf), 2026年8月10日参照. 30／72ピンSIMM、64bit幅を1枚で満たす168ピンDIMMへの移行を整理している。またDirect RDRAMをPC主記憶へ実装するモジュールをRIMMと呼び、メモリ、モジュール、コネクタ、検査装置の企業群が対応を表明した経緯も記録している。
+
+[^33]: Rambus Inc., [『RAMBUS TECHNOLOGY AND SYSTEM DESIGN OVERVIEW』](https://bitsavers.computerhistory.org/pdf/pciSIG/PCI95_Conference_Proceedings_199503.pdf), 2026年8月10日参照. 狭いRambus Channelを高い転送レートで動かし、コントローラ、チャネル、RDRAMを一体の高速メモリシステムとして設計する考えを説明している。
+
+[^34]: Intel, [『Pat Gelsinger Keynote -- IDF Fall 1999』](https://www.intel.com/pressroom/archive/speeches/dp083199b.htm), 2026年8月10日参照. Intel 820チップセット、RDRAM、Pentium IIIを組み合わせたPCプラットフォームと、グラフィックスを含むシステム帯域の強化を紹介している。
+
+[^35]: Intel, [『Intel To Replace Motherboards With Defective Memory Translator Hub Component』](https://www.intel.com/pressroom/archive/releases/2000/cn051000.htm), 2026年8月10日参照. Intel 820でSDRAM信号を変換するMemory Translator Hubのノイズ問題と対象マザーボードの交換を発表し、RDRAMシステムは同部品を使わないため対象外としている。
+
+[^36]: [IBM『The IBM System/360』](https://www.ibm.com/history/system-360), 2026年8月10日参照. System/360は1964年に発表された互換メインフレーム群で、中央記憶容量は8,000〜524,000文字と機種・構成によって大きな幅があった。
+
+[^37]: C. Gordon Bellほか, [Computer History Museum『The IBM System/360 — a series of planned machines which span a wide performance range』](https://tcm.computerhistory.org/ComputerTimeline/Chap43-44_ibm360_CS1_40-41CS2.pdf), 2026年8月10日参照. 1968年発表のModel 85が、約1μsの磁気コア主記憶と80nsの16／32KBバッファ記憶を組み合わせ、64byte単位で内容を移した構造を説明している。
+
+[^38]: [IBM『The IBM System/370』](https://www.ibm.com/history/system-370), 2026年8月10日参照. 1970年のSystem/370 Model 145を、主記憶の全要素を単一シリコンチップ上へ作ったIBM初のコンピュータとして位置づけ、磁気コアからシリコン主記憶への転換を説明している。
+
+[^39]: [Intel『Intel Microprocessor Quick Reference Guide — Product Family』](https://www.intel.com/pressroom/kits/quickreffam.htm), 2026年8月10日参照. 8080からPentiumまでの登場年、クロック、キャッシュ、アドレス可能容量、バス速度を一覧化しており、Intel386 DXには内蔵キャッシュがなく、1989年のIntel486 DXには8KBが搭載されたことを示す。
+
+[^40]: Apple Computer, [『Apple II Reference Manual』](https://www.apple2.pl/books/redbook.pdf), 2026年8月10日参照. 4KB DRAMを行単位で実装する構成と、Apple II基板上でRAMへ割り当て可能な48KBのアドレス領域を説明している。
+
+[^41]: [Apple『Macintosh IIfx: Technical Specifications』](https://support.apple.com/en-us/112196), 2026年8月10日参照. 1990年登場、68030 40MHz、32bitデータパス、最小4MB・最大128MBという仕様を示す。
+
+[^42]: [IBM『The IBM PC』](https://www.ibm.com/history/personal-computer), 2026年8月10日参照. 1981年のIBM PC 5150が約5MHzのIntel 8088を採用し、\$1,565の最小構成では16KB RAMだったこと、約10年でIBM PC系列のシステムメモリが16MB級へ伸びたことを記録している。
+
+[^43]: [IBM『Technical specifications — PC Server 500 (8641-0YR)』](https://www.ibm.com/support/pages/technical-specifications-pc-server-500-8641-0yr), 2026年8月10日参照. 1994年10月発表モデルのPentium 90MHzと32MB ECCメモリという構成を示す。
+
+[^44]: [Intel『Intel Introduces The Pentium 4 Processor』](https://www.intel.com/pressroom/archive/releases/2000/dp112000.htm), 2026年8月10日参照. 2000年11月に1.4／1.5GHzのPentium 4、Intel 850のデュアルRDRAM、128MB RDRAM付き構成部品を同時に投入したことを記録している。
+
+[^45]: [Intel『Single-chip Cloud Computer: An experimental many-core processor from Intel Labs』](https://www.intel.com/content/dam/www/public/us/en/documents/technology-briefs/intel-labs-single-chip-cloud-article.pdf), 2026年8月10日参照. 初代Pentiumが内部32bitに対して外部64bitデータバスを持ち、命令8KB・データ8KBのL1キャッシュを備え、1993年に60MHzで登場したことを整理している。
+
+[^46]: [JEDEC『Home』](https://www.jedec.org/), 2026年8月10日参照. JEDECは50年以上にわたりマイクロエレクトロニクスのオープン標準を策定し、現在の対象としてDDR SDRAM／HBM、メモリモジュール設計、メモリ構成などを挙げている。
+
+[^47]: Micron Technology, [『Introducing Micron DDR5 SDRAM: More Than a Generational Update』](https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3Af1706cdb-4b55-4568-84bc-b7ee42f46236/original/as/ddr5-more-than-a-generational-update-wp.pdf)および[『FAQs』](https://www.micron.com/sales-support/sales/faqs), 2026年8月10日参照. DDR4の1600〜3200MT/s・8nとDDR5の3200〜6400MT/s・16n、DDR3／DDR4の8nプリフェッチ、DDRデータレートとCKクロックを区別する必要を示す。本文の世代表は各世代の代表的な標準速度を丸めた概観で、全拡張規格を列挙したものではない。
+
+[^48]: Samsung Electronics, [『History of Samsung (16): establishment of design centers and R&D Center: 2001』](https://news.samsung.com/global/history-of-samsung-16-establishment-of-design-centers-and-rd-center-2001)、[『Samsung Electronics Starts Mass Production of Industry’s First 8-Gigabit DDR4 Based on 20 Nanometer Process Technology』](https://news.samsung.com/global/samsung-electronics-starts-mass-production-of-industrys-first-8-gigabit-ddr4-based-on-20-nanometer-process-technology)、[『Samsung Starts Mass Production of Most Advanced 14nm EUV DDR5 DRAM』](https://news.samsung.com/us/samsung-14nm-euv-ddr5-dram-mass-production-most-advanced/), 2026年8月10日参照. 2001年の0.15μm・256Mbit SDRAM、2014年の20nm DDR3／DDR4、2021年の14nm EUV DDR5という量産例を示す。
+
+[^49]: Micron Technology, [『Micron Shrinks DRAM Process Technology, Achieving the World's Smallest 1 Gigabit DDR2 Memory Chip』](https://investors.micron.com/news-releases/news-release-details/micron-shrinks-dram-process-technology-achieving-worlds-smallest)および[『Micron Technology's DDR3 Memory for High-End Computing is Validated with INTEL Platforms』](https://investors.micron.com/news-releases/news-release-details/micron-technologys-ddr3-memory-high-end-computing-validated), 2026年8月10日参照. 2007年の68nm・1Gbit DDR2と78nm・1Gbit DDR3の製品例を示す。DDR3例は400〜533MHzのCKに対して800〜1066MT/sであることも明記している。
+
+[^50]: [Micron Technology『Serial presence-detect tool』](https://www.micron.com/sales-support/design-tools/serial-presence-detect), 2026年8月10日参照. SPDはモジュールの電気的・物理的特性を保持し、BIOSがメモリサブシステムを構成・最適化するために利用する。MicronのSPDデータはJEDEC標準に準拠する。
+
+[^51]: [IBM『Memory accessories - IBM eServer xSeries 455』](https://www.ibm.com/support/pages/memory-accessories-ibm-eserver-xseries-455), 2026年8月10日参照. ECC Registered DIMMとChipkill、訂正した内容を書き戻すメモリ巡回訂正、別メモリポートへ二重化するメモリ二重化など、業務サーバーが複数層の保護を組み合わせる例を示す。
+
+[^52]: [Micron Technology『Data center servers, and data center storage solutions』](https://www.micron.com/markets-industries/data-center-servers), 2026年8月10日参照. RDIMMがレジスタ／緩衝回路で信号品質と容量を高め、LRDIMMがデータバスから見た負荷をさらに減らし、多ランク・多DIMM構成を可能にする違いを説明している。
+
+[^53]: J. A. Mandelmanほか, [IBM Journal of Research and Development『Challenges and future directions for the scaling of dynamic random-access memory』](https://bitsavers.computerhistory.org/pdf/ibm/IBM_Journal_of_Research_and_Development/462/mandelman.pdf), 2026年8月10日参照. 平面コンデンサでは容量を保てなくなった4Mbit世代から溝型／積層型構造が導入され、セル面積縮小後も30〜40fF級の蓄積容量を維持する必要があったことを説明している。
+
+[^54]: [Samsung Electronics『So… About Samsung Mass Producing the Most Advanced 20nm DDR3 DRAM』](https://news.samsung.com/global/about-samsung-mass-producing-the-most-advanced-20nm-ddr3-dram), 2026年8月10日参照. 20nm DDR3で、微細化したキャパシタの電荷量を保つため、超薄膜誘電体を原子層堆積で均一に形成したことを解説している。
+
+[^55]: S. W. Crowderほか, [IBM Research『Trade-offs in the integration of high performance devices with trench capacitor DRAM』](https://research.ibm.com/publications/trade-offs-in-the-integration-of-high-performance-devices-with-trench-capacitor-dram), 2026年8月10日参照. 高性能ロジック素子とDRAMを同じ工程へ統合すると、素子速度を改善できる一方で保持時間とセル面積に不利が生じ、用途に応じた交換条件になることを示す。
+
+[^56]: [Micron Technology『Data Science in Semiconductor』](https://www.micron.com/content/dam/micron/educatorhub/artificial-intelligence-ai/data-science/micron-data-science-in-memory-manufacturing-presentation.pdf), 2026年8月10日参照. DRAMダイへ予備行・列をあらかじめ設け、ウェハ検査で不良位置を分類し、修復可能なダイは冗長要素へ置換して救済する製造フローを図示している。
+
+[^57]: [Computer History Museum『1978: Consortia pursue storage R&D projects』](https://www.computerhistory.org/storageengine/consortia-pursue-storage-r-d-projects/), 2026年8月10日参照. 日本のVLSI共同研究と、その後の5社による商用化が、1980年代の64Kbit以上のDRAMで日本勢が主導権を取る一因になったと整理している。
+
+[^58]: [Computer History Museum『1971: Reusable semiconductor ROM introduced』](https://www.computerhistory.org/storageengine/reusable-semiconductor-rom-introduced/), 2026年8月10日参照. 1970年のヒューズPROM、1971年のEPROM、EEPROMからフラッシュへ至る不揮発メモリの系譜を整理している。
+
+[^59]: [KIOXIA『技術開発ヒストリー』](https://www.kioxia.com/ja-jp/rd/technology/history.html), 2026年8月10日参照. 1984年に一括消去する不揮発メモリをFlash EEPROMと命名・発表し、1987年にNAND型フラッシュを発明・発表、1991年に4Mbit NANDを製品化した経緯を示す。
+
+[^60]: [Samsung Semiconductor『Industry’s First 4-bit Consumer SSD』](https://semiconductor.samsung.com/emea/news-events/news/industrys-first-4-bit-consumer-ssd/), 2026年8月10日参照. 同社製品の世代例として、2006年の1ビットSLC、2010年の2ビットMLC、2012年の3ビットTLC、2018年の4ビットQLCを並べている。本文では発明年でなく市場展開の目安として用いた。
+
+[^61]: R. W. Hamming, [『Error Detecting and Error Correcting Codes』](https://doi.org/10.1002/j.1538-7305.1950.tb00463.x), *Bell System Technical Journal*, 1950; A. Hocquenghem, 1959およびR. C. Bose／D. K. Ray-Chaudhuri, 1960によるBCH符号; R. G. Gallager, *Low-Density Parity-Check Codes*, MIT Press, 1963. 符号の理論成立年とNAND制御装置への実装時期は区別する必要がある。
+
+[^62]: Jiadong Wangほか, [『Reducing latency overhead caused by using LDPC codes in NAND flash memory』](https://link.springer.com/article/10.1186/1687-6180-2012-203), *EURASIP Journal on Advances in Signal Processing*, 2012. NANDのしきい値分布、段階的パルス書込み、硬判定／軟判定によるLDPC復号の性能と待ち時間の交換条件を扱う。
+
+[^63]: [KIOXIA『TC58NVG0S3HBAI6 Datasheet』](https://europe.kioxia.com/content/dam/kioxia/newidr/productinfo/datasheet/201910/DST_TC58NVG0S3HBAI6-TDE_EN_31434.pdf), 2026年8月10日参照. 使用不能ブロックをシステム側で検出・回避すること、1024ブロック中の有効ブロック数を最低1004とする例を記載する。KIOXIAの生NAND資料はECCと書込み平準化をシステム設計へ組み込むことも要求している。
+
+[^64]: [Analog Devices『Glue-less Hot-Swappable CompactFlash Storage-Card Interface』](https://www.analog.com/en/resources/analog-dialogue/articles/glue-less-hot-swappable-compact-flash-storage-card.html)および[CompactFlash Association『History of CFA』](https://compactflash.org/), 2026年8月10日参照. CompactFlashがPC Card／ATAを小型化した接続規格を持ち、カード内部のフラッシュ制御装置がECC、欠陥管理、セクタ対応付けを担う構成を説明している。
+
+[^65]: [Sony『Sony Announces “Memory Stick” Recordable IC Memory Card Products』](https://www.sony.com/en/SonyInfo/News/Press/199807/98-067/), 1998年7月30日. 4MB品を3300円、8MB品を4400円で同年9月に発売し、デジタルAV機器とPCの間でデータを交換する構想を発表した。
+
+[^66]: Olympus／Fujifilm, [『超小型のデジタルカメラ用記録メディア「xD-Picture Card」開発』](https://www.olympus.co.jp/jp/news/2002b/nr020730xdcardj.html), 2002年7月30日. 当初16／32／64／128MB、将来8GBまでを視野に入れ、小型カメラと大容量化を狙ったことを示す。
+
+[^67]: [SD Association『About the SD Association』](https://www.sdcard.org/about-sda/), 2026年8月10日参照. Panasonic、SanDisk、東芝が2000年1月に業界横断のSD規格団体を設立した経緯を示す。MMCについてはSanDiskとSiemensが1997年に小型直列接続カードとして展開し、1998年に普及団体が設立された同時代資料も参照した。
+
+[^68]: [SD Association『Capacity (SD/SDHC/SDXC/SDUC)』](https://www.sdcard.org/developers/sd-standard-overview/capacity-sd-sdhc-sdxc-sduc/), 2026年8月10日参照. SDは2GB以下・FAT12／16、SDHCは2GB超〜32GB・FAT32、SDXCは32GB超〜2TB・exFAT、SDUCは2TB超〜128TB・exFATと定義している。
+
+[^69]: [SD Association『SD, SDHC, SDXC and SDUC Card Capacity Choices』](https://www.sdcard.org/consumers/about-sd-memory-card-choices/sd-sdhc-sdxc-and-sduc-card-capacity-choices/), 2026年8月10日参照. 新しい容量区分に対応するホストが従来カードを扱える一方、従来ホストは後発容量区分へ対応しないという互換性の向きを示す。
+
+[^70]: [SD Association『Anatomy of an SD Memory Card』](https://www.sdcard.org/press/thoughtleadership/anatomy-of-an-sd-memory-card-what-matters-most-for-photography-and-videography/), 2026年8月10日参照. 2000年の最初のSD仕様は上限2GB・最大12.5MB/sだったが、当初の市販容量は8MBだったと説明している。
+
+[^71]: [SD Association『Speed Class』](https://www.sdcard.org/developers/sd-standard-overview/speed-class/), 2026年8月10日参照. Speed Class C2〜C10、UHS Speed Class U1／U3、Video Speed Class V6〜V90が、それぞれ最低連続書込み速度を保証することを定義している。
+
+[^72]: [SD Association『Application Performance Class』](https://www.sdcard.org/developers/sd-standard-overview/application-performance-class/), 2026年8月10日参照. A1／A2のランダム読出し／書込みIOPSと最低逐次性能、およびA2性能にA2対応ホストが必要であることを定義している。
+
+[^73]: [SD Association『Bus Speed』](https://www.sdcard.org/developers/sd-standard-overview/bus-speed-default-speed-high-speed-uhs-sd-express/)および[『20th Anniversary Timeline』](https://www.sdcard.org/pdf/SDA20thAnniversary_Infographic.pdf), 2026年8月10日参照. Default／High Speed、UHS-I／II／IIIの各最大バス速度と導入時期、PCIe／NVMeを使うSD Expressの速度世代を整理している。
+
+[^74]: [SD Association『SD Express Cards with PCIe and NVMe Interfaces White Paper』](https://www.sdcard.org/wp-content/uploads/2020/11/SD_Express_Cards_with_PCIe_and_NVMe_Interfaces_White_Paper.pdf), 2026年8月10日参照. SD Expressが一列目の従来SD接続と二列目のPCIe／NVMe接続を使い分け、従来ホストとの互換性を維持する一方、UHS-IIモードには対応しない構成を説明している。
+
+[^75]: [Western Digital『Western Digital Unveils World’s Fastest 1TB UHS-I microSD Card』](https://www.westerndigital.com/en-se/company/newsroom/press-releases/2019/2019-02-25-western-digital-unveils-worlds-fastest-1tb-uhs-i-microsd-card), 2019年2月25日. SanDisk Extreme 1TB microSDXCを希望小売価格\$449.99で発表した。初期microSDの32／64／128MBについては[SD Associationの20周年史](https://www.sdcard.org/press/thoughtleadership/celebrating-20-years-of-microsd/)も参照した。
+
+[^76]: [Apple『Apple Reinvents the Phone with iPhone』](https://www.apple.com/jp/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/), 2007年1月9日. 初代iPhoneを公称4GB・\$499、8GB・\$599で発表した。本文では公式発表に記載された記憶容量のみを用い、RAM容量は推定値を置いていない。
+
+[^77]: Micron Technology, [『LPDRAM Mobile and Embedded Memory』](https://www.micron.com/content/dam/micron/global/public/products/product-flyer/flyer-lpdram-mobile-embedded.pdf)および[『FAQs』](https://www.micron.com/sales-support/sales/faqs); Samsung Electronics, [『Samsung Launches Highest-Capacity Mobile DRAM』](https://news.samsung.com/us/samsung-launches-highest-capacity-mobile-dram-accommodate-next-generation-smartphones/)、[『Samsung Develops Industry’s First LPDDR5X DRAM』](https://news.samsung.com/us/samsung-develops-industrys-first-lpddr5x-dram/); JEDEC, [『JEDEC Releases New LPDDR6 Standard』](https://www.businesswire.com/news/home/20250709315796/en/JEDEC-Releases-New-LPDDR6-Standard-to-Enhance-Mobile-and-AI-Memory-Performance), 2026年8月10日参照. 本文の表はSamsungの代表製品発表年とJEDEC規格公開年を区別した概観である。LPDDR4Xの0.6VはI/O電源VDDQの値で、DRAM全体の全電源が0.6Vという意味ではない。
+
+[^78]: [Micron Technology『Managed NAND』](https://www.micron.com/products/storage/managed-nand)および[KIOXIA『Understanding Wear Leveling in NAND Flash Memory』](https://www.kioxia.com/content/dam/kioxia/shared/business/memory/mlc-nand/asset/productbrief/KIOXIA_Understanding_Wear_Leveling_Tech_Brief.pdf), 2026年8月10日参照. 管理型NANDが生NANDと制御装置を一つのパッケージへ統合すること、eMMC 5.1が2015年2月に公開されたJEDEC規格であることを示す。命令待ち行列については[Samsung Semiconductor『Introducing eMMC 5.1』](https://semiconductor.samsung.com/news-events/tech-blog/introducing-emmc-5.1-the-next-step-in-relentless-flash-innovation/)も参照した。
+
+[^79]: [Samsung Semiconductor『Semiconductor Glossary: UFS』](https://semiconductor.samsung.com/support/tools-resources/dictionary/semiconductor-glossary-ufs/)、[『Samsung Begins Mass Production of the Fastest Storage for Flagship Smartphones』](https://semiconductor.samsung.com/us/news-events/news/samsung-begins-mass-production-of-the-fastest-storage-for-flagship-smartphones/)および[『UFS Takes Memory Card Technology to the Next Level』](https://semiconductor.samsung.com/news-events/tech-blog/samsung-electronics-ufs-takes-memory-card-technology-to-the-next-level/), 2026年8月10日参照. eMMCの共有並列バスに対するUFSの差動直列接続、専用読出し／書込み経路、命令待ち行列を説明する。速度値はSamsung製品の比較値であり、規格がすべての製品へ保証する値ではない。
+
+[^80]: [Samsung Electronics『Samsung Galaxy S6 and S6 edge Launched in India』](https://news.samsung.com/in/samsung-galaxy-s6-and-s6-edge-launched-in-india), 2015年3月23日. Galaxy S6／S6 edgeの公称3GB LPDDR4 RAMと32／64／128GB UFS 2.0記憶装置を記載する。
+
+[^81]: JEDEC, [『Updates to Universal Flash Storage UFS and Memory Interface Standards』](https://www.businesswire.com/news/home/20250108099318/en/JEDEC-Announces-Updates-to-Universal-Flash-Storage-UFS-and-Memory-Interface-Standards), 2025年1月8日; [同2026年発表](https://www.businesswire.com/news/home/20260226710161/en/JEDEC-Announces-Updates-to-Universal-Flash-Storage-UFS-and-Memory-Interface-Standards), 2026年2月26日. UFS 4.1の4.0ハードウェア互換と約4.2GB/s級接続、UFS 5.0のM-PHY 6／UniPro 3採用と2レーンで約10.8GB/s級の有効帯域を発表した。規格公開と市販端末への普及は同じ年とは限らない。
+
+[^82]: Samsung Electronics, [『Mass Producing High-Density ePoP Memory for Smartphones』](https://news.samsung.com/global/samsung-electronics-mass-producing-high-density-epop-memory-for-smartphones)および[『Packaging With a Punch』](https://news.samsung.com/global/packaging-with-a-punch-editorial); [Micron Technology『UFS-based MCP』](https://www.micron.com/products/multichip-packages/ufs-based-mcp), 2026年8月10日参照. PoP／eMCP／ePoP／uMCPの構成と、2015年ePoP例の実装面積374.5mm²から225mm²への縮小を示す。パッケージ統合後もDRAMとUFSは論理的に別の接続規格である。
+
+[^83]: [Samsung Electronics『Enter the New Era of Mobile AI With Samsung Galaxy S24 Series』](https://news.samsung.com/global/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series), 2024年1月18日. Galaxy S24 Ultraの公称12GB RAMと256／512GB／1TB記憶装置構成を示す。
+
+[^84]: [Samsung Semiconductor『Samsung Solid State Drive White Paper』](https://semiconductor.samsung.com/resources/white-paper/Samsung_SSD_White_Paper.pdf)および[KIOXIA『Understanding Wear Leveling in NAND Flash Memory』](https://www.kioxia.com/content/dam/kioxia/shared/business/memory/mlc-nand/asset/productbrief/KIOXIA_Understanding_Wear_Leveling_Tech_Brief.pdf), 2026年8月10日参照. 書込み平準化、予備ブロック、ECC、TRIM、GCを制御装置／組込みソフトが担うことを説明する。FTLの対応付けや更新手順は製品固有で、本文のページ番号は原理を示す模型である。
+
+[^85]: [Samsung『Power Loss Protection: How SSDs Are Protecting Data Integrity』](https://insights.samsung.com/2016/03/22/power-loss-protection-how-ssds-are-protecting-data-integrity-white-paper/), 2016年3月22日および[Samsung Semiconductor『PM863 White Paper』](https://semiconductor.samsung.com/resources/others/PM863_White_Paper.pdf), 2026年8月10日参照. 電源断時に揮発性キャッシュ内のデータが媒体へ到達しない危険と、企業向けSSDの電源断保護例を説明する。すべてのSSDが同じ回路や復旧方式を持つことを意味しない。
+
+[^86]: ONFI Workgroup, [『Open NAND Flash Interface Specification Revision 1.0』](https://onfi.org/files/onfi_1_0_gold.pdf), 2006年12月28日および[『ONFI Specification Revision 6.0』](https://onfi.org/files/ONFI_6_0_Final.pdf), 2026年. ONFI 1.0は共通命令、特性ページ、最大50MB/s級接続を定め、ONFI 6.0は4800MT/sを標準化した。MB/sとMT/sは異なる物理量なので、本文では単純な倍率比較をしていない。
+
+[^87]: [SATA-IO『Frequently Asked Questions About SATA 6Gb/s』](https://sata-io.org/sites/default/files/documents/SATA-Revision-3.0-FAQ-FINAL.pdf)および[Intel『Serial ATA AHCI: Specification, Rev. 1.3.1』](https://www.intel.com/content/www/us/en/io/serial-ata/serial-ata-ahci-spec-rev1-3-1.html), 2026年8月10日参照. SATA Revision 3.0の6Gbit/s・600MB/sと、AHCIのNative Command Queuingが装置ごとに最大32項目を扱うことを示す。
+
+[^88]: [NVM Express『SSD Drives Promise』](https://nvmexpress.org/ssd-drives-promise/), 2011年3月1日および[NVM Express『NVM Express Base Specification 2.0a』](https://nvmexpress.org/wp-content/uploads/NVMe-NVM-Express-2.0a-2021.07.26-Ratified.pdf), 2026年8月10日参照. NVMe 1.0の公開時期、最大64K級のI/O待ち行列と各待ち行列64K級命令という構造、投入／完了待ち行列、ドアベル、DMA、割込みの関係を定義する。実製品の実装上限は制御装置により異なる。
+
+[^89]: [Samsung Semiconductor『Internal SSD Product Information』](https://org-ap-publish.semiconductor.samsung.com/us/consumer-storage/support/faqs/internalssd-product-information/)および[『Samsung SSD 950 PRO White Paper』](https://download.semiconductor.samsung.com/resources/white-paper/Samsung_SSD_950_PRO_White_paper.pdf), 2026年8月10日参照. 多値セルへ移すSLCキャッシュ、長時間負荷と動的な熱制御による性能変化を説明する。本文の20GB／2000MB/s／400MB/sは計算用の架空例である。
+
+[^90]: [Intel『Intel Solid-State Drives Deliver Industry-Leading Performance』](https://www.intel.com/pressroom/archive/releases/2008/20080908comp.htm), 2008年9月8日. X25-M公称80GB MLC SATA SSDについて、最大250MB/s読出し、70MB/s書込み、10チャネル構成、書込み平準化を含む制御装置／組込みソフト、1000個購入時\$595という公表値を示す。
+
+[^91]: [Samsung Electronics『Samsung Starts Mass Producing Industry’s First 3D Vertical NAND Flash』](https://news.samsung.com/global/samsung-starts-mass-producing-industrys-first-3d-vertical-nand-flash), 2013年8月6日. 24層、128Gbitの電荷捕獲型V-NANDを量産開始し、積層膜を上下に貫く垂直チャネルでセルを接続したことを説明している。
+
+[^92]: SK hynix, [『SK hynix Starts Mass Production of World’s First 321-High NAND』](https://news.skhynix.com/sk-hynix-starts-mass-production-of-world-first-321-high-nand/), 2024年11月21日および[『SK hynix Begins Mass Production of 321-Layer QLC NAND Flash』](https://news.skhynix.com/sk-hynix-begins-mass-production-of-321-layer-qlc-nand-flash/), 2025年8月24日; [KIOXIA Holdings『Investor Day 2026』](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Kioxia_Investor_Day_2026_en_script.pdf), 2026年8月10日参照. 321層TLC／QLC製品と三分割接続工程、KIOXIAが自社推定で332層と400層超の原価・電力・信頼性を比較していることを示す。積層数は製品ビット密度や原価へ一対一に対応しない。
+
+[^93]: [Lam Research『Cryogenic Etching』](https://www.lamresearch.com/products/our-solutions/cryogenic-etching/)および[『Lam Research Introduces Lam Cryo 3.0』](https://newsroom.lamresearch.com/2024-07-31-Lam-Research-Introduces-Lam-Cryo-TM-3-0-Cryogenic-Etch-Technology-to-Accelerate-Scaling-of-3D-NAND-for-the-AI-Era), 2026年8月10日参照. 2024年発表の将来向け3D NAND食刻で、深さ10μm、上下の重要寸法偏差0.1%未満という公表値と、400層以降、ウェハ反り補償を対象に挙げている。特定装置の公表値であり、すべての量産NANDの寸法を表すものではない。
+
+[^94]: [KIOXIA Holdings『Integrated Report 2025』](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/integrated-report/2025/asset/Integrated-Report-2025-all-print-en.pdf), 2026年8月10日参照. CBAでCMOS回路ウェハとメモリセル配列ウェハを各々に適した工程・温度で製造し、後から接合する構成を説明している。
+
+[^95]: SK hynix, [『Continuing to Make HBM History: The Story of SK hynix’s HBM Development』](https://news.skhynix.com/the-story-of-sk-hynixs-hbm-development/)および[『SK hynix Develops World’s Fastest High Bandwidth Memory, HBM2E』](https://news.skhynix.com/sk-hynix-develops-worlds-fastest-high-bandwidth-memory-hbm2e/), 2026年8月10日参照. AMDとのTSV HBM共同開発、HBM2Eの1024 I/O、1ピン当たり3.6Gbit/s、460GB/s超、8枚積み16GBという製品例を示す。
+
+[^96]: [Samsung Electronics『Samsung Develops Industry-First 36GB HBM3E 12H DRAM』](https://news.samsung.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram), 2024年2月27日. 24Gbit DRAMダイをTSVで12枚積み、公称36GB、最大1280GB/sとした製品例で、7μmのダイ間隔、反りと放熱を考慮した接合構造も説明している。
+
+[^97]: JEDEC, [『JEDEC and Industry Leaders Collaborate to Release JESD270-4 HBM4 Standard』](https://www.businesswire.com/news/home/20250416843598/en/JEDEC-and-Industry-Leaders-Collaborate-to-Release-JESD270-4-HBM4-Standard-Advancing-Bandwidth-Efficiency-and-Capacity-for-AI-and-HPC), 2025年4月16日. HBM4規格を2048ビット接続、最大8Gbit/s、最大2TB/sとして公開した。規格上限と個別メーカーの製品値、規格公開と量産採用の時期は分けて読む必要がある。
+
+[^98]: [Micron Technology『DDR5 DRAM』](https://www.micron.com/products/memory/dram-components/ddr5-sdram)および[AMD『EPYC 9004 Series Memory Population Recommendations』](https://docs.amd.com/api/khub/documents/zynTogiENLgLxWEd4075vQ/content), 2026年8月10日参照. 32Gbit単一ダイを使う公称128GB RDIMM製品と、12チャネルサーバーで公称128GB〜512GB級3DS RDIMMを使う構成例を示す。本文の24枚構成は容量差を見る架空のホストである。
+
+[^99]: JEDEC, [『JEDEC Publishes New DDR5 Standard』](https://www.businesswire.com/news/home/20200714005727/en/JEDEC-Publishes-New-DDR5-Standard-for-Advancing-Next-Generation-High-Performance-Computing-Systems), 2020年7月14日; [Micron Technology『DDR5: Client Module Features』](https://www.micron.com/content/dam/micron/global/public/products/white-paper/ddr5-key-module-features-wp-client.pdf), 2026年8月10日参照. DDR5モジュールの二つの独立副チャネル、モジュール上のPMIC、オンダイECC、150社超が標準策定へ参加したことを説明する。オンダイECCはDRAM内部を対象とし、システム全体のECCの保護範囲と同一ではない。
+
+[^100]: JEDEC, [『JEDEC Publishes New CAMM2 Memory Module Standard』](https://markets.financialcontent.com/bpas/article/bizwire-2023-12-5-jedec-publishes-new-camm2-memory-module-standard), 2023年12月5日; [Micron Technology『Micron First to Market With LPDDR5X-based LPCAMM2 Memory』](https://investors.micron.com/news-releases/news-release-details/micron-first-market-lpddr5x-based-lpcamm2-memory-transforming), 2024年1月9日. JESD318がDDR5とLPDDR5/5XのCAMM2を共通機械規格の下で定義しつつ端子配列を分けること、LPCAMM2製品が公称16〜64GBで登場したことを示す。
+
+[^101]: JEDEC, [『Plans for DDR5 MRDIMM and LPDDR6 CAMM Standards』](https://www.businesswire.com/news/home/20240722188979/en/JEDEC-Unveils-Plans-for-DDR5-MRDIMM-and-LPDDR6-CAMM-Standards-to-Propel-High-Performance-Computing-and-AI), 2024年7月22日および[『JEDEC Advances DDR5 MRDIMM Ecosystem』](https://www.businesswire.com/news/home/20260430759074/en/JEDEC-Advances-DDR5-MRDIMM-Ecosystem-with-New-Memory-Interface-Logic-and-Expanded-MRDIMM-Roadmap), 2026年4月30日; [Micron Technology『Micron MRDIMM Innovations』](https://investors.micron.com/news-releases/news-release-details/micron-mrdimm-innovations-deliver-highest-performance-and-lowest)および[AMD『Server Memory』](https://www.amd.com/en/products/processors/server/epyc/memory.html), 2026年8月10日参照. 8800MT/s級の特定基盤向け製品と、複数企業間のJEDEC第2世代モジュール標準・12,800MT/s開発計画が進行中であることを区別する。
+
+[^102]: [Compute Express Link Consortium『CXL 3.0 Specification』](https://computeexpresslink.org/wp-content/uploads/2024/02/CXL-3.0-Specification.pdf)および[『Memory Challenges and CXL Solutions』](https://computeexpresslink.org/blog/join-us-compute-express-link-cxl-memory-challenges-and-cxl-solutions-webinar-2353/), 2026年8月10日参照. Type 3装置が主にCXL.ioとCXL.memを使うホストメモリ拡張装置であり、NVMeのブロックI/Oとは異なる読込み／書込みのメモリ意味体系を提供することを定義している。
+
+[^103]: [Compute Express Link Consortium『CXL 4.0 Webinar Presentation』](https://computeexpresslink.org/wp-content/uploads/2025/12/CXL_4.0-Webinar_December-2025_FINAL.pdf)および[『Introducing the CXL 4.0 Specification』](https://computeexpresslink.org/event/introducing-the-cxl-4-0-specification/), 2026年8月10日参照. CXL 1.0から4.0までの公開年表と、4.0が128GT/s、束ねたポート、RAS強化を加えたことを示す。
+
+[^104]: Compute Express Link Consortium, [『DRAM Resource Scalability Enabled by CXL』](https://computeexpresslink.org/blog/dram-resource-scalability-enabled-by-cxl-1071/)および[『CXL 3.1 Specification』](https://computeexpresslink.org/wp-content/uploads/2024/02/CXL-3.1-Specification.pdf), 2026年8月10日参照. CXL 2.0スイッチによるメモリ資源の再割当て、CXL 3.xでの複数ホスト接続／接続網接続メモリによるプール化と共有を説明する。本文の4台・2TBは利用率差を示す架空の模型である。
+
+[^105]: [Compute Express Link Consortium『Integrators List』](https://computeexpresslink.org/integrators-list/), 2026年8月10日参照. ホスト、スイッチ、制御装置、メモリ拡張装置などを適合性試験会で組み合わせて検証する公開一覧で、規格策定後にも製品生態系全体の相互運用試験が必要なことを示す。
+
+[^106]: Texas Instruments, [『Low-Power FRAM Microcontrollers and Their Applications』](https://www.ti.com/jp/lit/pdf/slaa502)および[『MSP-FRAM-UTILITIES』](https://www.ti.com/tool/MSP-FRAM-UTILITIES), 2026年8月10日参照. 強誘電体コンデンサの分極を使うFRAMセルと、従来型1T1C FRAMが読出し後に復元を要すること、MSP430製品群が3.75KB〜256KB級FRAMを組込み、低電力状態保存へ利用する例を示す。
+
+[^107]: [GlobalFoundries『Production-ready eMRAM on 22FDX Platform』](https://investors.gf.com/news-releases/news-release-details/globalfoundries-delivers-industrys-first-production-ready-emram), 2020年2月27日; Everspin Technologies, [『Everspin Ships the World’s First Pre-Production 28 nm 1 Gb STT-MRAM Customer Samples』](https://www.everspin.com/sites/default/files/pressdocs/Press%20Release%201Gb%20CS%20Availability%20Final.pdf), 2019年1月8日および[『EMD4E001G - 1Gb Spin-transfer Torque MRAM』](https://www.everspin.com/products/series/emd4e001g), 2026年8月10日参照; J. Chatterjeeほか, [『High-temperature thermal stability driven by magnetization dilution in CoFeB free layers for spin-transfer-torque magnetic random access memory』](https://pmc.ncbi.nlm.nih.gov/articles/PMC6158269/), *Scientific Reports*, 2018. MTJの熱安定性因子$\Delta=E_b/(k_BT)$と切替電流の交換条件、22FDX eMRAMの4〜48Mbitマクロ・10万回耐久・10年保持、2018年末から試料出荷された1Gbit STT-MRAMの永続緩衝用途を示す。製品値は各用途の仕様であり、MRAM一般の上限ではない。
+
+[^108]: [IBM Research Zurich『Phase-change memory』](https://www.zurich.ibm.com/pcm/), 2026年8月10日参照. PCMが非晶質／結晶状態の抵抗差を用い、ジュール加熱で切り替えること、非晶質状態の抵抗値の経時変化が多値記録の狭い読出し余裕を損なう主要課題であることを説明している。
+
+[^109]: [imec『The promise of OTS-only memories for next-gen compute system architectures』](https://www.imec-int.com/en/articles/promise-ots-only-memories-next-gen-compute-system-architectures-0), 2026年8月10日参照. PCMやReRAMなどの交差点配列では未選択セルを通る回り込み電流が読出しを妨げ、各記憶素子へ選択素子を直列接続して抑える必要があることを説明する。本文の63経路模型は増加構造だけを見る架空回路である。
+
+[^110]: [GlobalFoundries『Availability of 22FDX+ RRAM Technology for Wireless Connectivity and AI Applications』](https://gf.com/news-and-events/news/globalfoundries-announces-availability-of-22fdx-rram-technology-for-wireless-connectivity-and-ai-applications/), 2025年8月28日. OxRAMを22FDX+へ組み込み、無線MCUのプログラムと端末側AIの重み保存向けに試作提供したことを示す。一般DRAM／NANDを置換する量産汎用メモリの発表とは区別する。
+
+[^111]: Intel, [『How a Semiconductor Factory Works』](https://newsroom.intel.com/tech101/how-a-semiconductor-factory-works), 2023年6月9日および[『How Silicon Die Become Chip Packages』](https://newsroom.intel.com/tech101/how-silicon-die-become-chip-packages), 2025年2月19日; [Micron Technology『Inside 1-Alpha DRAM』](https://www.micron.com/about/blog/memory/dram/inside-1a-the-worlds-most-advanced-dram-process-technology), 2026年8月10日参照. Intelの典型工場例は約1200台の製造装置、1500台の附帯設備、約\$100億、建設3〜5年であり、Micronは現代DRAMが1000超の工程を通ると説明する。前工程後にも組立と検査が続き、個別工場の実費・工程数は世代と製品で異なる。
+
+[^112]: [ASML『2023 Annual Report』](https://www.asml.com/en/investors/annual-report/2023), 2026年8月10日参照. 2023年に最初のHigh-NA EUV EXE:5000モジュールを出荷し、開口数を0.33から0.55へ上げたことを記載する。本文では露光機を工場全体の価格や、全層で使う万能装置として扱っていない。
+
+[^113]: [Intel Foundry『Intel 18A』](https://www.intel.com/content/www/us/en/foundry/process/18a.html), 2026年8月10日参照. 全周ゲート構造のRibbonFETと、電源配線をウェハ裏面へ移すPowerViaを先端論理工程の重点例として示す。DRAM／NANDの製造世代名と直接比較するための線幅値ではない。
+
+[^114]: [Sandia National Laboratories『Willis Whitfield: A simple man with a simple solution that changed the world』](https://www.sandia.gov/labnews/2024/04/04/willis-whitfield-a-simple-man-with-a-simple-solution-that-changed-the-world/), 2024年4月4日. 1961年の一方向気流型清浄室試作が平均750個/ft³で、当時の良好な清浄室の100万個超に対して1000倍以上清浄だったこと、粒子をフィルタと連続気流で排出する原理を記録している。
+
+[^115]: Micron Technology, [『2025 Form 10-K』](https://investors.micron.com/static-files/7a1f8c6f-1ce9-4efe-bc6e-722b6b9c4550), 2025年10月3日; [『Micron to Invest $15 Billion in New Idaho Fab』](https://investors.micron.com/news-releases/news-release-details/micron-invest-15-billion-new-idaho-fab-bringing-leading-edge), 2022年9月1日; [『Micron Announces Historic Investment of up to $100 Billion to Build Megafab in Central New York』](https://investors.micron.com/news-releases/news-release-details/micron-announces-historic-investment-100-billion-build-megafab), 2022年10月4日. 投資による世界供給増が需要を上回れば平均販売価格が下がる危険、長い準備期間、\$150億級工場と20年以上・最大\$1000億の段階投資例を示す。将来計画は発表時点の計画であり、完成済み能力ではない。
+
+[^116]: [Appleサポート『Appleデバイスでのストレージ容量の表示方法』](https://support.apple.com/ja-jp/102119), 2026年8月10日参照. 記憶装置メーカーは1GBを10億バイト、1TBを1兆バイトとする10進表記を使い、OSやアプリが2進法で表示する場合は数値が変わること、初期化やOS領域により実際の利用可能容量がさらに減ることを説明する。
+
+[^117]: [Microsoft Learn『GetPhysicallyInstalledSystemMemory function』](https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getphysicallyinstalledsystemmemory), 2026年8月10日参照. SMBIOSが報告する物理搭載RAMと、OSが利用できる物理メモリは一致しない場合があり、BIOSやドライバがメモリマップ入出力領域を予約すると利用可能量が小さくなることを説明する。
+
+[^118]: [Apple『Macintosh 128K: Technical Specifications』](https://support.apple.com/en-us/112190), 2026年8月10日参照. 1984年1月24日登場、68000 8MHz、データパス16／8ビット、論理ボード上0.125MB、RAMスロット0本で最小・最大とも0.125MBという仕様を示す。
+
+[^119]: IBM PC Partner Info, [『IBM PS/2 (Model 80) — Technical specifications』](https://www.ardent-tool.com/qtechinfo/GJAN-43WKBR.html), 2026年8月10日参照（IBM技術情報の公開ミラー）. 1987年4月2日発表、80386 16MHz（後継モデルは20／25MHz）、16／32ビットのマイクロチャネル、標準1MB・最大16MBという仕様を示す。
+
+[1]: https://www.computerhistory.org/timeline/computers/ "Timeline of Computer History"
+[2]: https://www.bell-labs.com/about/awards/1956-nobel-prize-physics/ "1956 Nobel Prize in Physics"
+[3]: https://en.wikipedia.org/wiki/EDSAC "EDSAC"
+[4]: https://www.computerhistory.org/timeline/memory-storage/ "Memory & Storage | Timeline of Computer History | Computer History Museum"
+[5]: https://www.ibm.com/history/1401 "The IBM 1401"
+[6]: https://en.wikipedia.org/wiki/Magnetic-core_memory "Magnetic-core memory"
+[7]: https://research.ibm.com/blog/bob-dennard-in-memoriam "Remembering Bob Dennard, inventor of the DRAM chip"
+[8]: https://timeline.intel.com/1970/the-intel-1103-dram "The Intel 1103 DRAM - Explore Intel's history"
+[9]: https://ptacts.uspto.gov/ptacts/public-informations/petitions/1461779/download-documents?artifactId=giRZYwFbE5qWBl57J4XUDDZ_X-zwDLjWxewSVPXzu9YXVGNO--Sae0c "J. C. McCallum, Memory Prices 1957-2015（USPTO提出資料として公開されている写し）"
+[10]: https://kakaku.com/pc/pc-memory/itemlist.aspx?pdf_Spec101=7 "メモリ規格:DDR5 SDRAMのメモリー 人気売れ筋ランキング"
+[11]: https://www.computerhistory.org/collections/catalog/102746492 "Masuoka, Fujio oral history - 102746492 - CHM"
+[12]: https://dam.stanford.edu/memory-prices.html "Memory Prices | DAM"
+[13]: https://www.reuters.com/world/asia-pacific/250-million-asml-printer-behind-nvidias-chips-2026-07-28/ "The \$400 million ASML 'printers' key for the AI chip boom"
+[14]: https://onfi.org/specs.html "Specs"
+[15]: https://nvmexpress.org/wp-content/uploads/NVM-Express-PCIe-Transport-Specification-1.0c-2022.10.03-Ratified.pdf "NVM Express PCIe Transport Specification 1.0c"
+[16]: https://www.techradar.com/pro/2026-could-well-be-the-year-of-the-usd500-32gb-ddr5-memory-module-experts-predict-ddr-will-go-up-by-60-percent-in-q1-2026-alone "2026 could well be the year of the \$500 32GB DDR5 memory module - experts predict DDR will go up by 60% in Q1 2026 alone"

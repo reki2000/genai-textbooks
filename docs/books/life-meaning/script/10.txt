@@ -1,0 +1,57 @@
+## 参考文献
+
+[^1]: [Wikipedia『Abraham Wald』](https://en.wikipedia.org/wiki/Abraham_Wald), 2026年7月25日参照. 第二次大戦中、米国の統計研究グループ（SRG）で、帰還した爆撃機の被弾分布から装甲の配置を検討し、「弾痕の多い箇所」ではなく「帰還機に弾痕の無い箇所」を補強すべきだと論じた。本文1-1の生存者バイアスの原型にあたる。
+
+[^2]: W. G. Chase and H. A. Simon, "Perception in chess," *Cognitive Psychology*, 4(1), 55–81, 1973. 熟練棋士は実戦で生じうる盤面をほぼ再現できるが、駒をランダムに配置した盤面では初心者と大差がなくなる。記憶容量ではなく「かたまり（チャンク）」の在庫が差を生むという、本文1-3の中心となる証拠。
+
+[^3]: B. N. Macnamara, D. Z. Hambrick, F. L. Oswald, "Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis," *Psychological Science*, 25(8), 1608–1618, 2014. 熟慮された練習量が成績の分散を説明する割合は、ゲームで約26%、音楽で約21%、スポーツで約18%、教育で約4%、専門職で1%未満と報告された。本文1-4の「訓練で動く部分と動かない部分」の数値的な足場。
+
+[^4]: [NBA『NBA.com Stats』](https://www.nba.com/stats), 2026年7月25日参照. NBA選手の平均身長は、近年おおむね198センチ（6フィート6インチ）前後で推移している。本文1-4で、成長期を過ぎた身長が訓練の外側にある例として用いた。
+
+[^5]: P. Brickman, D. Coates, R. Janoff-Bulman, "Lottery winners and accident victims: Is happiness relative?," *Journal of Personality and Social Psychology*, 36(8), 917–927, 1978. 高額当選者と対照群の現在の幸福度に有意差は見られず、日常の小さな出来事から得る喜びは当選者のほうが低かった。標本は各20〜30名程度と小さい点に注意。本文3-1の適応（快楽の踏み車）の出発点。
+
+[^6]: M. A. Killingsworth, D. Kahneman, B. Mellers, "Income and emotional well-being: A conflict resolved," *PNAS*, 120(10), e2208661120, 2023. 収入と日々の幸福感の関係を再検討した共同研究で、大多数の人では収入とともに幸福感が上がり続ける一方、最も不幸な層では一定水準を超えると頭打ちになると報告した。本文3-1で「金は効かない」と言い過ぎないための補正として引いた。
+
+[^7]: S. J. Solnick and D. Hemenway, "Is more always better?: A survey on positional concerns," *Journal of Economic Behavior & Organization*, 37(3), 373–383, 1998. 「自分5万ドル・他人2.5万ドル」と「自分10万ドル・他人20万ドル」の二択で、回答者の約半数が絶対額の低い前者を選んだ。本文3-2の地位財／非地位財の区別の実証的な足場。
+
+[^8]: L. Festinger, "A theory of social comparison processes," *Human Relations*, 7(2), 117–140, 1954. 人は自分の能力や意見を、自分と似た他者と比較する傾向があると定式化した古典。本文3-3で、やる夫が世界一の富豪でなく同級生を妬む理由の説明に用いた。
+
+[^9]: S. A. Stouffer et al., *The American Soldier: Adjustment During Army Life*, Princeton University Press, 1949. 昇進機会の多い航空隊のほうが、機会の少ない憲兵隊より昇進への不満が強かったという観察から、相対的剥奪の概念が導かれた。本文3-3の「機会が増えると取り残された感覚も増える」に対応。
+
+[^10]: F. ニーチェ『道徳の系譜』（1887年）第一論文。強者への無力感が価値評価そのものを反転させ、「弱いこと」を善へ読み替える心の運動をルサンチマンと呼んだ。本文3-6で、やる夫の「できる夫は不幸だ」を解剖する道具として用いた。
+
+[^11]: イソップ寓話『狐と葡萄』。手の届かない葡萄を「どうせ酸っぱい」と断じて立ち去る狐の話で、認知的不協和の解消の最古の記述の一つとされる。本文3-6の反転可能性テストの導入例。
+
+[^12]: M. R. Lepper, D. Greene, R. E. Nisbett, "Undermining children's intrinsic interest with extrinsic reward: A test of the 'overjustification' hypothesis," *Journal of Personality and Social Psychology*, 28(1), 129–137, 1973. 描画が好きな幼児のうち、賞状を事前に約束された群だけが、後日の自由時間に自発的に描く時間を減らした。本文4-1のアンダーマイニング効果の原典。
+
+[^13]: E. L. Deci and R. M. Ryan, *Intrinsic Motivation and Self-Determination in Human Behavior*, Plenum Press, 1985. 自己決定理論。自律性・有能感・関係性という三つの基本的心理欲求が満たされるとき、内発的動機づけが維持されるとする。本文4-2の三つの物差しの出典。
+
+[^14]: M. Csikszentmihalyi, *Flow: The Psychology of Optimal Experience*, Harper & Row, 1990. 課題の難度と本人の技能が釣り合い、目標が明確で即時のフィードバックがある状況で生じる没入状態をフローと名づけた。本文4-4の「細い帯」の出典。
+
+[^15]: M. Rosenberg and B. C. McCullough, "Mattering: Inferred significance and mental health among adolescents," *Research in Community and Mental Health*, 2, 163–182, 1981. 「自分が誰かにとって重要である」という感覚を、注目・重要視・依存の三側面から捉え、青年期の精神的健康との関連を報告した。本文4-5の有意味感の出典。
+
+[^16]: V. E. フランクル『夜と霧』（原題 *Ein Psychologe erlebt das Konzentrationslager*, 1946年）および『死と愛』。意味へ至る道を、創造価値・体験価値・態度価値の三つに整理した。特に態度価値は、変えられない運命に対してどのような態度を取るかに関わる。本文4-6の三つの入口の出典。
+
+[^17]: R. I. M. Dunbar, "Neocortex size as a constraint on group size in primates," *Journal of Human Evolution*, 22(6), 469–493, 1992. 霊長類の新皮質の大きさと群れの規模の関係から、ヒトが安定した社会関係を維持できる人数をおよそ150人と見積もった。数値には幅があり議論も続いているが、本文2-4の「反復のある集団」の目安として用いた。
+
+[^18]: R. B. Zajonc, "Attitudinal effects of mere exposure," *Journal of Personality and Social Psychology*, 9(2, Pt.2), 1–27, 1968. 刺激への単なる接触の反復が、その刺激への好意的態度を高める。本人が接触に気づいていない場合にも生じる。本文2-3の「回数」の側面の出典。
+
+[^19]: R. Axelrod, *The Evolution of Cooperation*, Basic Books, 1984. 繰り返しのある囚人のジレンマでは、一度きりの取引と異なり、過去の行動の記録が将来の相手の対応を左右するため協力が安定しうる。本文2-4で、評判が資産になる条件として引いた。
+
+[^20]: R. E. Lucas, A. E. Clark, Y. Georgellis, E. Diener, "Unemployment alters the set point for life satisfaction," *Psychological Science*, 15(1), 8–13, 2004. 失業した人の生活満足度は、再就職後も失業前の水準まで完全には戻らなかった。適応がすべての出来事に等しく働くわけではないことを示す。本文3-1の但し書きに対応。
+
+[^21]: アリストテレス『ニコマコス倫理学』第1巻。エウダイモニア（幸福）を、所有された状態ではなく「徳に即した魂の活動」として定義する。本文7-2で、やる夫が幸福を状態ではなく続ける活動として設計し直す場面に対応する。
+
+[^22]: K. A. Ericsson, R. T. Krampe, C. Tesch-Römer, "The role of deliberate practice in the acquisition of expert performance," *Psychological Review*, 100(3), 363–406, 1993. 熟達をもたらす練習の条件として、明確な課題、即時のフィードバック、現状の少し上の難度、反復と修正の機会を挙げた。本文7-1で、模倣が効く場合と効かない場合を分ける基準として用いた。なお練習量だけで熟達が決まるわけではない点は脚注3を参照。
+
+[^23]: T. Nagel, "Moral Luck," in *Mortal Questions*, Cambridge University Press, 1979（原論文は *Proceedings of the Aristotelian Society, Supplementary Volume* 50, 1976）. 本人が選べない要素が、その人の行為への評価そのものを左右してしまう事態を道徳的運と呼び、B. ウィリアムズとの討議の中で定式化された。本文1-5で、配られたものを誰の手柄と数えるかを扱う道具として用いた。
+
+[^24]: J. Rawls, *A Theory of Justice*, Harvard University Press, 1971. 生まれつきの才能の分布は道徳的に恣意的であり、それ自体は功績でも不正でもないと論じた。本文1-5の「配られたものは、本人の手柄でも落ち度でもない」に対応する。
+
+[^25]: T. A. Wills, "Downward comparison principles in social psychology," *Psychological Bulletin*, 90(2), 245–271, 1981. 自尊心が脅かされた人は、自分より状況の悪い他者との比較によって主観的な幸福感を回復しようとする傾向がある。本文3-4で、やる夫の「下を見れば毎日勝てる」案が実在の現象であることを認めたうえで、その限界を示すために用いた。
+
+[^26]: P. Verduyn et al., "Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence," *Journal of Experimental Psychology: General*, 144(2), 480–488, 2015. 投稿や交流を伴わない受動的な閲覧が、その後の感情的な幸福感を低下させること、その経路に羨望が挟まることを、実験と追跡調査の両方で示した。本文3-4の「眺めるだけの使い方」の出典。
+
+[^27]: J. Holt-Lunstad, T. B. Smith, J. B. Layton, "Social relationships and mortality risk: A meta-analytic review," *PLoS Medicine*, 7(7), e1000316, 2010. 148件の研究、のべ30万人以上を統合し、社会的つながりの厚い人はそうでない人に比べ、追跡期間中に生存しているオッズ比が1.50であったと報告した。確率が1.5倍という意味ではない点、および観察研究の統合であって因果の向きを確定するものではない点に注意を要する。本文4-5で、有意味感を気分の問題へ還元しないための数値として、その限界とともに用いた。
+
+[^28]: N. van de Ven, M. Zeelenberg, R. Pieters, "Why envy outperforms admiration," *Personality and Social Psychology Bulletin*, 37(6), 784–795, 2011. 四つの研究で、届きうると感じられる相手への上方比較から生じる良性羨望が、学習意欲や課題成績の向上と結び付くことを示した。本文3-5で、比較を苦痛や自己評価だけでなく改善の材料として使える条件に対応。

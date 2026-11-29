@@ -1,0 +1,16 @@
+## 参考文献
+
+[^1]: Emmy Noether, “Invariant Variation Problems,” *Transport Theory and Statistical Physics* 1 (3), 186–207 (1971), 英訳・原論文情報は [arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066) を参照, 2026年8月23日確認.
+[^2]: David J. Gross and Frank Wilczek, “Ultraviolet Behavior of Non-Abelian Gauge Theories,” *Physical Review Letters* 30, 1343 (1973), [DOI:10.1103/PhysRevLett.30.1343](https://doi.org/10.1103/PhysRevLett.30.1343); H. David Politzer, “Reliable Perturbative Results for Strong Interactions?,” *Physical Review Letters* 30, 1346 (1973), [DOI:10.1103/PhysRevLett.30.1346](https://doi.org/10.1103/PhysRevLett.30.1346).
+[^3]: Particle Data Group, “[Mass and Width of the W Boson](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-w-mass.pdf),” *Review of Particle Physics* (2024), 2026年8月23日確認. 本文は個別測定間の緊張を論点にせず、約 $80\,\mathrm{GeV}$ という尺度だけを用いた。
+[^4]: ATLAS Open Data, “[W analysis](https://opendata.atlas.cern/docs/documentation/example_analyses/analysis_examples_education_2020),” 2026年8月23日確認. 電子またはミューオン、欠損横運動量、横質量を用いる教育用W解析例。本文の数値はこの実データ事象から採ったものではない。
+[^5]: Particle Data Group, “[Neutrino Masses, Mixing, and Oscillations](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-neutrino-mixing.pdf),” *Review of Particle Physics* (2024), 2026年8月23日確認.
+[^6]: Particle Data Group, “[Status of Higgs Boson Physics](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-higgs-boson.pdf),” *Review of Particle Physics* (2024), 2026年8月23日確認. ヒッグス二重項の四実自由度、電弱真空、W・Z質量、残る物理スカラーの標準的整理を確認した。
+[^7]: ATLAS Collaboration, “Observation of a New Particle in the Search for the Standard Model Higgs Boson with the ATLAS Detector at the LHC,” *Physics Letters B* 716, 1–29 (2012), [DOI:10.1016/j.physletb.2012.08.020](https://doi.org/10.1016/j.physletb.2012.08.020).
+[^8]: CMS Collaboration, “Observation of a New Boson at a Mass of 125 GeV with the CMS Experiment at the LHC,” *Physics Letters B* 716, 30–61 (2012), [DOI:10.1016/j.physletb.2012.08.021](https://doi.org/10.1016/j.physletb.2012.08.021).
+[^9]: CMS, “[The importance of statistics in high-energy physics](https://cms.cern/news/importance-statistics-high-energy-physics),” 2026年8月23日確認. 有意度、背景仮説、系統不確かさを含む統計判断の一般向け解説。$5\sigma$ の片側ガウス確率は標準正規分布からの換算値。
+[^10]: UA1 Collaboration, “Experimental Observation of Isolated Large Transverse Energy Electrons with Associated Missing Energy at $\sqrt{s}=540$ GeV,” *Physics Letters B* 122, 103–116 (1983), [DOI:10.1016/0370-2693(83)91177-2](https://doi.org/10.1016/0370-2693(83)91177-2).
+[^11]: UA2 Collaboration, “Observation of Single Isolated Electrons of High Transverse Momentum in Events with Missing Transverse Energy at the CERN $p\bar p$ Collider,” *Physics Letters B* 122, 476–485 (1983), [DOI:10.1016/0370-2693(83)91605-2](https://doi.org/10.1016/0370-2693(83)91605-2).
+[^12]: Particle Data Group, “[Electroweak Model and Constraints on New Physics](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf),” *Review of Particle Physics* (2024), 2026年8月23日確認.
+
+本文の事象表示、検出器応答、時刻、教育用探索の断面積・ルミノシティ・件数・系統不確かさは、推論手順を一枚へ累積させるための架空設定である。実在実験の衝突事象、発見判定、W質量測定を再現したものではない。実測値を扱う際は、各実験の公開データ定義、較正、選別、尤度モデル、最新のParticle Data Groupレビューを確認すること。

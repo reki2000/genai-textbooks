@@ -1,0 +1,19 @@
+## 参考文献
+
+[^1]: Johann Jakob Balmer, "Notiz über die Spectrallinien des Wasserstoffs," *Annalen der Physik*, 261(5), 80–87, 1885, DOI: 10.1002/andp.18852610506. 水素の可視域の輝線を一つの整数の式で表した論文。本文1-2の656 nmの赤い線に対応する。
+
+[^2]: Max Born, "Zur Quantenmechanik der Stoßvorgänge," *Zeitschrift für Physik*, 37(12), 863–867, 1926, DOI: 10.1007/BF01397477. 散乱問題を通じて、波動関数の絶対値の二乗を確率として読む解釈を提案した論文。本文2-3のボルン則に対応する。
+
+[^3]: Clinton Davisson and Lester H. Germer, "Diffraction of Electrons by a Crystal of Nickel," *Physical Review*, 30(6), 705–740, 1927, DOI: 10.1103/PhysRev.30.705. ニッケル単結晶による電子線の回折を測定し、ド・ブロイの関係を実験で確かめた論文。本文3-2の0.17 nmの話に対応する。
+
+[^4]: Erwin Schrödinger, "Quantisierung als Eigenwertproblem (Erste Mitteilung)," *Annalen der Physik*, 384(4), 361–376, 1926, DOI: 10.1002/andp.19263840404. 量子化をエネルギーの固有値問題として定式化し、水素原子のスペクトルを導いた論文。本文4-3の「別の道」に対応する。
+
+[^5]: Erwin Schrödinger, "Quantisierung als Eigenwertproblem (Vierte Mitteilung)," *Annalen der Physik*, 386(18), 109–139, 1926, DOI: 10.1002/andp.19263861802. 同じ連作の第4報で、時間を含む波動方程式を与えた。本文4-3の時間依存シュレーディンガー方程式に対応する。
+
+[^6]: B. Misra and E. C. G. Sudarshan, "The Zeno's paradox in quantum theory," *Journal of Mathematical Physics*, 18(4), 756–763, 1977, DOI: 10.1063/1.523304. 測定を連続して繰り返すと状態の移り変わりが止まることを論じ、ゼノンの逆理にちなむ名を与えた論文。本文6-2に対応する。
+
+[^7]: Wayne M. Itano, D. J. Heinzen, J. J. Bollinger, and D. J. Wineland, "Quantum Zeno effect," *Physical Review A*, 41(5), 2295–2300, 1990, DOI: 10.1103/PhysRevA.41.2295. 捕捉イオンの二準位の遷移が、測定の繰り返しで抑えられることを示した実験。本文6-2の1990年の実験に対応する。
+
+[^8]: David J. Griffiths and Darrell F. Schroeter, *Introduction to Quantum Mechanics*, 3rd ed., Cambridge University Press, 2018, DOI: 10.1017/9781316995433. 波動関数、演算子、測定、時間発展、不確定性関係を扱う標準的な学部教科書。本文6-3の $\Delta x\,\Delta p\ge\hbar/2$ の証明はこの種の教科書で確かめられる。
+
+[^9]: Wojciech H. Zurek, "Decoherence, einselection, and the quantum origins of the classical," *Reviews of Modern Physics*, 75(3), 715–775, 2003, DOI: 10.1103/RevModPhys.75.715. 環境との相関によって干渉が失われる仕組みを総説した論文。本文7-2のデコヒーレンスに対応する。

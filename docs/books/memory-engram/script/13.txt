@@ -1,0 +1,67 @@
+## 参考文献
+
+[^1]: R. Semon, *Die Mneme als erhaltendes Prinzip im Wechsel des organischen Geschehens*, Wilhelm Engelmann, 1904. 本文1-1で出てくる「エングラム」の語の初出。経験が生体に残す持続的な物理的痕跡、という意味で導入された。当時は実験的な裏づけを欠く概念的な提案であり、細胞集団として実際に標識されるのは百年以上あとになる（本文第5幕）。
+
+[^2]: K. S. Lashley, "In Search of the Engram," *Symposia of the Society for Experimental Biology*, 4, 454–482, 1950. 本文1-2で引用した「学習などそもそも不可能だ、ということになりそうな気がしてくる」はこの総説の結語部分。切除実験そのものは K. S. Lashley, *Brain Mechanisms and Intelligence*, University of Chicago Press, 1929 にまとまっており、切除量に比例して成績が落ちること（量作用）と、皮質の部位によらないこと（等能性）が主張された。本文の表は傾向を示すために丸めた値である。
+
+[^3]: W. B. Scoville and B. Milner, "Loss of recent memory after bilateral hippocampal lesions," *Journal of Neurology, Neurosurgery & Psychiatry*, 20(1), 11–21, 1957. 本文1-3・1-4のH.M.の症例報告。1953年の両側内側側頭葉切除後、重度の前向性健忘が生じた一方で、知能と即時記憶は保たれ、遠い過去の記憶は比較的保たれた。本名がヘンリー・モレゾンと公表されたのは2008年の没後。
+
+[^4]: B. Milner, "Les troubles de la mémoire accompagnant des lésions hippocampiques bilatérales," in *Physiologie de l'Hippocampe*, CNRS, 257–272, 1962. 本文1-3の鏡映描写課題。3日間の訓練でH.M.の成績は健常者と同様に向上したが、本人は課題を行った記憶を持たなかった。宣言的記憶と手続き記憶を分ける最初期の証拠となった。
+
+[^5]: T. J. Teyler and P. DiScenna, "The hippocampal memory indexing theory," *Behavioral Neuroscience*, 100(2), 147–154, 1986. 本文1-4の索引仮説。海馬は経験の内容そのものではなく、皮質に分散した活動パターンの所在を指す索引を保持する、という提案。本文1-5と5-7で、9マス脳に中身を持たない細胞を1個足す形で再現している。
+
+[^6]: D. O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, Wiley, 1949. 本文2-2で引用した原則は第4章の記述。原文は「細胞Aの軸索が細胞Bを興奮させるのに十分近く、繰り返しあるいは持続的にその発火に関与したとき、いずれかまたは両方の細胞に成長過程または代謝変化が起こり、Bを発火させる細胞としてのAの効率が増大する」という趣旨。「同時に発火」ではなく「発火に関与した」と書かれている点が本文2-2の論点。
+
+[^7]: T. V. P. Bliss and T. Lømo, "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path," *Journal of Physiology*, 232(2), 331–356, 1973. 本文2-4の長期増強の発見。麻酔下ウサギの海馬歯状回で、貫通線維への短時間の高頻度刺激のあと、シナプス応答の増大が数時間持続した。慢性的に電極を植え込んだ動物では日単位で持続する例も報告された。
+
+[^8]: W. B. Levy and O. Steward, "Synapses as associative memory elements in the hippocampal formation," *Brain Research*, 175(2), 233–245, 1979. 本文2-5の連合性。単独では増強を起こさない弱い入力が、強い入力と時間的に一致したときには増強される、という性質を示した。ヘッブの原則の条件がシナプスの水準で満たされていることを支持する結果として引かれる。
+
+[^9]: L. Nowak, P. Bregestovski, P. Ascher, A. Herbet and A. Prochiantz, "Magnesium gates glutamate-activated channels in mouse central neurones," *Nature*, 307, 462–465, 1984; M. L. Mayer, G. L. Westbrook and P. B. Guthrie, "Voltage-dependent block by Mg²⁺ of NMDA responses in spinal cord neurones," *Nature*, 309, 261–263, 1984. 本文2-6のマグネシウムブロック。ほぼ同時に別々のグループが報告し、NMDA受容体が電位依存性の栓を持つこと、すなわち伝達物質の到来と受け手の脱分極の両方を要求する一致検出器であることが明らかになった。
+
+[^10]: R. G. M. Morris, E. Anderson, G. S. Lynch and M. Baudry, "Selective impairment of learning and blockade of long-term potentiation by an N-methyl-D-aspartate receptor antagonist, AP5," *Nature*, 319, 774–776, 1986. 本文2-7の水迷路実験。AP5の脳室内投与により、海馬のLTPと隠れた台の位置学習が同時に障害された一方、見える台への到達は保たれ、運動や視覚の障害では説明できないことが示された。
+
+[^11]: J. Z. Tsien, P. T. Huerta and S. Tonegawa, "The essential role of hippocampal CA1 NMDA receptor-dependent synaptic plasticity in spatial memory," *Cell*, 87(7), 1327–1338, 1996. 本文2-7の条件付きノックアウト。NMDA受容体の必須サブユニットの遺伝子を海馬CA1錐体細胞に限定して欠損させ、CA1のLTP消失と空間記憶の障害を示した。薬物の拡散という反論を封じる、部位特異的な因果の証拠。
+
+[^12]: M. Matsuzaki, N. Honkura, G. C. R. Ellis-Davies and H. Kasai, "Structural basis of long-term potentiation in single dendritic spines," *Nature*, 429, 761–766, 2004. 本文3-6。二光子によるグルタミン酸の光解離で単一スパインを刺激すると、頭部体積の持続的な増大とAMPA受容体応答の増大が同時に生じた。もともと小さいスパインほど大きく変化するという性質も本論文による。
+
+[^13]: S. T. DeKosky et al., "Ginkgo biloba for prevention of dementia: a randomized controlled trial," *JAMA*, 300(19), 2253–2262, 2008. 本文の幕間-2で参照した大規模試験（Ginkgo Evaluation of Memory study）。75歳以上の3,069名を中央値約6年追跡し、イチョウ葉エキス投与群と偽薬群で認知症の発症率に有意差は認められなかった。
+
+[^14]: R. Bourtchuladze, B. Frenguelli, J. Blendy, D. Cioffi, G. Schutz and A. J. Silva, "Deficient long-term memory in mice with a targeted mutation of the cAMP-responsive element-binding protein," *Cell*, 79(1), 59–68, 1994. 本文4-2。CREBの主要なアイソフォームを欠くマウスでは、学習30分後の成績は保たれる一方、24時間後の成績が大きく低下した。短期記憶と長期記憶の分子的な分離を示す代表的な結果。
+
+[^15]: U. Frey and R. G. M. Morris, "Synaptic tagging and long-term potentiation," *Nature*, 385, 533–536, 1997. 本文4-3のシナプスタグ・キャプチャ。一方の経路に強い刺激を与えて後期LTPを起こすと、通常なら減衰する弱い刺激を受けた別の経路のLTPも持続した。刺激の順序を入れ替えても成立し、タグの寿命には制限があることも示された。
+
+[^16]: J.-H. Han et al., "Neuronal competition and selection during memory formation," *Science*, 316(5823), 457–460, 2007. 本文5-3。外側扁桃体の一部の細胞でCREBを過剰発現させると、その細胞が恐怖記憶の痕跡に優先的に選抜された。続く J.-H. Han et al., "Selective erasure of a fear memory," *Science*, 323(5920), 1492–1496, 2009 では、その細胞を選択的に除去すると当該の記憶だけが失われることが示された。
+
+[^17]: X. Liu, S. Ramirez, P. T. Pang, C. B. Puryear, A. Govindarajan, K. Deisseroth and S. Tonegawa, "Optogenetic stimulation of a hippocampal engram activates fear memory recall," *Nature*, 484, 381–385, 2012. 本文5-4。恐怖条件づけ中に活動した海馬歯状回の細胞をチャネルロドプシンで標識し、無関係な環境下で光刺激すると、恐怖反応が誘発された。エングラム細胞の十分性を示した実験として引かれる。
+
+[^18]: S. Ramirez, X. Liu, P.-A. Lin, J. Suh, M. Pignatelli, R. L. Redondo, T. J. Ryan and S. Tonegawa, "Creating a false memory in the hippocampus," *Science*, 341(6144), 387–391, 2013. 本文5-5。安全な文脈Aで標識した細胞を、別の文脈Bでの電気ショックと同時に光刺激すると、動物は一度も嫌な経験をしていない文脈Aを恐れるようになった。植えられたのは文脈表現と情動の連合であり、感覚表現そのものではない点が本文の論点。
+
+[^19]: T. J. Ryan, D. S. Roy, M. Pignatelli, A. Arons and S. Tonegawa, "Engram cells retain memory under retrograde amnesia," *Science*, 348(6238), 1007–1013, 2015. 本文5-6のサイレントエングラム。タンパク質合成阻害により通常の手掛かりでは想起できなくなった動物でも、標識したエングラム細胞を直接光刺激すると恐怖反応が現れた。保存と想起可能性を区別する必要を示した。
+
+[^20]: M. A. Wilson and B. L. McNaughton, "Reactivation of hippocampal ensemble memories during sleep," *Science*, 265(5172), 676–679, 1994. 本文6-1のリプレイ。覚醒時の探索中に同時活動した海馬細胞のペアが、その後の徐波睡眠中にも相関して発火することを示した。のちに発火の順序まで保存され、実時間より大きく圧縮されて再現されることが報告された。
+
+[^21]: G. Girardeau, K. Benchenane, S. I. Wiener, G. Buzsáki and M. B. Zugaro, "Selective suppression of hippocampal ripples impairs spatial memory," *Nature Neuroscience*, 12(10), 1222–1223, 2009. 本文6-2。学習後の休息中に鋭波リップルを検出した瞬間だけ刺激して活動を潰すと、空間学習の成績が低下した。刺激回数を揃えてタイミングだけずらした対照群では低下せず、睡眠中の再活性化が記憶に因果的に寄与することを示した。
+
+[^22]: K. Nader, G. E. Schafe and J. E. LeDoux, "Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval," *Nature*, 406, 722–726, 2000. 本文6-4の再固定化。固定化を終えた記憶でも、想起させた直後に扁桃体でタンパク質合成を阻害すると失われた。想起させなければ阻害剤を投与しても記憶は保たれ、想起が記憶を一時的に不安定化することが示された。
+
+[^23]: M. G. Packard and J. L. McGaugh, "Inactivation of hippocampus or caudate nucleus with lidocaine differentially affects expression of place and response learning," *Neurobiology of Learning and Memory*, 65(1), 65–72, 1996. 本文7-1・7-5。十字迷路で訓練したラットは、初期には場所に基づく方略を、訓練が進むと反応（曲がる向き）に基づく方略を示す。海馬を一時的に不活性化すると後者が、尾状核を不活性化すると前者が現れ、二つの系が並行して学習し行動の主導権を競っていることが示された。
+
+[^24]: M. Ito, M. Sakurai and P. Tongroach, "Climbing fibre induced depression of both mossy fibre responsiveness and glutamate sensitivity of cerebellar Purkinje cells," *Journal of Physiology*, 324, 113–134, 1982. 本文7-4の小脳長期抑圧。平行線維と登上線維の適切な時間的組み合わせが、プルキンエ細胞のグルタミン酸感受性を持続的に低下させることを示した。増強ではなく抑圧が学習を担う例であり、伊藤正男による小脳学習仮説の実験的な柱となった。
+
+[^25]: P. R. Huttenlocher, "Synaptic density in human frontal cortex — developmental changes and effects of aging," *Brain Research*, 163(2), 195–205, 1979; P. R. Huttenlocher and A. S. Dabholkar, "Regional differences in synaptogenesis in human cerebral cortex," *Journal of Comparative Neurology*, 387(2), 167–178, 1997. 本文8-1。ヒト死後脳の電子顕微鏡計測により、シナプス密度が乳児期にピークを迎え、その後成人値まで減少すること、ピークの時期が視覚野で早く前頭前野で遅いことが示された。本文の表は傾向を示すために丸めた値である。
+
+[^26]: B. Stevens et al., "The classical complement cascade mediates CNS synapse elimination," *Cell*, 131(6), 1164–1178, 2007; D. P. Schafer et al., "Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner," *Neuron*, 74(4), 691–705, 2012. 本文8-4。免疫系の補体タンパク質が発達期の弱いシナプスに沈着し、ミクログリアがそれを認識して貪食すること、補体経路を欠くと刈り込みが不全になることが示された。活動の弱い入力ほど選択的に除去される。
+
+[^27]: K. G. Akers et al., "Hippocampal neurogenesis regulates forgetting during adulthood and infancy," *Science*, 344(6184), 598–602, 2014. 本文8-6。海馬歯状回の神経新生を成体で増やすと既存の記憶の保持が悪化し、逆に神経新生が高い幼若個体で新生を抑えると記憶が保持されやすくなった。新生細胞が既存の回路に組み込まれることが忘却を促すという解釈が提示されている。
+
+[^28]: D. Tse, R. F. Langston, M. Kakeyama, I. Bethus, P. A. Spooner, E. R. Wood, M. P. Witter and R. G. M. Morris, "Schemas and memory consolidation," *Science*, 316(5821), 76–82, 2007. 本文8-7。味と場所の対応を数週間かけて学習して枠組みを獲得したラットは、新しい対応を一回の試行で学習し、その記憶は48時間後には海馬を損傷しても保たれた。既存の知識構造が固定化の速度そのものを変えることを示した。
+
+[^29]: Y.-P. Tang, E. Shimizu, G. R. Dubé, C. Rampon, G. A. Kerchner, M. Zhuo, G. Liu and J. Z. Tsien, "Genetic enhancement of learning and memory in mice," *Nature*, 401, 63–69, 1999. 本文9-1。NMDA受容体のGluN2Bサブユニットを前脳で過剰発現させたマウスは、チャネルの開口時間が長く、海馬のLTPが増大し、複数の学習課題で通常個体を上回った。当時のテレビドラマの登場人物にちなんでドゥーギーと呼ばれた。
+
+[^30]: F. Wei, G.-D. Wang, G. A. Kerchner, S. J. Kim, H.-M. Xu, Z.-F. Chen and M. Zhuo, "Genetic enhancement of inflammatory pain by forebrain NR2B overexpression," *Nature Neuroscience*, 4(2), 164–169, 2001. 本文9-2。[^29] と同じ遺伝子操作を受けたマウスでは、炎症性の痛みに対する感受性が増大した。可塑性を高める操作が、記憶以外に可塑性を用いている系にも同時に作用することを示す例。
+
+[^31]: L. J. Volk, J. L. Bachman, R. Johnson, Y. Yu and R. L. Huganir, "PKM-ζ is not required for hippocampal synaptic plasticity, learning and memory," *Nature*, 493, 420–423, 2013; A. M. Lee, B. R. Kanter, D. Wang, J. P. Lim, M. E. Zou, C. Qiu, T. McMahon, J. Dadgar, S. C. Fischbach-Weiss and R. O. Messing, "Prkcz null mice show normal learning and memory," *Nature*, 493, 416–419, 2013. 本文9-3。阻害ペプチドZIPの投与で確立した記憶が消えることから記憶維持分子と目されたPKMζについて、遺伝子欠損マウスが正常に学習・記憶し、しかもZIPが同様に作用したことが二つのグループから同時に報告された。薬理学的な消去も遺伝的な欠損も、単独では分子の役割を確定しないことを示す事例。
+
+[^32]: X. Tao, S. Finkbeiner, D. B. Arnold, A. J. Shaywitz and M. E. Greenberg, "Ca2+ influx regulates BDNF transcription by a CRE-dependent mechanism," *Neuron*, 20(4), 709–726, 1998. 本文4-5。活動に伴うCa2+流入がCREを介してBDNFの転写を調節することを示した研究で、CREBとBDNFをつなぐ説明の根拠とした。
+
+[^33]: M. Ito, "Cerebellar long-term depression: characterization, signal transduction, and functional roles," *Physiological Reviews*, 81(3), 1143–1195, 2001. 本文7-4。小脳LTDについて、平行線維と登上線維の時間的な組み合わせ、代謝型グルタミン酸受容体・PKCを含む信号伝達、AMPA受容体の内在化をまとめた総説。

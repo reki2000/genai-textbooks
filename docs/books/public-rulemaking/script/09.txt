@@ -1,0 +1,17 @@
+## 参考文献
+
+[^1]: U. Gneezy and A. Rustichini, “A Fine Is a Price,” *The Journal of Legal Studies*, 29(1), 1–17, 2000. 保育施設で迎えの遅刻に罰金を導入すると遅刻が増え、罰金撤回後も元に戻らなかった実験を報告した。本文3-1で、制裁が道徳的禁止を料金付き選択肢へ変える可能性を検討した場面に対応する。
+
+[^2]: T. R. Tyler, *Why People Obey the Law*, Yale University Press, 1990; revised edition, Princeton University Press, 2006. 人々が法や行政判断を受け入れる際、結果の有利不利だけでなく、発言機会、中立性、尊重、信頼できる動機といった手続的公正を重視することを論じた。本文3-1と5-2の、執行と説明の正当性に対応する。
+
+[^3]: R. B. Cialdini, R. R. Reno, and C. A. Kallgren, “A Focus Theory of Normative Conduct: Recycling the Concept of Norms to Reduce Littering in Public Places,” *Journal of Personality and Social Psychology*, 58(6), 1015–1026, 1990. 他者が実際に行っていることを示す記述的規範と、社会的に承認されることを示す命令的規範を区別した。本文5-1で、違反の多さを強調する広報が逆効果になりうる場面に対応する。
+
+[^4]: E. Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action*, Cambridge University Press, 1990. 共有資源を持続的に管理する制度について、利用者の事情に合うルール、監視、段階的制裁、低コストの紛争解決などの設計原理を示した。本文5-1の地域集積所管理に対応する。
+
+[^5]: M. Lipsky, *Street-Level Bureaucracy: Dilemmas of the Individual in Public Services*, Russell Sage Foundation, 1980; 30th anniversary expanded edition, 2010. 窓口職員、教師、警察官など、市民と直接接する公務従事者が、限られた資源と曖昧な目標の下で裁量を行使し、実質的な政策を形成することを論じた。本文6-2の支所判断に対応する。
+
+[^6]: S. Michie, M. M. van Stralen, and R. West, “The Behaviour Change Wheel: A New Method for Characterising and Designing Behaviour Change Interventions,” *Implementation Science*, 6, 42, 2011. 行動には能力、機会、動機が必要であるとするCOM-Bモデルを提示した。本文7-1では、行政実務向けの遵守の六角形と対応づけた。
+
+[^7]: H. A. Simon, *Administrative Behavior: A Study of Decision-Making Processes in Administrative Organization*, Macmillan, 1947. 人間が完全な情報と無限の計算能力を持つという前提ではなく、限定された認知と情報の下で意思決定することを行政組織の分析へ導入した。本文全体の、市民と職員を理想的計算機として扱わない立場に対応する。
+
+[^8]: J. Reason, *Managing the Risks of Organizational Accidents*, Ashgate, 1997. 事故を個人の失敗だけに還元せず、組織的条件、防護層、報告文化を含むシステムとして捉える考え方を示した。本文3-2と8-1で、報告減少を安全向上と誤認せず、危険情報を制度改善へ使う場面に対応する。

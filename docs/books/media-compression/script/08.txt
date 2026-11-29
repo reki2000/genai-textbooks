@@ -1,0 +1,26 @@
+## 参考文献
+
+[^jpeg-t81]: ITU-T, [Recommendation T.81 — Digital compression and coding of continuous-tone still images](https://www.w3.org/Graphics/JPEG/itu-t81.pdf). JPEGの8×8 DCT、MCU、ハフマン符号化、マーカー、バイトスタッフィングの規範仕様。
+[^jpeg-jfif]: C-Cube Microsystems, [JPEG File Interchange Format Version 1.02](https://www.w3.org/Graphics/JPEG/jfif3.pdf). APP0の`JFIF`識別子、画素密度、thumbnail等の交換形式。
+[^mpeg1-video]: ISO, [ISO/IEC 11172-2:1993 — Coding of moving pictures and associated audio for digital storage media at up to about 1,5 Mbit/s — Part 2: Video](https://www.iso.org/standard/22411.html).
+[^mpeg1-overview]: MPEG, [MPEG-1 Video — ISO/IEC 11172-2](https://mpeg.chiariglione.org/standards/mpeg-1/video.html). MPEG-1 Videoの目的と階層構造の概説。
+[^mpeg2-video]: ITU-T, [Recommendation H.262 — Generic coding of moving pictures and associated audio information: Video](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.262-200002-S%21%21PDF-E&lang=e&type=items). ISO/IEC 13818-2と同一のMPEG-2 Video規範仕様。
+[^mpeg2-systems]: ITU-T, [Recommendation H.222.0 — Generic coding of moving pictures and associated audio information: Systems](https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=5142). ISO/IEC 13818-1と同一のProgram Stream／Transport Stream規範仕様。
+[^h263]: ITU-T, [Recommendation H.263 (02/98) — Video coding for low bit rate communication](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.263-199802-S%21%21PDF-E&lang=e&type=items).
+[^h264]: ITU-T, [Recommendation H.264 (08/24) — Advanced video coding for generic audiovisual services](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.264-202408-I%21%21PDF-E&lang=e&type=items). ISO/IEC 14496-10 AVCと共同策定された規範仕様。
+[^h265]: ITU-T, [Recommendation H.265 (07/24) — High efficiency video coding](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-H.265-202407-I%21%21PDF-E&lang=e&type=items). ISO/IEC 23008-2 HEVCと共同策定された規範仕様。
+[^av1]: Alliance for Open Media, [AV1 Bitstream & Decoding Process Specification](https://aomediacodec.github.io/av1-spec/av1-spec.html). OBU、LEB128、ブロック分割、予測、変換、フィルタを含む規範仕様。
+[^h266]: ITU-T, [Recommendation H.266 — Versatile video coding](https://www.itu.int/rec/T-REC-H.266/). ISO/IEC 23090-3 VVCと共同策定された規範仕様。
+[^shannon1948]: [Wikipedia『A Mathematical Theory of Communication』](https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication), 2026年8月12日参照. 1948年にBell System Technical Journalへ発表されたClaude Shannonの論文で、情報源符号化定理を含む情報理論の出発点。
+[^h264-hist]: [Wikipedia『Advanced Video Coding』](https://en.wikipedia.org/wiki/Advanced_Video_Coding), 2026年8月12日参照. H.264/AVCの最初の版は2003年5月に承認され、MPEG-2 Part 2比で50%以上のビットレート削減が報告されている。
+[^hevc-hist]: [Wikipedia『High Efficiency Video Coding』](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding), 2026年8月12日参照. HEVC（H.265）は2013年に標準化され、AVC比で25〜50%の圧縮効率向上を実現したとされる。
+[^aomedia]: [Wikipedia『Alliance for Open Media』](https://en.wikipedia.org/wiki/Alliance_for_Open_Media), 2026年8月12日参照. AOMediaは2015年9月にGoogle・Amazon・Cisco・Intel・Microsoft・Mozilla・Netflixが結成し、2018年1月にAppleが加わった。AV1のビットストリーム仕様は2018年3月に発表され、Netflix（2020年）とYouTube（2018年）が採用している。
+[^vvc-hist]: [Wikipedia『Versatile Video Coding』](https://en.wikipedia.org/wiki/Versatile_Video_Coding), 2026年8月12日参照. VVC（H.266）は2020年7月6日にJVETによって最終化された規格。
+[^mpegla]: [Wikipedia『MPEG LA』](https://en.wikipedia.org/wiki/MPEG_LA), 2026年8月12日参照. MPEG LAはMPEG-2、AVC/H.264、HEVCなどの必須特許をまとめてライセンスしたパテントプール。
+[^hevc-licensing]: [Wikipedia『High Efficiency Video Coding』](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding), 2026年8月12日参照. HEVCの特許ライセンスはMPEG LA・HEVC Advance・Velos Mediaなど複数の窓口に分裂し、HEVC Advanceは配信収益の0.5%を課すレベニューシェア条件を含んでいた。
+[^on2]: [Wikipedia『On2 Technologies』](https://en.wikipedia.org/wiki/On2_Technologies), 2026年8月12日参照. GoogleはOn2 Technologiesを2010年2月19日、約1.246億ドルで買収完了。On2が2008年に発表したVP8は買収後の2010年5月19日にBSDライセンスで公開された。
+[^vp9]: [Wikipedia『VP9』](https://en.wikipedia.org/wiki/VP9), 2026年8月12日参照. VP9はGoogleが開発したロイヤリティフリーの動画コーデックで、2013年6月17日に公開され、YouTubeが全解像度で採用している。
+[^mp3-license]: [Wikipedia『MP3』](https://en.wikipedia.org/wiki/MP3), 2026年8月12日参照. MP3はFraunhofer協会が主導して開発し、Fraunhofer・Thomson（後のTechnicolor）による特許ライセンス料の請求が厳しく行われた時期があった。
+[^opus]: [Wikipedia『Opus (audio format)』](https://en.wikipedia.org/wiki/Opus_%28audio_format%29), 2026年8月12日参照. OpusはXiph.Orgが開発し、2012年7月にIETFが標準化を承認、同年9月にRFC 6716として公開された。既知の特許はロイヤリティフリーでライセンスされている。
+[^vmaf]: [Wikipedia『Video Multimethod Assessment Fusion』](https://en.wikipedia.org/wiki/Video_Multimethod_Assessment_Fusion), 2026年8月12日参照. VMAFはNetflixが南カリフォルニア大学などと共同開発した客観的な映像品質指標で、主観評価を予測する。
+[^abr]: [Wikipedia『HTTP Live Streaming』](https://en.wikipedia.org/wiki/HTTP_Live_Streaming), 2026年8月12日参照. HLSはAppleが開発し2009年に公開したアダプティブビットレートストリーミング方式。DASHも同種の標準規格。

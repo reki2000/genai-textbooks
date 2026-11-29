@@ -1,0 +1,7 @@
+## 参考文献
+
+1. U.S.-Canada Power System Outage Task Force, *Final Report on the August 14, 2003 Blackout in the United States and Canada* (2004). ── 第5幕、北米大停電の規模・経過・制度上の教訓。
+2. UCTE, *Final Report: System Disturbance on 4 November 2006* (2007). ── 第5幕、欧州系統分離の経過と復旧。
+3. Australian Energy Market Operator (AEMO), *Black System South Australia 28 September 2016: Final Report* (2017). ── 第5・7幕、風力発電所の保護設定、発電脱落、RoCoF。
+4. Prabha Kundur, *Power System Stability and Control*, McGraw-Hill (1994). ── 第1・2・4・5幕、同期機、周波数・電圧安定度、系統制御の基礎。
+5. 電力広域的運営推進機関「東京中部間連系設備に係る広域系統整備計画」および関連する進捗資料。── 第6幕、東西周波数変換設備の増強。

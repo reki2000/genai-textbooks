@@ -1,0 +1,10 @@
+## 参考文献
+
+[^1]: Ellram, L. M. “Total cost of ownership: elements and implementation.” *International Journal of Purchasing and Materials Management*, 1993. [Wiley Online Library](https://doi.org/10.1111/j.1745-493X.1993.tb00013.x). 購入価格だけでなく、調達から使用までに生じる費用を含めて判断するTCOの考え方を整理している。
+[^2]: Lee, H. L., Padmanabhan, V., and Whang, S. “Information Distortion in a Supply Chain: The Bullwhip Effect.” *Management Science*, 1997. [INFORMS](https://doi.org/10.1287/mnsc.43.4.546). 消費者需要より上流の発注変動が大きくなりうるブルウィップ効果と、その要因を示した研究。
+[^3]: [GS1『GS1 Global Traceability Standard』](https://www.gs1.org/standards/gs1-global-traceability-standard/current-standard), 2026年8月1日参照. 製品・部品の履歴、所在、加工・流通上の出来事を、供給網をまたいで追跡可能にするための標準を定める。
+[^4]: [EUR-Lex『CE marking』](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=legissum%3Ace_marking), 2026年8月1日参照. CEマーキングは、対象製品が安全・健康・環境保護に関するEUの適用要件へ適合することを製造者が示す仕組みである。
+[^5]: Christopher, M. and Peck, H. “Building the Resilient Supply Chain.” *The International Journal of Logistics Management*, 2004. [Emerald Publishing](https://doi.org/10.1108/09574090410700275). 供給網のレジリエンスを、攪乱後に許容可能な期間で状態を回復する能力として論じ、冗長性や柔軟性などの設計上の論点を示す。
+[^6]: Thomé, A. M. T. et al. “Sales and Operations Planning: A Research Synthesis.” *International Journal of Production Economics*, 2012. [Elsevier](https://doi.org/10.1016/j.ijpe.2011.11.027). S&OPを、販売・供給・財務の計画を整合させる横断的な計画プロセスとして整理している。
+[^7]: Fleischmann, M. et al. “Quantitative Models for Reverse Logistics: A Review.” *European Journal of Operational Research*, 1997. [Elsevier](https://doi.org/10.1016/S0377-2217(97)00230-0). 返品、再使用、部品回収など、製品・材料が顧客側から戻る流れを扱うリバースロジスティクスを概観する。
+

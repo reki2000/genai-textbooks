@@ -1,0 +1,83 @@
+## 参考文献
+
+本文の店「たわら屋」と一夜の出来事、店の在庫・原価・常連の食費は架空で、仮の数字であることを本文で示した。全国の自給率・飼料自給率は主に2025年度（2026年8月公表の概算）を基準とし、食料自給力指標は公表されている最新の2023年度の試算を用いた。歴史的な出来事と2024〜2026年の米の問題は、それぞれの時点を明示した。
+
+[^1]: 文部科学省「[日本食品標準成分表：水稲めし・精白米・うるち米](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01088_7)」。炊飯後100g当たり156kcal。本文の200g・700kcalは実測値ではない。
+
+[^2]: 農林水産省「[米をめぐる事情](https://www.maff.go.jp/j/council/seisaku/syokuryo/0108/pdf/data1.pdf)」。1993年の作況指数74、緊急輸入259万t。作況指数は需要充足率ではない。
+
+[^3]: Amartya Sen, *Poverty and Famines*, 1981、とくに第6章。著者自身の「[Biographical](https://www.nobelprize.org/prizes/economic-sciences/1998/sen/biographical/)」と「[Ingredients of Famine Analysis: Availability and Entitlements](https://doi.org/10.2307/1882681)」も参照。供給減の評価をめぐる論点は「[Entitlement, Shortage and the 1943 Bengal Famine: Another Look](https://www.tandfonline.com/doi/abs/10.1080/0306615031000169125)」。
+
+[^4]: FAO「[An Introduction to the Basic Concepts of Food Security](https://www.fao.org/4/al936e/al936e00.pdf)」（2008）。供給・アクセス・利用・安定の四つの次元。
+
+[^5]: 農林水産省「[令和7年度食料自給率を公表します](https://www.maff.go.jp/j/press/kanbo/anpo/260807.html)」、同（参考1）「[令和7年度 食料自給率について](https://www.maff.go.jp/j/press/kanbo/anpo/attach/pdf/260807-3.pdf)」、同（参考2）「[令和7年度 食料需給表](https://www.maff.go.jp/j/press/kanbo/anpo/attach/pdf/260807-1.pdf)」, 2026年9月24日参照. 2025年度概算でカロリーベース37%（830kcal/2,237kcal）、生産額ベース66%、摂取熱量ベース45%（830kcal/1,850kcal）。品目別の小麦16%、大豆7%（食用24%）、野菜77%、鶏卵96%（飼料自給率を考慮すると11%）、牛肉42%（同11%）。飼料自給率24%、粗飼料79%、濃厚飼料11%（TDN換算）。
+
+[^6]: 日本取引所グループ「[堂島米市場](https://www.jpx.co.jp/dojima/ja/index.html)」。1730年の幕府公認、正米と帳合米の取引、差金決済。
+
+[^7]: 農林水産省「[米の消費拡大について](https://www.maff.go.jp/j/syouan/keikaku/soukatu/attach/pdf/kome-syouhi_siryou-99.pdf)」。精米換算の1人1年当たり供給純食料。1962年度118.3kg、2023年度51.1kg。
+
+[^8]: 農林水産省『令和元年度 食料・農業・農村白書』「[需要に応じた生産と生産性の向上](https://www.maff.go.jp/j/wpaper/w_maff/r1/r1_h/trend/part1/chap3/c3_4_00.html)」。2018年の国による生産数量目標の配分終了と、転作への支援を区別する。
+
+[^9]: 農林水産省「[輸入小麦の政府売渡価格について](https://www.maff.go.jp/j/press/nousan/boeki/attach/pdf/230314-1.pdf)」（2023年3月）。マークアップの用途と価格の構成。
+
+[^10]: JICA「[日伯セラード農業開発協力事業（PRODECER）](https://www.jica.go.jp/overseas/brazil/activities/project/22.html)」および「[ブラジル国別援助研究会報告書](https://www.jica.go.jp/jica-ri/IFIC_and_JBICI-Studies/jica-ri/publication/archives/jica/country/pdf/2002_03/06.pdf)」。事業期間は1979年9月〜2001年3月。セラード全域の転換を日本の単独事業の成果とは扱わない。
+
+[^11]: 農研機構「[緑の革命を支えた小麦農林10号](https://www.naro.go.jp/introduction/NARO130th/topics/naro09.html)」。稲塚権次郎、半矮性、アメリカとメキシコを経た育種のつながり。
+
+[^12]: 吉野家「[吉野家の歴史：BSE問題と牛丼販売休止](https://www.yoshinoya.com/history/history-04/)」。2003年12月の輸入停止と2004年2月11日の販売休止、代替調達の品質・数量上の問題。
+
+[^13]: 農林水産省「[令和6年度第8回畜産部会議事録](https://www.maff.go.jp/j/council/seisaku/tikusan/250122.html)」。2022〜2023年シーズンの高病原性鳥インフルエンザと約1771万羽の殺処分。
+
+[^14]: 水産庁『令和6年度 水産白書』「[我が国の資源管理](https://www.jfa.maff.go.jp/j/kikaku/wpaper/r06_h/trend/1/t1_3_2.html)」および「[資源管理の推進](https://www.jfa.maff.go.jp/j/suisin/index.html)」。環境変化、資源評価、TAC・IQと従来の管理手法。
+
+[^15]: ノルウェー政府「[Report No. 37 to the Storting (2008–2009), Chapter 5](https://www.regjeringen.no/en/documents/report-no.-37-to-the-storting-2008-2009/id560159/?ch=5)」。春産卵ニシンの崩壊と回復。管理上の課題は「[Meld. St. 21 (2023–2024), Chapter 3](https://www.regjeringen.no/en/documents/meld.-st.-21-20232024/id3032474/?ch=3)」も参照。
+
+[^16]: 農林水産技術会議「[2010年 農林水産研究成果10大トピックス](https://www.affrc.maff.go.jp/docs/10topics/2010/2010.htm)」、水産庁「[クロマグロ、ウナギにおける人工種苗開発の現状](https://www.jfa.maff.go.jp/e/annual_report/2013/pdf/25suisan1-1-2.pdf)」。完全養殖の技術的成功と、天然種苗に代わる量産は分けて扱う。
+
+[^17]: 農林水産省『令和6年度 食料・農業・農村白書』「[我が国における農業生産資材供給の状況](https://www.maff.go.jp/j/wpaper/w_maff/r6/r6_h/trend/part1/chap2/c2_3_00.html)」, 2026年9月24日参照. 野菜種子は国内流通の約9割が国外で生産され、種苗会社が約1年分を国内で備蓄する。飼料穀物は需要量の約1か月分に当たる100万tを備蓄し、とうもろこしの輸入は米国とブラジルで約9割。肥料原料のりん酸アンモニウムと塩化加里は2027年度までに年間需要量の3か月分の備蓄体制を目標とする。肥料原料の主な埋蔵国。
+
+[^18]: 農畜産業振興機構「[砂糖の価格調整制度](https://www.alic.go.jp/t-yunyu/tochosei02_000171.html)」。輸入糖の調整金、国内生産者・製造事業者への支援。
+
+[^19]: 農林水産省経営局「[農業経営をめぐる情勢について](https://www.maff.go.jp/j/kobetu_ninaite/251225_meguzi.pdf)」（2026年1月）, 2026年9月24日参照. 2025年農林業センサス概数値で、個人経営体の基幹的農業従事者は102万人、平均年齢67.6歳。2020年は136万人。
+
+[^20]: 農林水産政策研究所「[日本農業・農村構造の展開過程：2015年農業センサスの総合分析](https://www.maff.go.jp/primaff/kanko/project/attach/pdf/181228_29bunseki.pdf)」、農林水産省「[荒廃農地の現状と対策](https://www.maff.go.jp/j/nousin/tikei/houkiti/attach/pdf/index-51.pdf)」（2026年2月）, 2026年9月24日参照. 2025年3月31日現在の荒廃農地25.7万ha（再生利用可能9.8万ha、困難15.9万ha）、耕地面積423.9万ha（2025年7月）。耕作放棄地と荒廃農地は調査・定義が異なる。
+
+[^21]: 農林水産省「[eMAFF農地ナビ：機能紹介](https://map.maff.go.jp/Doc/Feature)」および「[農地の集積・集約化等](https://www.maff.go.jp/j/wpaper/w_maff/r5/r5_h/measure/t4_03.html)」。農地バンクの貸借と、区画をまとめる取組。
+
+[^22]: SAFER「[Nos 2 métiers](https://www.safer.fr/les-safer/nos-2-metiers/)」。先買権には法定の目的・条件・承認がある。
+
+[^23]: USDA「[ARC/PLC Program](https://www.fsa.usda.gov/programs-and-services/arcplc_program)」および「[Crop Insurance Program Provisions](https://ers.usda.gov/topics/farm-economy/farm-commodity-policy/title-xi-crop-insurance-program-provisions)」。価格・収入支援と保険料補助。
+
+[^24]: 農林水産省「[農業経営の収入保険](https://www.maff.go.jp/j/keiei/nogyohoken/syunyuhoken/index.html)」, 2026年9月24日参照. 農業者が生産・販売した農産物の販売金額全体を対象に、保険期間の収入が基準収入の9割を下回った場合に、下回った額の9割を上限として補塡する。
+
+[^25]: 中国国務院「[全国国土空間計画における耕地保護](https://app.www.gov.cn/govdata/gov/202504/07/526167/article.html)」（2025年4月）。従来の18億ムーのレッドラインと、2035年の18.65億ムー以上の保有目標を区別する。
+
+[^26]: 農林水産省「[日本における穀物等の備蓄（備蓄水準とその考え方）](https://www.maff.go.jp/j/council/seisaku/syokuryo/240827/attach/pdf/240827-30.pdf)」（食料・農業・農村政策審議会 資料、2024年8月）, 2026年9月24日参照. 米100万t程度（10年に1度の不作や通常程度の不作の2年連続に国産米で対処）、食糧用小麦は需要量の2.3か月分（代替輸入に4.3か月、海上輸送中2か月分）、飼料穀物100万t程度（海上輸送中の約100万tと合わせて2か月程度）。食品用大豆の備蓄は2010年度で廃止。
+
+[^27]: 農林水産省「[食料安全保障を巡る状況](https://www.maff.go.jp/j/kokusai/pdf/meguru_jijo.pdf)」（2010年の価格系列を収録）および「[我が国における食料供給と輸出規制](https://www.maff.go.jp/j/seisan/boueki/mugi_zyukyuu/attach/pdf/index-34.pdf)」。2008年5月21日の米の国際指標価格1038ドル/tは、日本の店頭価格ではない。
+
+[^28]: 農林水産省農産局「[米の備蓄政策について](https://www.maff.go.jp/j/council/seisaku/syokuryo/251031/attach/pdf/1031-13.pdf)」（2025年10月）, 2026年9月24日参照. 適正備蓄水準100万tは2001年当時の需要量約900万tが前提で、現在の需要量は約700万t。民間在庫は150万〜200万t程度。2024年6月末の民間在庫は在庫率で見て過少ではないと判断したこと、買戻し条件付売渡しの期限を「1年以内」から「原則5年以内」へ変更したこと、随意契約の受付を大手小売業者（年間取扱1万t以上）から始めたこと、入札31万t・随意契約28万tの販売。
+
+[^29]: オランダ統計局（CBS）「[What are our biggest export products?](https://longreads.cbs.nl/the-netherlands-in-numbers-2024/what-are-our-biggest-export-products/)」。輸出額のうち自国で生産した分と再輸出を区別する。
+
+[^30]: 農林水産省「[輸入の途絶などの事態が生じた場合の対応](https://www.maff.go.jp/j/heya/sodan/1810/02.html)」。2024年改正基本法の食料安全保障の定義と、国内生産・輸入・備蓄を組み合わせる考え方。
+
+[^31]: 農林水産省「[令和5年度食料自給率・食料自給力指標について](https://www.maff.go.jp/j/press/kanbo/anpo/240808.html)」。2023年度の食料自給力指標（米・小麦中心1752kcal、いも類中心2362kcal、推定エネルギー必要量2167kcal）。農地・資材の確保を前提とした試算。
+
+[^32]: 農林水産省「[スーパーでの販売数量・価格の推移（POSデータに基づき作成、全国・週次）](https://www.maff.go.jp/j/nousan/kokumotu/ksppos.pdf)」（2026年9月18日公表）, 2026年9月24日参照. 2025年9月の5kg平均は4,155〜4,275円。2026年9月7日の週は2,971円で、105週ぶりに3,000円を下回った。
+
+[^33]: 農林水産省「[米に関するマンスリーレポート 2025年8月号](https://www.maff.go.jp/j/seisan/keikaku/soukatu/attach/pdf/mr-984.pdf)」、とくに特集1〜5頁。7月30日時点の需給・備蓄米の供給・追加調査。流通量は原則玄米換算。生産者の出荷先別の増減は聞き取り調査からの全国推計であり、統計の対象範囲に注意する。
+
+[^34]: 農林水産省東北農政局「[農業水利の歴史年表](https://www.maff.go.jp/tohoku/nouson/seibi/rekisi/nenpyo04.html)」。天明・天保の飢饉と地域の対策。本文では単一の原因・死亡推計に還元しない。
+
+[^35]: 松平定信『宇下人言』。天明の飢饉の際、白河藩が越後の飛び地などから米を調達し、領内から餓死者を出さなかったと本人が記す。自叙伝の記述であり、被害の実数を確定するものではない。
+
+[^36]: 千葉市「[青木昆陽甘藷試作地](https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/aokikonyoshisaku.html)」、千葉市立郷土博物館「[館長メッセージ 令和4年度 その1](https://www.city.chiba.jp/kyodo/about/message_r4_1.html)」。1735年の試作と、先行する西日本の栽培。
+
+[^37]: 米沢市「[上杉鷹山とSDGs 社会の取り組み](https://www.city.yonezawa.yamagata.jp/soshiki/2/1009/6/2/2297.html)」。長期の備蓄計画、備籾蔵、『かてもの』。
+
+[^38]: 御殿場市「[二宮尊徳と報徳の教え](https://www.city.gotemba.lg.jp/kyouiku/kanri/assets/uploads/2017/02/5e1a47e8d3a27133abdec75f20d428bf.pdf)」。分度と推譲、村の復興。
+
+[^39]: 農林水産省「[食料・農業・農村基本計画](https://www.maff.go.jp/j/keikaku/k_aratana/attach/pdf/index-61.pdf)」（2025年4月）, 2026年9月24日参照. 2030年度の目標として、供給熱量ベースの総合食料自給率45%、生産額ベース69%、摂取熱量ベース53%に加え、米・麦の備蓄の確保、49歳以下の担い手数の維持、農地面積412万ha、化学肥料原料の備蓄の確保などを掲げる。摂取熱量ベースの指標はこの計画で設定された。
+
+[^40]: Swissvotes「[Food security, 24 September 2017](https://swissvotes.ch/vote/613.00)」、スイス連邦政府「[Sécurité alimentaire](https://www.admin.ch/fr/securite-alimentaire)」。賛成78.7%、憲法104a条の内容。

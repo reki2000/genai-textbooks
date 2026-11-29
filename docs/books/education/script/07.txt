@@ -1,0 +1,37 @@
+## 参考文献
+
+[^1]: [米国国立教育統計センター（NCES）『Total and current expenditures per pupil in public elementary and secondary schools: Selected school years, 1919-20 through 2020-21』](https://nces.ed.gov/programs/digest/d23/tables/dt23_236.55.asp), 2026年7月8日参照.
+[^2]: [全米学力調査（NAEP）『2012 Long-Term Trend: Summary of Major Findings』](https://www.nationsreportcard.gov/ltt_2012/summary.aspx), 2026年7月8日参照.
+[^3]: [スタンフォード大学 Eric A. Hanushek『Assessing the Effects of School Resources on Student Performance: An Update』](https://hanushek.stanford.edu/publications/assessing-effects-school-resources-student-performance-update), 2026年7月8日参照.
+[^4]: [米国教育資源情報センター（ERIC）『Equality of Educational Opportunity（コールマン報告）』](https://eric.ed.gov/?id=ED012275), 2026年7月8日参照.
+[^5]: [全米経済研究所（NBER）『Experimental Estimates of Education Production Functions』](https://www.nber.org/papers/w6051), 2026年7月8日参照.
+[^6]: [カリフォルニア州教育局『Class Size Reduction (K-3)』](https://www.cde.ca.gov/re/pr/csrk3.asp), 2026年7月8日参照.
+[^7]: [カリフォルニア州議会分析局（LAO）『2003-04 Budget Analysis: Education, Class Size Reduction』](https://lao.ca.gov/analysis_2003/education/ed_9_class_size_anl03.htm), 2026年7月8日参照.
+[^8]: [米国統計学会（ASA）『ASA Statement on Using Value-Added Models for Educational Assessment』](https://www.amstat.org/asa/files/pdfs/POL-ASAVAM-Statement.pdf), 2026年7月8日参照.
+[^9]: [全米経済研究所（NBER）『Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education, Third Edition』](https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-third-edition), 2026年7月8日参照.
+[^10]: [Oxford Academic『Job Market Signaling（The Quarterly Journal of Economics, 1973）』](https://academic.oup.com/qje/article/87/3/355/1909092), 2026年7月8日参照.
+[^11]: [全米経済研究所（NBER）『Using Geographic Variation in College Proximity to Estimate the Return to Schooling』](https://www.nber.org/papers/w4483), 2026年7月8日参照.
+[^12]: [米国政府出版局（GovInfo）『Public Law 107-110 - No Child Left Behind Act of 2001』](https://www.govinfo.gov/app/details/PLAW-107publ110), 2026年7月8日参照.
+[^13]: [Education Week『Atlanta Educators Convicted in Test-Cheating Trial』](https://www.edweek.org/teaching-learning/atlanta-educators-convicted-in-test-cheating-trial/2015/04), 2026年7月8日参照.
+[^14]: [IDEAS/RePEc『'Improving ratings': audit in the British University system（Marilyn Strathern, European Review, 1997）』](https://ideas.repec.org/a/cup/eurrev/v5y1997i03p305-321_00.html), 2026年7月8日参照.
+[^15]: [IDEAS/RePEc『Assessing the impact of planned social change（Donald T. Campbell, Evaluation and Program Planning, 1979）』](https://ideas.repec.org/a/eee/epplan/v2y1979i1p67-90.html), 2026年7月8日参照.
+[^16]: [全米経済研究所（NBER）『When Schools Compete, How Do They Compete? An Assessment of Chile's Nationwide School Voucher Program』](https://www.nber.org/papers/w10008), 2026年7月8日参照.
+[^17]: [EconPapers『School choice and segregation: evidence from Sweden（IFAU Working Paper 2015:8）』](https://econpapers.repec.org/paper/hhsifauwp/2015_5f008.htm), 2026年7月8日参照.
+[^18]: [The Heckman Equation『The Heckman Curve』](https://heckmanequation.org/resource/the-heckman-curve/), 2026年7月8日参照.
+[^19]: [HighScope教育研究財団『The High/Scope Perry Preschool Study Through Age 40: Summary』](https://highscope.org/wp-content/uploads/2024/07/perry-preschool-summary-40.pdf), 2026年7月8日参照.
+[^20]: [全米経済研究所（NBER）『A New Cost-Benefit and Rate of Return Analysis for the Perry Preschool Program: A Summary』](https://www.nber.org/papers/w16180), 2026年7月8日参照.
+[^21]: [世界銀行『What is Learning Poverty?』](https://www.worldbank.org/en/topic/education/brief/what-is-learning-poverty), 2026年7月8日参照.
+[^22]: [全米経済研究所（NBER）『Many Children Left Behind? Textbooks and Test Scores in Kenya』](https://www.nber.org/papers/w13300), 2026年7月8日参照.
+[^23]: [アブドゥル・ラティフ・ジャミール貧困アクションラボ（J-PAL）『Teaching at the Right Level to improve learning』](https://www.povertyactionlab.org/case-study/teaching-right-level), 2026年7月8日参照.
+[^24]: [アブドゥル・ラティフ・ジャミール貧困アクションラボ（J-PAL）『Primary School Deworming in Kenya』](https://www.povertyactionlab.org/evaluation/primary-school-deworming-kenya), 2026年7月8日参照.
+[^25]: [文部科学省『新しい学習指導要領の主なポイント（平成14年度から実施）』](https://www.mext.go.jp/a_menu/shotou/cs/1320944.htm), 2026年7月8日参照.
+[^26]: [文部科学省『PISA（OECD生徒の学習到達度調査）2003年調査』](https://www.mext.go.jp/b_menu/toukei/001/04120101.htm), 2026年7月8日参照.
+[^27]: [日本経済新聞『共通テストの記述式問題、なぜ見送り 3つのポイント』](https://www.nikkei.com/article/DGXMZO53440380X11C19A2000000/), 2026年7月8日参照.
+[^28]: [国立教育政策研究所『教員環境の国際比較：OECD国際教員指導環境調査（TALIS）2018報告書 ――学び続ける教員と校長―― の要約』](https://www.nier.go.jp/kokusai/talis/pdf/talis2018_summary.pdf), 2026年7月8日参照.
+[^29]: [教育新聞『【勤務実態調査】通常期の指針超え 小学校65%、中学校77%』](https://www.kyobun.co.jp/article/20230428-06), 2026年7月8日参照.
+[^30]: [文部科学省『令和5年度公立学校教職員の人事行政状況調査について』](https://www.mext.go.jp/a_menu/shotou/jinji/1411820_00008.htm), 2026年7月8日参照.
+[^31]: [e-Gov法令検索『公立の義務教育諸学校等の教育職員の給与等に関する特別措置法（昭和46年法律第77号）』](https://laws.e-gov.go.jp/document?lawid=346AC0000000077), 2026年7月8日参照.
+[^32]: [文部科学省『公立学校教員採用選考試験の実施状況等』](https://www.mext.go.jp/a_menu/shotou/senkou/1243159.htm), 2026年7月8日参照.
+[^33]: [文部科学省『GIGAスクール構想の実現について』](https://www.mext.go.jp/a_menu/other/index_00001.htm), 2026年7月8日参照.
+[^34]: [日本私立学校振興・共済事業団『令和5（2023）年度 私立大学・短期大学等 入学志願動向』](https://www.shigaku.go.jp/files/shigandoukouR5.pdf), 2026年7月8日参照.
+[^35]: [IZA Institute of Labor Economics『Sheepskin Effects in Japan（IZA Discussion Paper No. 593）』](https://www.iza.org/publications/dp/593/sheepskin-effects-in-japan), 2026年8月5日参照.

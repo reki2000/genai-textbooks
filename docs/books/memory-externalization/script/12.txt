@@ -1,0 +1,75 @@
+## 参考文献
+
+[^1]: プラトン『パイドロス』274c–275b。エジプトの神テウトが文字を王タムスに献上する場面。王は文字を「知恵の薬」ではなく「思い出させる薬」と呼び、内から想起する力が衰えると述べる。また書かれたものは問いを投げても同じことを繰り返すだけだと批判する。本文の外部化への最初の反論に対応する。
+
+[^2]: N. J. Slamecka, P. Graf, "The generation effect: Delineation of a phenomenon," *Journal of Experimental Psychology: Human Learning and Memory*, 4(6), 592–604, 1978. 与えられた語を読むより、手掛かりから自分で生成した語のほうがよく記憶される。本文の見積手順の小実験は一例であり、効果の大きさを示すものではない。
+
+[^3]: H. L. Roediger III, J. D. Karpicke, "Test-enhanced learning: Taking memory tests improves long-term retention," *Psychological Science*, 17(3), 249–255, 2006. 読み返すより、思い出す試験をしたほうが、時間をおいた後の保持が良かった。本文では想起練習の名前の出所として用いる。
+
+[^4]: E. F. Risko, S. J. Gilbert, "Cognitive offloading," *Trends in Cognitive Sciences*, 20(9), 676–688, 2016. 認知の負担を減らすために、身体の動きや外部の道具・環境を使うことを認知的オフローディングと定義し、その利点と代償を整理した総説。
+
+[^5]: L. Dahmani, V. D. Bohbot, "Habitual use of GPS negatively impacts spatial memory during self-guided navigation," *Scientific Reports*, 10, 6310, 2020. GPSを習慣的に使う人ほど、自力で道をたどる課題での空間記憶が弱かった。本文では置換の一例として触れ、因果の強さには踏み込まない。
+
+[^6]: B. Sparrow, J. Liu, D. M. Wegner, "Google effects on memory: Cognitive consequences of having information at our fingertips," *Science*, 333(6043), 776–778, 2011. 後で参照できると思った情報は、中身より保存場所のほうが思い出されやすかった。同論文の別の実験（検索に関わる語への反応の遅れ）は、C. F. Camerer et al., "Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015," *Nature Human Behaviour*, 2, 637–644, 2018 の追試で再現されなかった。本文では仮説への「追い風」を弱い根拠として扱う。
+
+[^7]: [Wikipedia『Pinakes』](https://en.wikipedia.org/wiki/Pinakes), 2026年7月26日参照. カリマコス（前310年頃〜前240年頃）が編纂した、あらゆる学芸で著名な人物とその著作の一覧。120巻に及び、紀元前245年頃に整備された。カリマコス自身はアレクサンドリア図書館の館長職にあったわけではない。本文の「札と一覧」に対応する。
+
+[^8]: [Catholic Encyclopedia『Concordances of the Bible』](https://www.newadvent.org/cathen/04195a.htm), 2026年7月26日参照. パリのドミニコ会サン＝ジャック修道院で、ユーグ・ド・サン＝シェールの指導のもと1230年ごろに最初の聖書コンコルダンスが編纂された。500人規模の修道士が関わったと伝えられる。各章をほぼ等分の7つの部分に分け、a、b、c……の文字で位置を示した。本文で、やる夫が「章を7つに割る」という座標を自力で再発明する場面の史実的な下敷き。
+
+[^9]: 書物史の一般的な整理として、巻子本（巻物）から冊子本（コデックス）への移行により、途中の箇所へ直接開くことが容易になった点が挙げられる。本文では、索引が実用になる下地としてこの利便性にのみ触れ、因果の断定は避けている。
+
+[^10]: メルヴィル・デューイ『Dewey Decimal Classification』初版1876年。知識を10の主類に分け、各類をさらに10に分ける十進分類。宗教の類では200番台の大部分がキリスト教関連の主題に割り当てられ、他の宗教は290番台に集約されている（[OCLC『200 Religion Class』](https://www.oclc.org/en/dewey/resources/religion.html), 2026年7月26日参照）。この偏りは繰り返し批判され、版を重ねる中で緩和が試みられてきた。本文の「分類は作った人の関心の形になる」に対応。
+
+[^11]: [ビーレフェルト大学 ニクラス・ルーマン・アーカイブ](https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/), 2026年7月26日参照. ルーマンの遺したカード索引は約9万枚と紹介されることが多い。第1の箱（1951〜1962年ごろ、約2.3万枚）と第2の箱（1963年以降、51,636枚）に分かれ、枚数は数え方によって揺れる。固定された枝番号によってカード同士を相互参照する。本文の「動かない番号があれば関係を書ける」に対応。
+
+[^12]: Vannevar Bush, "As We May Think," *The Atlantic Monthly*, July 1945. 机型の装置メメックスの構想。資料を縮小して収め、2つの資料のあいだに恒久的な関連付けを作り、さらに**たどった道筋（trail）そのものを保存して他人へ渡せる**とした。本文の「順路を渡す」に対応。
+
+[^13]: [Mundaneum『Le Répertoire bibliographique universel』](https://mundaneum.org/collections-et-recherches/collections/le-repertoire-bibliographique-universel/), 2026年7月26日参照. ポール・オトレとアンリ・ラ・フォンテーヌが1895年に始めた世界書誌目録。1927年に約1,300万枚、1934年には1,500万枚を超えるカードを蓄積し、有料の問い合わせ回答も行っていた。国際十進分類（UDC）と、それを収めたムンダネウムも同じ構想の一部。本文の「網は高い」に対応。
+
+[^14]: Wikipedia の方針文書「検証可能性」および「独自研究は載せない」。記述には検証可能な出典が要求され、独自の説の発表は認められない。加えて全編集の履歴が保存される。本文で、信頼を執筆者の権威ではなく手続きで担保する設計として扱った。個別記事の品質論には踏み込んでいない。
+
+[^15]: G. W. Furnas, T. K. Landauer, L. M. Gomez, S. T. Dumais, "The Vocabulary Problem in Human-System Communication," *Communications of the ACM*, 30(11), 964–971, 1987. 5つの領域で対象への自発的な語の選択を調べ、**2人が同じ語を選ぶ確率はいずれも0.20を下回った**。設計者の好む単一の語でアクセスさせる方式は80〜90%の失敗率になると報告している。本文の中心的な数値。
+
+[^16]: G. Salton, A. Wong, C. S. Yang, "A Vector Space Model for Automatic Indexing," *Communications of the ACM*, 18(11), 613–620, 1975. 文書と問いを語の重みからなるベクトルとして同一空間に置き、その近さで関連性を測る。本文の「出現回数と珍しさによる重み付け」「文書を座標にする」「向きだけを見る」に対応。本文の $\log(N/df)$ はIDFの考え方を手計算するための単純化で、実装には平滑化など複数の流儀がある。
+
+[^17]: E. Garfield, "Citation Indexes for Science," *Science*, 122(3159), 108–111, 1955. 論文間の引用関係を索引化する構想。どの論文がどれだけ引かれているかが、中身を読まずに重要度の見当を付ける手がかりになる。本文の「線は投票としても読める」に対応。
+
+[^18]: L. Page, S. Brin, R. Motwani, T. Winograd, "The PageRank Citation Ranking: Bringing Order to the Web," Stanford InfoLab Technical Report, 1998. リンクを投票と見なし、重要なページからのリンクをより重く数える。点数を反復的に配り直して収束させる。本文では仕組みを概念の水準までに留め、数式は出していない。
+
+[^19]: N. J. Belkin, "Anomalous States of Knowledge as a Basis for Information Retrieval," *Canadian Journal of Information Science*, 5, 133–143, 1980（および Belkin, Oddy & Brooks, *Journal of Documentation*, 38(2), 1982）. 情報を探す人は、知識に異常な状態（穴）を抱えており、その穴の形を自分で正しく記述できないことが多い。本文の「できる子の47秒」に対応。
+
+[^20]: D. M. Wegner, "Transactive memory: A contemporary analysis of the group mind," in B. Mullen, G. R. Goethals (eds.), *Theories of Group Behavior*, Springer, 185–208, 1987. 集団の成員が「誰が何を知っているか」を共有し、記憶の仕事を分担する仕組み。
+
+[^21]: T. Mikolov, K. Chen, G. Corrado, J. Dean, "Efficient Estimation of Word Representations in Vector Space," arXiv:1301.3781, 2013. 語の意味を人が定義せず、周辺に出現する語の統計から低次元の座標へ落とす。本文でやる夫が「周りの語を軸にする」と再発見する対象。
+
+[^22]: O. Weller, D. Lawrie, B. Van Durme, "NevIR: Negation in Neural Information Retrieval," *Proceedings of EACL 2024*（arXiv:2305.07614）. 否定だけが異なる2文書の順位付けを課すと、多くの検索モデルはランダムな順位付けと同等かそれ以下の成績しか示さなかった。方式による差があり、交差符号化型が比較的良い。本文の「似ているが逆」の根拠。モデル世代で状況が変わりうるため、本文ではこの形式の性質として扱っている。
+
+[^23]: S. Bird, E. Klein, E. Loper, *Natural Language Processing with Python*, O'Reilly, 2009. 同書で扱う NLTK の英語用ストップワード（除外語）一覧には not、no、nor が含まれる。除外語の一覧は道具ごとに異なり、否定語を残す設定も可能である。本文では、否定が前処理で落ちうることの一例として挙げた。
+
+[^24]: D. B. Lenat, R. V. Guha et al., および Cyc プロジェクトに関する回顧記事。1984年に開始され、常識を人手で形式化する試みとして継続した。当初の見積りは1,000〜3,000人年規模、実際には数十年にわたり約2,000人年が投じられ、言明数は3,000万件規模に達したと報告されている。それでも当初構想された自律的な学習の段階には至らなかった。本文の「形式化の費用」に対応。
+
+[^25]: T. Berners-Lee, J. Hendler, O. Lassila, "The Semantic Web," *Scientific American*, 284(5), 34–43, 2001. ウェブページに機械可読の意味の注釈を付ける構想。全面的な普及には至らなかったが、商品情報やイベント情報などの構造化データの注釈としては定着した。本文では「書く手間を払う人と恩恵を受ける人が別人だと書かれない」という側面から扱っている。
+
+[^26]: 形式オントロジー（BFO、DOLCE など）の概説。同一性（何と何が同じものか）、部分と全体、時間による変化、役割（人と職位の区別）が中心的な問題として扱われる。本文では、哲学のオントロジーと情報科学のオントロジーが同じ語で呼ばれつつ狙いが異なる点を明示した。
+
+[^27]: M. Ashburner et al., "Gene Ontology: tool for the unification of biology," *Nature Genetics*, 25(1), 25–29, 2000. 遺伝子産物の機能を統一的な語彙で記述する体系。2000年に始まり、現在も数万規模の用語が維持されている。本文の「閉じた領域では形式化が動く」の実例。
+
+[^28]: [SNOMED International『Home』](https://www.snomed.org/), 2026年7月26日参照. 臨床用語の体系 SNOMED CT は、解剖・所見・処置・医薬品・介入などにわたる概念を定義しており、近年の概説では概念数を37万規模としている（版によって増減する）。本文で、汎用の常識と対比される「範囲が閉じた大規模形式知識」の例として挙げた。
+
+[^29]: P. Lewis et al., "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks," *Advances in Neural Information Processing Systems* 33, 2020. 検索で候補を絞り、絞った内容を生成に渡す分業。知識の更新が、生成側に手を入れずに済む点が実務上の利点になる。本文に対応。製品名は挙げず手法として扱った。
+
+[^30]: R. Snodgrass, I. Ahn, "Temporal Databases," *IEEE Computer*, 19(9), 35–42, 1986. 事実が現実に成り立っていた時点（valid time）と、データベースに記録された時点（transaction time）を区別する用語を整理した。本文の有効時点・記録時点はこの区別に対応する。
+
+[^31]: M. Klein, H. Van de Sompel, R. Sanderson et al., "Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot," *PLoS ONE*, 9(12), e115253, 2014. 1997年から2012年の約40万本の論文、100万件超のウェブ参照を調査。**ウェブ資源を引用している論文に限れば、10本に7本が参照先へたどれない状態**にあった。古い論文では34〜80%、2012年の論文でも13〜22%のリンクが機能しない。本文の数値の出典。
+
+[^32]: グーグ・イミディル語（オーストラリア・クイーンズランド州北部）は、左右のような相対的方向語をほぼ用いず、位置を常に東西南北の絶対方位で述べる。話者は屋内や移動中でも方位を保持している。J. B. ハヴィランドおよび S. C. レヴィンソンらの記述による。本文で、ある言語だけが持つ世界の切り方の例として用いた。
+
+[^33]: [Wikipedia『Atlas of the World's Languages in Danger』](https://en.wikipedia.org/wiki/Atlas_of_the_World%27s_Languages_in_Danger), 2026年7月26日参照. ユネスコが刊行した危機言語の地図で、危機的な状況にある言語をおよそ2,500件収載する。本文では、言語の消失を語彙の消失ではなく分類体系の消失として扱い、言語が思考を決定するという強い主張は取っていない。
+
+[^34]: Project Management Institute, *A Guide to the Project Management Body of Knowledge (PMBOK Guide) – Seventh Edition*, 2021. 約370ページ。従来のプロセス群による構成から、12の原理と8つのパフォーマンス領域による構成へ改められた。本文でやる夫が開いて止まった体系書として扱い、特定資格の推奨は行っていない。
+
+[^35]: 同種の知識体系として、ビジネス分析の BABOK（IIBA）、ソフトウェア工学の SWEBOK（IEEE Computer Society）などがある。いずれも分野の論点を網羅的に整理した文書であり、本文の「体系書は索引であって手順ではない」という結論は、これらに共通して当てはまる。
+
+[^36]: 野中郁次郎・竹内弘高『知識創造企業』（原著 *The Knowledge-Creating Company*, Oxford University Press, 1995）. 言語化して形式知にできる知識と、身体や経験に付いたまま言語化されない暗黙知を区別し、組織内でその変換が繰り返されると論じた。本文では、事務職の判断にも言語化されない知が含まれる点に限って用いている。
+
+[^37]: A. Gawande, *The Checklist Manifesto: How to Get Things Right*, Metropolitan Books, 2009. 良いチェックリストは短く、見落とすと重大な結果を招く項目（killer items）に絞るべきだとする。本文の「重大・見落としやすい・短く判定できる」という3つの基準は、この議論を踏まえた本書独自のまとめである。

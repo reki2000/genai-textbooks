@@ -1,0 +1,35 @@
+## 参考文献
+
+[^1]: [Wikipedia『Parallel postulate』](https://en.wikipedia.org/wiki/Parallel_postulate) / [Wikipedia『Non-Euclidean geometry』](https://en.wikipedia.org/wiki/Non-Euclidean_geometry), 2026年7月17日参照.
+[^2]: [Wikipedia『Seven Bridges of Königsberg』](https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg), 2026年7月17日参照.
+[^3]: [Wikipedia『Russell's paradox』](https://en.wikipedia.org/wiki/Russell%27s_paradox), 2026年7月17日参照.
+[^4]: [Wikipedia『Hilbert's paradox of the Grand Hotel』](https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel), 2026年7月17日参照.
+[^5]: [Wikipedia『Galileo's paradox』](https://en.wikipedia.org/wiki/Galileo%27s_paradox), 2026年7月17日参照.
+[^6]: [Wikipedia『Cantor's diagonal argument』](https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument) / [Wikipedia『Cantor's theorem』](https://en.wikipedia.org/wiki/Cantor%27s_theorem), 2026年7月17日参照.
+[^7]: [Wikipedia『Continuum hypothesis』](https://en.wikipedia.org/wiki/Continuum_hypothesis) / [Wikipedia『Axiom of choice』](https://en.wikipedia.org/wiki/Axiom_of_choice), 2026年7月17日参照.
+[^8]: [Wikipedia『Zermelo–Fraenkel set theory』](https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory) / [Wikipedia『Large cardinal』](https://en.wikipedia.org/wiki/Large_cardinal), 2026年7月17日参照.
+[^9]: [Wikipedia『Topological space』](https://en.wikipedia.org/wiki/Topological_space), 2026年7月17日参照.
+[^10]: [Wikipedia『David Hilbert』](https://en.wikipedia.org/wiki/David_Hilbert) / [Wikipedia『Hilbert's problems』](https://en.wikipedia.org/wiki/Hilbert%27s_problems), 2026年7月17日参照.
+[^11]: [Wikipedia『Hilbert's program』](https://en.wikipedia.org/wiki/Hilbert%27s_program), 2026年7月17日参照.
+[^12]: [Wikipedia『Peano axioms』](https://en.wikipedia.org/wiki/Peano_axioms), 2026年7月17日参照.
+[^13]: [Wikipedia『Gödel's incompleteness theorems』](https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems) / [Wikipedia『Gödel numbering』](https://en.wikipedia.org/wiki/G%C3%B6del_numbering), 2026年7月17日参照.
+[^14]: [Wikipedia『Goldbach's conjecture』](https://en.wikipedia.org/wiki/Goldbach%27s_conjecture), 2026年7月17日参照.
+[^15]: [Wikipedia『Turing machine』](https://en.wikipedia.org/wiki/Turing_machine) / [Wikipedia『Church–Turing thesis』](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis) / [Wikipedia『Halting problem』](https://en.wikipedia.org/wiki/Halting_problem), 2026年7月17日参照.
+[^16]: [Wikipedia『Collatz conjecture』](https://en.wikipedia.org/wiki/Collatz_conjecture), 2026年7月17日参照.
+[^17]: [Wikipedia『Tarski's undefinability theorem』](https://en.wikipedia.org/wiki/Tarski%27s_undefinability_theorem), 2026年7月17日参照.
+[^18]: [Wikipedia『Kurt Gödel』](https://en.wikipedia.org/wiki/Kurt_G%C3%B6del), 2026年7月17日参照.
+[^19]: [Wikipedia『Gentzen's consistency proof』](https://en.wikipedia.org/wiki/Gentzen%27s_consistency_proof), 2026年7月17日参照.
+[^20]: [Wikipedia『Goodstein's theorem』](https://en.wikipedia.org/wiki/Goodstein%27s_theorem), 2026年7月17日参照.
+[^21]: [Wikipedia『P versus NP problem』](https://en.wikipedia.org/wiki/P_versus_NP_problem) / [Wikipedia『Cook–Levin theorem』](https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem), 2026年7月17日参照.
+[^22]: [Wikipedia『AKS primality test』](https://en.wikipedia.org/wiki/AKS_primality_test), 2026年7月17日参照.
+[^23]: [Wikipedia『Poincaré conjecture』](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture) / [Wikipedia『Millennium Prize Problems』](https://en.wikipedia.org/wiki/Millennium_Prize_Problems), 2026年7月17日参照.
+[^24]: [Wikipedia『Gödel's completeness theorem』](https://en.wikipedia.org/wiki/G%C3%B6del%27s_completeness_theorem), 2026年7月17日参照.
+[^25]: [Wikipedia『Banach–Tarski paradox』](https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox), 2026年7月17日参照.
+[^26]: [Wikipedia『Shor's algorithm』](https://en.wikipedia.org/wiki/Shor%27s_algorithm), 2026年7月17日参照.
+[^27]: [Wikipedia『Principia Mathematica』](https://en.wikipedia.org/wiki/Principia_Mathematica), 2026年7月17日参照.
+[^28]: [Wikipedia『Penrose–Lucas argument』](https://en.wikipedia.org/wiki/Penrose%E2%80%93Lucas_argument), 2026年7月17日参照.
+[^29]: [Wikipedia『Ordinal number』](https://en.wikipedia.org/wiki/Ordinal_number) / [Wikipedia『Set-theoretic definition of natural numbers』](https://en.wikipedia.org/wiki/Set-theoretic_definition_of_natural_numbers), 2026年7月17日参照.
+[^30]: [Wikipedia『Busy beaver』](https://en.wikipedia.org/wiki/Busy_beaver), 2026年7月17日参照.
+[^31]: [Wikipedia『Four color theorem』](https://en.wikipedia.org/wiki/Four_color_theorem) / [Wikipedia『Proof assistant』](https://en.wikipedia.org/wiki/Proof_assistant), 2026年7月17日参照.
+[^32]: [Wikipedia『Presburger arithmetic』](https://en.wikipedia.org/wiki/Presburger_arithmetic) / [Wikipedia『Tarski's axioms』](https://en.wikipedia.org/wiki/Tarski%27s_axioms), 2026年7月17日参照.
+[^33]: [Wikipedia『Georg Cantor』](https://en.wikipedia.org/wiki/Georg_Cantor) / [Wikipedia『Leopold Kronecker』](https://en.wikipedia.org/wiki/Leopold_Kronecker), 2026年7月17日参照.

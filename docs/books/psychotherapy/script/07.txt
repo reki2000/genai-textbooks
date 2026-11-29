@@ -1,0 +1,31 @@
+## 参考文献
+
+[^1]: [厚生労働省『こころを専門に診る病院の種別』](https://www.mhlw.go.jp/kokoro/parent/consultation/hospital/hospital_01.html), 2026年8月9日参照. 精神科・精神神経科と心療内科の主な対象、および看板と実際の診療範囲が一致しない場合があることを説明している。
+
+[^2]: [厚生労働省 e-ヘルスネット『体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう』](https://kennet.mhlw.go.jp/information/information/heart/k-07-004), 2026年8月9日参照. こころの不調で身体症状が現れる一方、身体疾患の可能性も含めて医療機関へ相談する必要を示している。
+
+[^3]: [厚生労働省『こころの健康サポートガイド』](https://www.mhlw.go.jp/kokoro/docs/supportguide.pdf), 2026年8月9日参照. 症状の持続だけでなく、仕事や生活上の支障を専門機関へ相談する目安としている。
+
+[^4]: [国立精神・神経医療研究センター『こころの情報サイト』](https://kokoro.ncnp.go.jp/), 2026年8月9日参照. こころの病気では、特徴となる症状、持続期間、生活上の支障を中心に診断名を付けること、DSMやICDが広く用いられることを説明している。
+
+[^5]: [Tees, Esk and Wear Valleys NHS Foundation Trust『Formulations for planned care adult mental health services』](https://www.tewv.nhs.uk/formulations-for-planned-care-information/), 2026年8月9日参照. 現在の問題、誘発要因、脆弱性、維持要因、保護要因を整理してケア計画につなぐ5Pの定式化を説明している。
+
+[^6]: [厚生労働省『公認心理師』](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000116049.html), 2026年8月9日参照. 公認心理師の業務として、心理状態の観察と分析、本人・関係者への相談援助、教育と情報提供を挙げている。
+
+[^7]: [厚生労働省『精神保健福祉士について』](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/seisinhoken/index.html), 2026年8月9日参照. 精神保健福祉士を、生活や社会復帰、地域相談支援などに関する相談・助言・援助を担う名称独占資格として説明している。
+
+[^8]: [厚生労働省 e-ヘルスネット『精神保健福祉センターと保健所』](https://kennet.mhlw.go.jp/information/information/heart/k-08-003), 2026年8月9日参照. 保健所や精神保健福祉センターが、地域の医療・福祉・行政機関等と連携して精神保健福祉の相談や地域支援を担うことを説明している。
+
+[^9]: [厚生労働省『医療機関の選び方』](https://www.mhlw.go.jp/kokoro/parent/consultation/hospital/hospital_03.html), 2026年8月9日参照. 精神科医療機関には専門分野、治療プログラム、専門職の配置、入院機能などの違いがあり、事前確認が必要だとしている。
+
+[^10]: [National Institute for Health and Care Excellence『Shared decision making — Recommendations』](https://www.nice.org.uk/guidance/ng197/chapter/recommendations), 2026年8月9日参照. 選択肢の目的、利益、害、不確実性と本人にとって大切なことを話し合い、共同で計画を決め、見直し時期を合意することを勧告している。
+
+[^11]: [National Institute for Health and Care Excellence『Depression in adults: treatment and management — Recommendations』](https://www.nice.org.uk/guidance/NG222/chapter/recommendations), 2026年8月9日参照. 治療中は効果、治療への参加、副作用や害、安全を見直し、適切な尺度を使った定期的な経過測定を検討するよう勧告している。
+
+[^12]: [Flückiger, C., Del Re, A. C., Wampold, B. E. & Horvath, A. O.『The alliance in adult psychotherapy: A meta-analytic synthesis』](https://pubmed.ncbi.nlm.nih.gov/29792475/), 2026年8月9日参照. 295研究、3万人超を対象とするメタ分析で、心理療法における治療同盟と治療結果の関連を検討している。
+
+[^13]: [National Institute for Health and Care Excellence『Service user experience in adult mental health: improving the experience of care — Recommendations』](https://www.nice.org.uk/guidance/cg136/chapter/Recommendations), 2026年8月9日参照. 本人の自律と参加、継続的な支援関係、秘密保持の限界、家族等との情報共有、共同で作るケア計画、支援者ごとの役割と連絡方法の明確化を勧告している。
+
+[^14]: [厚生労働省『セルフメンタルヘルス』](https://www.mhlw.go.jp/content/11600000/000881325.pdf), 2026年8月9日参照. 認知行動療法を、認知、感情、行動、身体反応の関係を捉え、認知と行動の両面から問題の改善を図る心理療法の総称として説明している。
+
+[^15]: [厚生労働省『精神科での治療とは』](https://www.mhlw.go.jp/kokoro/parent/consultation/hospital/hospital_02.html), 2026年8月9日参照. 精神科医療では薬物療法、面談、心理療法等が行われ、薬の処方は医師が担うこと、状態によって入院治療が必要になる場合があることを説明している。

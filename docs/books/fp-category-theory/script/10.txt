@@ -1,0 +1,31 @@
+## 参考文献
+
+[^1]: James Iry, [“A Brief, Incomplete, and Mostly Wrong History of Programming Languages”](https://james-iry.blogspot.com/2009/05/brief-incomplete-and-mostly-wrong.html) (2009), 2026年7月12日参照. 「モナドは自己関手の圏のモノイド対象にすぎない。何か問題でも？」は本記事が架空のPhilip Wadlerに言わせた台詞。
+[^2]: [Wikipedia『Monad (category theory)』](https://en.wikipedia.org/wiki/Monad_(category_theory)), 2026年7月12日参照. Mac Lane, *Categories for the Working Mathematician* の原文引用を含む。
+[^3]: [robpike/filter](https://github.com/robpike/filter), 2026年7月12日参照. Rob Pike自身によるGo用map/filterライブラリのREADMEに「使うな、forループを使え」の旨がある。
+[^4]: [Go Blog “An Introduction To Generics”](https://go.dev/blog/intro-generics) (2022), 2026年7月12日参照. ジェネリクスはGo 1.18で導入。
+[^5]: [Wikipedia『Tony Hoare』](https://en.wikipedia.org/wiki/Tony_Hoare), 2026年7月12日参照. null参照の発明を「10億ドルの過ち（billion-dollar mistake）」と呼んだ2009年の講演について。
+[^6]: Brent Yorgey, [“Abstraction, intuition, and the monad tutorial fallacy”](https://byorgey.github.io/blog/posts/2009/01/12/abstraction-intuition-and-the-monad-tutorial-fallacy.html) (2009), 2026年7月12日参照. 自分が理解できた一つのたとえをモナド全体の説明だと思い込んで解説を書いてしまう現象を「モナドチュートリアルの誤謬」と名づけた記事。
+[^7]: [Go言語 Type Parameters Proposal](https://go.googlesource.com/proposal/+/refs/heads/master/design/43651-type-parameters.md), 2026年7月12日参照. 「No higher-level abstraction」節で高階型パラメータの不採用が明記されている。
+[^8]: [Haskell Wiki『Hask』](https://wiki.haskell.org/Hask), 2026年7月12日参照. ⊥とseqの存在により、Haskellの型と関数が厳密には圏にならない事情の解説。
+[^9]: [Go Packages『testing/quick』](https://pkg.go.dev/testing/quick), 2026年9月24日参照. `Check` は bool を返す関数に乱数の入力を与え、false になる入力を探す。パッケージは凍結扱いで、新機能は受け付けていない。
+[^10]: Koen Claessen & John Hughes, “QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs” (ICFP 2000). 解説として [Wikipedia『QuickCheck』](https://en.wikipedia.org/wiki/QuickCheck), 2026年9月24日参照. 性質を乱数の入力で試すプロパティテストの元祖。
+[^11]: [Wikipedia『Associative property』](https://en.wikipedia.org/wiki/Associative_property) の「Nonassociativity of floating-point calculation」節, 2026年9月24日参照. 浮動小数点数の加算・乗算は、丸め誤差の入り方が括り方で変わるため結合的でない。
+[^12]: Philip Wadler, “Theorems for free!” (FPCA 1989). 解説として [Wikipedia『Parametricity』](https://en.wikipedia.org/wiki/Parametricity), 2026年7月12日参照. 多相関数の型だけから、その関数が満たす等式（自然性など）を導けるという結果。
+[^13]: David I. Spivak, [“Functorial Data Migration”](https://arxiv.org/abs/1009.1166) (arXiv:1009.1166, 2010), 2026年9月24日参照. データベースのスキーマを小さな圏、インスタンスをそこから集合への関手とみなし、スキーマの間の写像からデータ移行の関手を導く。
+[^14]: Samuel Eilenberg & Saunders Mac Lane, “General Theory of Natural Equivalences” (1945). [Wikipedia『Category theory』](https://en.wikipedia.org/wiki/Category_theory), 2026年7月12日参照. 圏・関手・自然変換を導入した1945年の論文。
+[^15]: [Wikipedia『Monad (category theory)』History節](https://en.wikipedia.org/wiki/Monad_(category_theory)), 2026年7月12日参照. Godementの標準構成（1958）に遡る経緯。
+[^16]: Eugenio Moggi, “Notions of computation and monads” (Information and Computation, 1991). [Wikipedia『Monad (functional programming)』](https://en.wikipedia.org/wiki/Monad_(functional_programming)), 2026年7月12日参照. 例外・状態・非決定性などの計算効果をモナドで統一的に記述した意味論の原典。
+[^17]: Philip Wadler, [“Monads for functional programming”](https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf) (1992/1995), 2026年7月12日参照. モナドを関数型プログラミングの技法として紹介した代表的な解説。
+[^18]: Miran Lipovača, [*Learn You a Haskell for Great Good!*](http://learnyouahaskell.com/) (2011). 邦訳『すごいHaskellたのしく学ぼう！』（オーム社, 2012）. 型クラス・Functor・Applicative・Monoid・Monad・Writer/Reader/State・Zipper など本教材で扱った要素の入門的出典。2026年7月12日参照. モノイドの章で Sum・Product・Any・All などの newtype による包み分けを扱う。
+[^19]: Conor McBride & Ross Paterson, [“Applicative programming with effects”](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/applicative-programming-with-effects/A21D2EB7B0AF00969F0F3AECC59C9F7A) (Journal of Functional Programming, 2008), 2026年7月12日参照. アプリカティブ関手と `<*>` の原典。
+[^20]: [Wikipedia『Currying』](https://en.wikipedia.org/wiki/Currying) および [Wikipedia『Adjoint functors』](https://en.wikipedia.org/wiki/Adjoint_functors), 2026年7月12日参照. カリー化は積関手と冪関手の随伴の実例。
+[^21]: [Wikipedia『Monad transformer』](https://en.wikipedia.org/wiki/Monad_transformer), 2026年7月12日参照. モナドを一般には合成できないこと、および StateT/ReaderT/ExceptT と MTL スタイルの解説。
+[^22]: Wouter Swierstra, [“Data types à la carte”](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/data-types-a-la-carte/14416CB20C4637164EA9F77097909409) (Journal of Functional Programming, 2008), 2026年7月12日参照. フリーモナドによる効果の記述と解釈の分離の定番文献。
+[^23]: Gordon Plotkin & Matija Pretnar, “Handlers of Algebraic Effects” (ESOP 2009). 解説として [Wikipedia『Effect system』](https://en.wikipedia.org/wiki/Effect_system), 2026年7月12日参照. 代数的効果とエフェクトハンドラの理論的出発点。
+[^24]: [Wikipedia『Lens (metaprogramming)』](https://en.wikipedia.org/wiki/Lens_(metaprogramming)), 2026年7月12日参照. van Laarhoven 表現による Lens/Prism/Traversal と、関手・アプリカティブによる定式化。
+[^25]: Erik Meijer, Maarten Fokkinga & Ross Paterson, “Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire” (FPCA 1991). 解説として [Wikipedia『Catamorphism』](https://en.wikipedia.org/wiki/Catamorphism), 2026年7月12日参照. catamorphism/anamorphism など recursion schemes の出典。
+[^26]: [Wikipedia『Comonad』](https://en.wikipedia.org/wiki/Comonad), 2026年7月12日参照. モナドの双対、extract/duplicate/extend と Store コモナドの解説。
+[^27]: Gérard Huet, [“The Zipper”](https://www.cambridge.org/core/journals/journal-of-functional-programming/article/zipper/0C058890B8A9B588F26E6D68CF0CE204) (Journal of Functional Programming, 1997), 2026年7月12日参照. フォーカス付きデータ構造 Zipper の原典。
+[^28]: [Wikipedia『Pullback (category theory)』](https://en.wikipedia.org/wiki/Pullback_(category_theory)), 2026年9月24日参照. 集合の圏での引戻しは $\{(x,y)\mid f(x)=g(y)\}$ で与えられ、共通の終域を持つ二つの射からなる図式の極限である。
+[^29]: [Wikipedia『Yoneda lemma』](https://en.wikipedia.org/wiki/Yoneda_lemma), 2026年9月24日参照. 関手 $F$ に対し $\mathrm{Nat}(\mathrm{Hom}(A,-),F)\cong F(A)$。系として、表現可能関手は対象を同型を除いて決める。

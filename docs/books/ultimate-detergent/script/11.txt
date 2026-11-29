@@ -1,0 +1,8 @@
+## 参考文献
+
+[^1]: Jacob N. Israelachvili, *Intermolecular and Surface Forces*, 3rd ed., Academic Press, 2011. 分子間力、界面自由エネルギー、疎水性相互作用、界面での自己集合を扱う。本文の滴径の計算と試験値は教材用の仮想例である。
+[^2]: Milton J. Rosen and Joy T. Kunjappu, *Surfactants and Interfacial Phenomena*, 4th ed., Wiley, 2012. 界面活性剤の吸着、表面張力、ミセル形成、CMCとその測定法を扱う。本文の表面張力の値は、折れ曲がりを読むための仮想データである。
+[^3]: Michael Showell, ed., *Handbook of Detergents, Part D: Formulation*, CRC Press, 2005. ビルダー、分散剤、酵素、漂白系、剤形を含む洗剤処方の参考文献。本文のゼオライトの交換容量2.0 mmol/gは計算練習のための仮定であり、実際の交換容量や必要量はゼオライトの種類と試験条件で変わる。
+[^4]: Michael Showell, ed., *Handbook of Detergents, Part D: Formulation*, CRC Press, 2005. 酵素を含む複合処方の参考文献。本文の30%、20%、80%は、足し算できない効果を考えるための教材内の仮想データであり、特定製品の性能値ではない。
+[^5]: [PubChem, "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-coco acyl derivs., inner salts"](https://pubchem.ncbi.nlm.nih.gov/compound/Cocamidopropylbetaine), 2026年8月23日参照。コカミドプロピルベタインの物質情報。化粧品・パーソナルケア製品で両性界面活性剤として用いられる。
+[^6]: [PubChem, "Betaine"](https://pubchem.ncbi.nlm.nih.gov/compound/betaine), 2026年8月23日参照。単独名のベタイン（トリメチルグリシン）と、コカミドプロピルベタインの区別に用いた。

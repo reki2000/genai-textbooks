@@ -1,0 +1,15 @@
+## 参考文献
+
+[^1]: James R. Munkres, *Topology*, 2nd ed., Prentice Hall, 2000. 位相空間、基底、連続写像、部分空間・積・商位相、連結性、コンパクト性、分離公理を、距離空間からの動機づけとともに扱う標準的な入門書。本文3幕から7幕までの構成に対応する。
+
+[^2]: 内田伏一『集合と位相』, 裳華房, 1986. 集合論の基礎から距離空間、位相空間、連結性、コンパクト性までを日本語で一続きに扱う。本文1幕から3幕の順序、すなわち距離の公理を先に置いてから開集合の公理へ移る流れに対応する。
+
+[^3]: John L. Kelley, *General Topology*, Van Nostrand, 1955. 一般位相の古典。数列では位相を復元できない状況と、有向点族・フィルターによる収束の一般化を詳しく扱う。本文7-3の背景。
+
+[^4]: Haim Brezis, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*, Springer, 2011. $L^p$ 空間の各種収束、弱位相と弱収束、反射的空間における弱コンパクト性、変分法による解の存在を扱う。本文2幕と8幕の背景。
+
+[^5]: John M. Lee, *Introduction to Smooth Manifolds*, 2nd ed., Springer, 2012. 位相多様体の定義でHausdorff性と第二可算性を要求する理由、局所座標、微分構造を扱う。本文9幕に対応する。
+
+[^6]: Herbert Edelsbrunner and John Harer, *Computational Topology: An Introduction*, American Mathematical Society, 2010. 単体複体、Čech複体、nerve定理、ホモロジー計算、パーシステントホモロジーの計算的背景を与える。本文10幕に対応する。
+
+[^7]: Robert Ghrist, *Elementary Applied Topology*, 2014. 位相的な道具を被覆・センサーネットワーク・データ解析へ応用する視点をまとめている。本文10幕の応用例の背景であり、同じ題材を掘り下げた教材として本サイトの『やる夫が位相幾何学を応用するようです』がある。

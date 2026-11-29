@@ -1,0 +1,31 @@
+## 参考文献
+
+数値と制度は改定されるため、以下は2026年8月12日時点で確認した。本文のトイ例と予算演習は、考え方を取り出すために単純化した架空の設定である。
+
+[^1]: [Wikipedia『Fukushima nuclear accident』](https://en.wikipedia.org/wiki/Fukushima_nuclear_accident), 2026年8月12日参照.（2011年の事故で原発が止まった後、日本の化石燃料依存は急速に高まり、2015年時点で発電量の約94%に達したと報じている。本文の2014年度87.7%は資源エネルギー庁統計によるが、この急増の大きさと符合する。）
+[^2]: [Wikipedia『Energiewende』](https://en.wikipedia.org/wiki/Energiewende), 2026年8月12日参照. ドイツは2023年に原子力を全廃し、変動する再エネの穴を石炭・天然ガスで埋め続けた。2022年のロシアのウクライナ侵攻後は10GW分の石炭火力の再稼働を発表した。
+[^3]: [資源エネルギー庁『エネルギー白書2025』](https://www.enecho.meti.go.jp/about/whitepaper/2025/), 2026年8月12日参照. 2023年度のエネルギー自給率15.3%、電源構成、燃料価格と安全保障、原子力のバックエンド、再エネ導入上の課題を報告している。
+[^4]: [Australian Renewable Energy Agency『Hornsdale Power Reserve Upgrade』](https://arena.gov.au/knowledge-bank/neoen-hornsdale-power-reserve-upgrade-hprx-market-report/), 2026年8月12日参照. 増設後の南オーストラリアの系統用蓄電池は150MW・194MWhの規模で、本文の台数換算はエネルギー量だけを比べた概算。
+[^5]: [IEA『World Energy Outlook 2024: Security, affordability and sustainability』](https://www.iea.org/reports/world-energy-outlook-2024/security-affordability-and-sustainability), 2026年8月12日参照. 安全保障・経済性・持続可能性のトレードオフを国際的な視点で分析しており、本文のS+3Eの枠組みと対応する。
+[^6]: [Wikipedia『1973 oil crisis』](https://en.wikipedia.org/wiki/1973_oil_crisis), 2026年8月12日参照. 原油価格は1バレル約3ドルから1974年には約12ドルへ、数か月で4倍近くに跳ね上がった。
+[^7]: [Wikipedia『Liquefied natural gas』](https://en.wikipedia.org/wiki/Liquefied_natural_gas), 2026年8月12日参照. LNGは気体の約600分の1の体積に圧縮される。日本はアラスカ・ケナイのLNGプラントからの輸入で、1969年に世界に先駆けてLNGの本格輸入を始めた。
+[^8]: [Wikipedia『Shale gas』](https://en.wikipedia.org/wiki/Shale_gas), 2026年8月12日参照. 1990年代以降、水平掘削と水圧破砕（フラッキング）の組み合わせにより、それまで採算に乗らなかったシェール層からの生産が可能になった。
+[^9]: [Wikipedia『Solar power in China』](https://en.wikipedia.org/wiki/Solar_power_in_China), 2026年8月12日参照. 太陽光パネルの原料となるポリシリコンは、世界生産の約80%を中国が占める。
+[^10]: [資源エネルギー庁『第7次エネルギー基本計画（令和7年2月）』](https://www.enecho.meti.go.jp/category/others/basic_plan/index.html), 2026年8月12日参照. S+3E、2040年度の発電電力量・電源構成・自給率、電源別コスト見通し、技術開発の方針を示す。
+[^11]: [Wikipedia『2018 Hokkaido Eastern Iburi earthquake』](https://en.wikipedia.org/wiki/2018_Hokkaido_Eastern_Iburi_earthquake), 2026年8月12日参照. 2018年9月6日の地震で北海道全域の約530万戸が停電した。
+[^12]: [Wikipedia『Life-cycle greenhouse gas emissions of energy sources』](https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources), 2026年8月12日参照. IPCCの推計では石炭火力の排出量は中央値820gCO2eq/kWh、天然ガス複合発電は490gCO2eq/kWhで、石炭はおよそ1.7倍。
+[^13]: [Wikipedia『Nuclear power in France』](https://en.wikipedia.org/wiki/Nuclear_power_in_France), 2026年8月12日参照. フランスは電力の約7割（2023年時点で約3分の2）を原子力で発電する。2022年には応力腐食割れの点検・補修のため、56基のうち28基が同時に停止した。
+[^14]: [Wikipedia『Olkiluoto Nuclear Power Plant』](https://en.wikipedia.org/wiki/Olkiluoto_Nuclear_Power_Plant), 2026年8月12日参照. オルキルオト3号機は2005年着工、当初は2010年運転開始予定だったが実際は2023年に商業運転を開始し、費用は当初の約30億ユーロから最終約110億ユーロへ膨らんだ。
+[^15]: [Wikipedia『Flamanville Nuclear Power Plant』](https://en.wikipedia.org/wiki/Flamanville_Nuclear_Power_Plant), 2026年8月12日参照. フラマンビル3号機は2007年12月着工、2024年12月に系統接続と、着工から運転開始まで約17年を要した。費用は当初の33億ユーロから最終191億ユーロへ膨らんだ。
+[^16]: [Wikipedia『Onkalo spent nuclear fuel repository』](https://en.wikipedia.org/wiki/Onkalo_spent_nuclear_fuel_repository), 2026年8月12日参照. フィンランドのオンカロは、使用済み核燃料の世界初の長期処分施設として建設されている。
+[^17]: [California ISO『What the duck curve tells us about managing a green grid』](https://www.caiso.com/documents/flexibleresourceshelprenewables_fastfacts.pdf), 2026年8月12日参照. ネットロード、夕方の急なランプ、柔軟な電源・蓄電・需要応答の必要性を説明する。
+[^18]: [Wikipedia『発送電分離』](https://ja.wikipedia.org/wiki/発送電分離), 2026年8月12日参照. 東京電力は2016年4月に送配電部門を分離し、他の電力会社を含む法的分離は2020年4月に実施された。
+[^19]: [Wikipedia『2000–2001 California electricity crisis』](https://en.wikipedia.org/wiki/2000%E2%80%932001_California_electricity_crisis), 2026年8月12日参照. 市場操作と規制された小売価格が原因で電力不足に陥り、大規模な計画停電が発生した。
+[^20]: [ENTSO-E『Final Report on the 28 April 2025 Blackout in Spain and Portugal』](https://www.entsoe.eu/news/2026/03/20/entso-e-publishes-expert-panel-final-report-on-28-april-2025-blackout-in-spain-and-portugal/), 2026年8月12日参照. 振動、電圧・無効電力制御、出力低下と発電機脱落などが連鎖した複合要因の分析。
+[^21]: [Wikipedia『2021 Texas power crisis』](https://en.wikipedia.org/wiki/2021_Texas_power_crisis), 2026年8月12日参照. 2021年2月の寒波で発電・需要側が凍りつき、450万戸以上が停電し、多数の死者を出した。
+[^22]: [経済産業省『2026年度以降の買取価格等と2026年度の賦課金単価』](https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html), 2026年8月12日参照. 2025年度3.98円/kWh、2026年度4.18円/kWh、400kWh/月モデルの年額、事業用太陽光の支援区分。
+[^23]: [Wikipedia『Solar power in Spain』](https://en.wikipedia.org/wiki/Solar_power_in_Spain), 2026年8月12日参照. スペイン政府は2010年、既存の太陽光事業者への補助金を遡及的に削減した。
+[^24]: [Wikipedia『Iodine』](https://en.wikipedia.org/wiki/Iodine), 2026年8月12日参照. ヨウ素の生産で世界の主要国はチリと日本である。
+[^25]: [ITER Organization『New baseline to prioritize robust start to exploitation』](https://www.iter.org/node/20687/new-baseline-prioritize-robust-start-exploitation), 2026年8月12日参照. 研究運転開始を2034年、重水素・三重水素運転を2039年とするBaseline 2024の工程。
+[^26]: [Wikipedia『JT-60』](https://en.wikipedia.org/wiki/JT-60), 2026年8月12日参照. JT-60は現在JT-60SAと呼ばれ、日本とEUが共同で茨城県那珂市に建設した世界最大の超伝導トカマク型実験装置である。
+

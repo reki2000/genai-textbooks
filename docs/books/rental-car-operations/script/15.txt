@@ -1,0 +1,31 @@
+## 参考文献
+
+本文のホライゾンレンタカー、北斗フーズ、人物、契約番号、車両IDは架空である。
+各幕で名前を挙げた企業、行政、医療、航空宇宙、研究の出来事は、次の公表資料に基づく。
+和解や規制当局の認定、組織自身の事後報告、研究論文は同じ重さの証拠ではないため、本文では個人の動機や法的責任を推測せず、業務の設計へ移せる構造だけを扱った。
+
+[^1]: [GOV.UK（Public Health England）『PHE statement on delayed reporting of COVID-19 cases』](https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases), 2026年9月26日参照. 15,841件の陽性事例が日次報告に含まれず、一部のファイルが取り込み工程の最大サイズを超えたと当局が説明した発表。古いExcel形式の行数上限との関係は報道による技術的説明として扱った。
+[^2]: Thomas Herndon, Michael Ash, Robert Pollin, "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff," Political Economy Research Institute Working Paper No. 322, 2013. 表計算の範囲の誤りで5か国が計算から外れていたことに加え、データの除外と重み付けの問題を指摘した再検証。
+[^3]: [PubMed Central『Gene name errors are widespread in the scientific literature』](https://pmc.ncbi.nlm.nih.gov/articles/PMC4994289/), 2026年9月26日参照. Ziemann, Eren, El-Osta（Genome Biology 17, 2016）。遺伝子リスト付きのExcelを持つ論文のおよそ5分の1（19.6%）に、遺伝子名の自動変換による誤りがあった。
+[^4]: John D. C. Little, "A Proof for the Queuing Formula: L = λW," Operations Research 9(3), 1961. 安定した系で、平均の仕掛かり、処理率、平均滞留時間を結ぶ関係の原典。本文では個別の約束の予測ではなく、混雑の構造を見る平均の関係として使った。
+[^5]: [NASA Aviation Safety Reporting System『Confidentiality and Incentives to Report』](https://asrs.arc.nasa.gov/overview/confidentiality.html), 2026年9月26日参照. 自主的で秘密が守られ、一定の条件で罰につながらない安全報告の仕組みの説明。
+[^6]: James Reason, *Human Error*, Cambridge University Press, 1990; James Reason, *Managing the Risks of Organizational Accidents*, Ashgate, 1997. スリップ、ラプス、ミステイク、違反の区別、潜在条件、多層の防護（スイスチーズモデル）の基礎文献。
+[^7]: Columbia Accident Investigation Board, *Report, Volume I*, 2003. 断熱材による翼の損傷に加え、組織の文化、予算、意思決定の慣行を事故の原因として扱った公的な事故調査報告。
+[^8]: [NASA Technical Reports Server『Purpose, Principles, and Challenges of the NASA Engineering and Safety Center』](https://ntrs.nasa.gov/citations/20160009258), 2026年9月26日参照. コロンビア事故の後、2003年に設けられた、計画から独立して技術を評価し異なる見解を上層部へ届ける組織の説明。
+[^9]: [U.S. Securities and Exchange Commission『SEC Charges Knight Capital With Violations of Market Access Rule』](https://www.sec.gov/newsroom/press-releases/2013-222), 2026年9月26日参照. 2012年8月1日の取引開始から45分で400万件を超える注文が送られ、4億6,000万ドルを超える損失が生じたこと、取引開始前に97通の自動メールが不具合を示していたことをSECが認定した。
+[^10]: [Hertz『Hertz Announces Settlement Agreements Related to Past Legal Claims』](https://newsroom.hertz.com/press-releases/press-release-details/hertz-announces-settlement-agreements-related-to-past-legal-claims/), 2026年9月26日参照. 2022年12月、車両盗難の通報に関する係争364件を約1億6,800万ドルで解決するとした会社の発表。個々の請求の事実は推測しなかった。
+[^11]: Michael Hammer, "Reengineering Work: Don't Automate, Obliterate," Harvard Business Review, July–August 1990. 既存の工程を速くするのでなく仕事の前提を問い直す業務再設計の原論文で、Fordの買掛金処理の例を含む。
+[^12]: Michael Hammer, James Champy, *Reengineering the Corporation*, HarperBusiness, 1993. Fordの買掛金処理、IBM Creditの融資審査などの古典的事例の出典。数値は版や二次資料で表現が異なるため、本文では削減率を強調しなかった。
+[^13]: [Toyota USA Newsroom『Celebrating 30 Years of the Toyota Production System Support Center』](https://pressroom.toyota.com/celebrating-30-years-of-the-toyota-production-system-support-center/), 2026年9月26日参照. トヨタ生産方式の支援センター（TSSC）の活動の紹介。ニューオーリンズの住宅再建団体St. Bernard Projectで、一軒の再建にかかる日数が平均116日から60日へ短縮した例を含む。
+[^14]: [Virginia Mason Franciscan Health『VMPS Success Stories』](https://www.vmfh.org/about-vmfh/research-care-quality/virginia-mason-production-system/vmps-success-stories), 2026年9月26日参照. 患者安全の懸念を報告し作業を止める仕組み（Patient Safety Alert）が2002年に始まり、2020年9月までに12万件を超える報告が出されたとする組織自身の説明。
+[^15]: [Microsoft Learn『Power Platform Center of Excellence (CoE) Starter Kit overview』](https://learn.microsoft.com/en-us/power-platform/guidance/coe/overview), 2026年9月26日参照. 道具だけではCoEにならず、人、コミュニケーション、定めた要件と手順が要るとする説明。
+[^16]: [GitLab『Postmortem of database outage of January 31』](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/), 2026年9月26日参照. 2017年のデータベース事故で、複数のバックアップ手段が機能せず、障害の約6時間前に作られたスナップショットから復旧したことを公開した事後報告。
+[^17]: [Atlassian『Post-Incident Review: April 2022 outage』](https://www.atlassian.com/blog/atlassian-engineering/post-incident-review-april-2022-outage), 2026年9月26日参照. 保守スクリプトにアプリではなくサイト全体のIDが渡され、775の顧客が影響を受けた事故と、ソフトデリートの全社必須化などの改善の説明。
+[^18]: 英国下院財務委員会（Treasury Committee）によるTSBのサービス障害の調査, 2018年. 2018年のIT移行の後に起きたオンライン・モバイルバンキングの広い障害を扱った。本文では移行を技術の出来事だけでなく、顧客対応と復旧を含む業務の変更として読んだ。
+[^19]: Nancy G. Leveson, Clark S. Turner, "An Investigation of the Therac-25 Accidents," *Computer* 26(7), 1993. 1985年から1987年の放射線治療装置の過剰照射事故を、ソフトウェア、表示、試験、事故報告、組織の面から分析した論文。前の機種にあったハードウェアの安全装置がソフトウェアに置き換えられていた点を扱う。
+[^20]: *Moffatt v. Air Canada*, 2024 BCCRT 149, Civil Resolution Tribunal of British Columbia, 2024. ウェブサイトのチャットボットによる忌引き運賃の誤った案内について、航空会社の責任を認めた判断。
+[^21]: Royal Commission into the Robodebt Scheme, *Report*, 2023. オーストラリアの自動化された債務算定・回収制度を調べた王立委員会の報告。自動の決定を人が見直す経路や説明の必要を勧告している。
+[^22]: [CrowdStrike『Falcon Content Update Preliminary Post Incident Report』](https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/), 2026年9月26日参照. 2024年7月19日のWindows向けコンテンツ設定の更新による障害と、段階的な配信や利用者による更新時期の制御などの改善を説明した報告。
+[^23]: [VA Office of Inspector General『Review of Alleged Patient Deaths, Patient Wait Times, and Scheduling Practices at the Phoenix VA Health Care System』](https://www.vaoig.gov/reports/audit/review-alleged-patient-deaths-patient-wait-times-and-scheduling-practices-phoenix-va), 2026年9月26日参照. 2014年8月の監察報告。公式の電子待機リストとは別の非公式な待ちの一覧に多数の退役軍人が載っていたことを示した。
+[^24]: [Consumer Financial Protection Bureau『Consumer Financial Protection Bureau Fines Wells Fargo $100 Million for Widespread Illegal Practice of Secretly Opening Unauthorized Accounts』](https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/), 2026年9月26日参照. 2016年、販売目標と報酬のもとで顧客の同意なく口座等が開設された行為に対する1億ドルの制裁金の発表。
+[^25]: W. Edwards Deming, *Out of the Crisis*, MIT Press, 1986. ばらつきの共通原因と特別原因、数値目標だけで管理する危険を論じた基本文献。管理図の考え方の背景とした。

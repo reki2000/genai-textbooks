@@ -1,0 +1,21 @@
+## 参考文献
+
+[^1]: 金融庁「[資産形成の基本](https://www.fsa.go.jp/policy/nisa2/invest/)」および「[アクセスFSA 第40号](https://www.fsa.go.jp/access/18/200603c.html)」。家計管理、ライフプランニング、長期・積立・分散投資、不測の事態に備える資金について。
+[^2]: 財務省「[個人向け国債窓口トップページ](https://www.mof.go.jp/jgbs/individual/kojinmuke/)」および「[個人向け国債とは何ですか](https://www.mof.go.jp/faq/jgbs/04ac.htm)」。商品タイプ、中途換金などの条件について。
+[^3]: 日本銀行「[『量的・質的金融緩和』の目的とその達成のメカニズム](https://www.boj.or.jp/about/press/koen_2013/ko131018a.htm)」。名目金利と購買力で見た実質金利の説明。
+[^4]: U.S. Securities and Exchange Commission, Investor.gov, “[Introduction to Investing](https://www.investor.gov/introduction-investing).” 複利、利息・配当・値上がりによる収益の説明。
+[^5]: 金融庁「[預金保険制度](https://www.fsa.go.jp/policy/payoff/)」。一般預金等の保護上限、決済用預金、対象外商品の範囲について。
+[^6]: 財務省「[国債の利回りはどのように決まるのでしょうか](https://www.mof.go.jp/faq/jgbs/04ec.htm)」。購入価格、表面利率、償還期間と最終利回りの関係。
+[^7]: 日本取引所グループ「[株主とは？](https://www.jpx.co.jp/tse-school/learn/02.html)」。株主の配当、議決権、売却益について。
+[^8]: 日本取引所グループ「[会社の株価の決まり方](https://www.jpx.co.jp/tse-school/learn/04.html)」。需給、企業業績、金利、為替等と株価の関係。
+[^9]: 日本取引所グループ「[売買の仕組み（取引所取引）](https://www.jpx.co.jp/equities/trading/domestic/04.html)」。価格優先・時間優先、板寄せ方式、ザラバ方式について。
+[^10]: 日本取引所グループ「[ローソク足](https://www.jpx.co.jp/glossary/ya/452.html)」。始値、高値、安値、終値とローソク足の構成について。
+[^11]: 日本取引所グループ「[株式分割等](https://www.jpx.co.jp/equities/listing/company-split/01.html)」。株式分割時の売買単位、基準値段等の取扱いについて。
+[^12]: 日本取引所グループ「[ETFと他の投資信託との違い](https://www.jpx.co.jp/equities/products/etfs/etf-outline/01.html)」。上場市場で売買するETFと一般の投資信託の取引方法等の違いについて。
+[^13]: 日本取引所グループ「[先物型ETNの留意点](https://www.jpx.co.jp/equities/products/etns/risk/03.html)」。コンタンゴ、バックワーデーション、先物の乗換えが連動商品の価格へ与える影響について。
+[^14]: U.S. Commodity Futures Trading Commission, “[Futures Market Basics](https://www.cftc.gov/LearnAndProtect/EducationCenter/FuturesMarketBasics/index2.htm).” 先物市場の価格発見とリスク管理の役割について。
+[^15]: 日本取引所グループ「[レバレッジ型・インバース型指標](https://www.jpx.co.jp/equities/products/etfs/indicators/05.html)」。日々の騰落率へ倍率を掛ける指標と、2営業日以上では複利効果により単純な倍率にならない点について。
+[^16]: 金融庁「[暗号資産に関する相談事例等及びアドバイス等](https://www.fsa.go.jp/policy/virtual_currency/04.pdf)」。暗号資産の価格変動、交換業者、秘密鍵等に関する注意点について。
+[^17]: 金融庁「[外国為替証拠金取引について](https://www.fsa.go.jp/ordinary/iwagai/)」。FXの証拠金、レバレッジ、ロスカット等のリスクについて。
+[^18]: 日本取引所グループ「[先物・オプション取引に係る証拠金](https://www.jpx.co.jp/derivatives/rules/margin/index.html)」および「[オプション取引とは](https://www.jpx.co.jp/ose-toshijuku/column/futures_option/option/01.html)」。証拠金制度と、オプションの買い手・売り手で異なる権利義務について。
+[^19]: 金融庁「[NISAを知る](https://www.fsa.go.jp/policy/nisa2/know/index.html)」。2024年開始のNISAの年間投資枠、非課税保有限度額、枠の再利用について。

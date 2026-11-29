@@ -1,0 +1,61 @@
+## 参考文献
+
+[^1]: A. R. Luria, *The Mind of a Mnemonist: A Little Book About a Vast Memory*, Basic Books, 1968（邦訳『偉大な記憶力の物語』）. 本文1-3の記憶術者Sの症例。約三十年にわたる観察の記録で、共感覚を伴う符号化、要約と比喩の困難、そして忘れられないことによる生活上の支障が報告されている。本書では原典が記す症状の方向だけを用い、具体的な挿話は脚色していない。
+
+[^2]: L. Mecacci, "Solomon V. Shereshevsky: The great Russian mnemonist," *Cortex*, 49(8), 2013. Sの本名と生涯についての史料的な検討。本文1-3で、Sが職を転々とし最後は記憶術の実演で生計を立てたとした部分に対応する。
+
+[^3]: H. Ebbinghaus, *Über das Gedächtnis*, 1885. 本文1-4の忘却曲線と節約法。被験者は著者自身ひとり、材料は無意味綴り。節約率は「初回の反復回数と再学習の反復回数の差を、初回の反復回数で割った値」として定義される。報告された節約率はおよそ20分後58%、1時間後44%、1日後34%、6日後25%、31日後21%。
+
+[^4]: J. M. J. Murre and J. Dros, "Replication and Analysis of Ebbinghaus' Forgetting Curve," *PLOS ONE*, 10(7), e0120644, 2015. 本文1-4でやらない夫が「2015年に別の研究者が同じ手順をやり直した」と述べた研究。1名が70時間かけて学習と再学習を行い、元の曲線がおおむね再現された。24時間付近で曲線が滑らかでなくなる可能性も報告されている。
+
+[^5]: G. A. Miller, "The magical number seven, plus or minus two: Some limits on our capacity for processing information," *Psychological Review*, 63(2), 81–97, 1956. 本文2-1のチャンクと2-4の情報量の議論。記憶範囲が2進数で約9、10進数で約7、アルファベットで約6、単語で約5となる一方、ビットに換算すると大きくばらつくことから、一定なのは情報量ではなくチャンク数だと論じた。
+
+[^6]: N. Cowan, "The magical number 4 in short-term memory: A reconsideration of mental storage capacity," *Behavioral and Brain Sciences*, 24(1), 87–114, 2001. 本文2-2の「器はおよそ4」。リハーサルと長期記憶によるチャンク化の両方を妨げた条件で測ると、容量はおよそ3〜5、中心は4になる。7という値はチャンク化を許した条件での測定であり、両者は矛盾しない。
+
+[^7]: W. G. Chase and H. A. Simon, "Perception in chess," *Cognitive Psychology*, 4(1), 55–81, 1973. 本文3-2・3-3。5秒提示による盤面の再現課題で、実戦局面では熟達度による差が大きい一方、駒をランダムに配置すると差が見られなくなった。再現中に2秒以上の休止が現れ、その位置がチャンクの切れ目を示すという観察も本論文による。先行するのは A. D. de Groot, *Het denken van den schaker*, 1946。
+
+[^8]: F. Gobet and H. A. Simon, "Recall of rapidly presented random chess positions is a function of skill," *Psychonomic Bulletin & Review*, 3(2), 159–163, 1996. 本文3-4。13件の研究を集計した結果、ランダム配置でも熟達者の小さいが確実な優位が残ることを示し、1973年の結論を修正した。
+
+[^9]: G. Sala and F. Gobet, "Experts' memory superiority for domain-specific random material generalizes across fields of expertise: A meta-analysis," *Memory & Cognition*, 45(2), 183–193, 2017. 本文3-4の「およそ0.41」は、異なる研究の群間差を共通化した効果量であり、正答率や相関係数ではない。チェス以外の領域も含めた集計で、構造を壊した材料に対する熟達者の小さな優位が領域横断で確認された。本書ではこれを、熟達者が大きな塊だけでなく小さな断片も蓄えている可能性を支える材料として用いている。
+
+[^10]: E. A. Maguire et al., "Navigation-related structural change in the hippocampi of taxi drivers," *PNAS*, 97(8), 4398–4403, 2000. 本文4-2の横断研究。ロンドンのタクシー運転手で海馬後部の灰白質が多く、運転歴が長いほどその傾向が強いことを報告した。ただし本文で述べたとおり、この設計では因果の向きは決まらない。
+
+[^11]: K. Woollett and E. A. Maguire, "Acquiring 'the Knowledge' of London's Layout Drives Structural Brain Changes," *Current Biology*, 21(24), 2109–2114, 2011. 本文4-3の縦断研究。訓練開始前には群間に差がなく、四年後、試験に合格した者にのみ海馬後部の灰白質の増加が見られた。不合格者には変化がなかった。本書で「時間をかけただけでは変わらない」とした根拠。
+
+[^12]: E. A. Maguire, K. Woollett and H. J. Spiers, "London taxi drivers and bus drivers: A structural MRI and neuropsychological analysis," *Hippocampus*, 16(12), 1091–1101, 2006 ／ K. Woollett and E. A. Maguire, "Navigational expertise may compromise anterograde associative memory," *Neuropsychologia*, 47(4), 1088–1095, 2009. 本文4-4の代償。海馬後部が大きい一方で前部は小さく、新たな視覚的連合の形成や図形の遅延再生といった課題では成績が劣った。
+
+[^13]: E. A. Maguire, E. R. Valentine, J. M. Wilding and N. Kapur, "Routes to remembering: the brains behind superior memory," *Nature Neuroscience*, 6(1), 90–95, 2003. 本文4-5。記憶競技の上位者10名と対照10名を比較したところ、知能検査の成績にも脳の構造にも差はなく、10名中9名が場所法を中心とする空間的方略を報告し、記銘中の脳活動に違いが現れた。
+
+[^14]: B. Rasch and J. Born, "About sleep's role in memory," *Physiological Reviews*, 93(2), 681–766, 2013. 本文4-6。睡眠を単なる干渉からの保護とみなす受動的な説明に対し、徐波睡眠中に記憶が反復的に再活性化され長期の貯蔵先へ移されるという能動的システム固定化の枠組みを総説した。本書では機構の細部には踏み込まず現象の水準で扱っている。
+
+[^15]: H. L. Roediger III and J. D. Karpicke, "Test-enhanced learning: Taking memory tests improves long-term retention," *Psychological Science*, 17(3), 249–255, 2006. 本文5-3・5-4。学習時間を揃えたうえで、四回とも読み返す条件と、一回読んで三回想起する条件を比べた。5分後の最終テストでは読み返しが優ったが、1週間後には逆転し、想起条件がおよそ20ポイント上回った。学習直後の自己評価は読み返し条件のほうが高い。
+
+[^16]: N. J. Cepeda, H. Pashler, E. Vul, J. T. Wixted and D. Rohrer, "Distributed practice in verbal recall tasks: A review and quantitative synthesis," *Psychological Bulletin*, 132(3), 354–380, 2006. 本文5-5。184論文・317実験・839件の評価を統合し、同じ学習量なら間隔を空けたほうが後の保持が高いこと、最適な間隔が保持期間の長さとともに伸びることを示した。
+
+[^17]: R. A. Bjork and E. L. Bjork, "Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning," in *Psychology and the Real World*, Worth, 2011. 本文5-6の望ましい困難。学習中の困難がすべて有益なわけではなく、学習内容そのものの処理を深める困難だけが後の保持を高める。本書ではこの区別を、やる夫が「中身に触る難しさ」と「中身の手前の難しさ」として言語化する形で扱った。
+
+[^18]: M. L. Gick and K. J. Holyoak, "Analogical problem solving," *Cognitive Psychology*, 12(3), 306–355, 1980 ／ "Schema induction and analogical transfer," *Cognitive Psychology*, 15(1), 1–38, 1983. 本文5-8・5-9。ドゥンカーの放射線問題の自発的な正答率は、手掛かりなしでおよそ10%、要塞の物語を一つ読んだ場合およそ30%、構造の似た二つの物語を読んで共通点をまとめさせた場合およそ52%。二つ目が一つ目と同程度の効果を持つ点が、量ではなく対比が効いていることを示す。
+
+[^19]: G. Ryle, *The Concept of Mind*, Hutchinson, 1949. 本文6-2。knowing that（こうであるという知識）と knowing how（こうするという知識）を区別し、後者を前者へ還元できないと論じた。本書ではこの区別を、やる夫が「事実を述べているか、やり方か」という基準で自力で引き直す形で導入している。
+
+[^20]: M. Polanyi, *The Tacit Dimension*, Doubleday, 1966. 本文6-3の暗黙知。「我々は語ることができるより多くを知っている」という定式で知られる。人の顔を見分けられるのに言葉で記述できない例は、ポランニー自身がこの本で挙げているものに対応する。
+
+[^21]: K. A. Ericsson, R. T. Krampe and C. Tesch-Römer, "The role of deliberate practice in the acquisition of expert performance," *Psychological Review*, 100(3), 363–406, 1993. 本文6-4・6-5。ベルリンの音楽学校のバイオリン学生を対象とした研究で、最上位群が20歳までに積んだ練習時間の平均がおよそ一万時間だった。原論文は「一万時間の法則」を主張しておらず、意図的練習の条件として明確な課題、即時のフィードバック、現状の少し上の難度、反復と修正の機会を挙げている。「一万時間の法則」という言い方は M. Gladwell, *Outliers*, Little Brown, 2008 で広まった。
+
+[^22]: B. N. Macnamara, D. Z. Hambrick and F. L. Oswald, "Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis," *Psychological Science*, 25(8), 1608–1618, 2014. 本文6-4の分散説明率。ゲーム26%、音楽21%、スポーツ18%、教育4%、専門的職業1%未満。なお練習量の測定方法などをめぐって Ericsson 側からの反論があり、B. N. Macnamara and M. Maitra, "The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Römer (1993)," *Royal Society Open Science*, 6(8), 190327, 2019 による再検討もある。本文でもこの論争の存在に触れている。
+
+[^23]: プラトン『パイドロス』274c–275b. 本文7-1。文字を発明した神テウトに対し、王タムスが「それは記憶の秘薬ではなく想起の秘薬である」と答え、文字に頼る者は内から思い出す努力をしなくなり、知恵の外見だけを得ると述べる場面。本書では文字そのものの是非には踏み込まず、「外に置いたものは自分の中には無い」という一点だけを引いている。
+
+[^24]: D. M. Wegner, "Transactive memory: A contemporary analysis of the group mind," in *Theories of Group Behavior*, Springer, 1987 ／ D. M. Wegner, R. Erber and P. Raymond, "Transactive memory in close relationships," *Journal of Personality and Social Psychology*, 61(6), 923–929, 1991. 本文7-4・7-5。長く付き合っている二人組は即席の二人組より多く想起したが、外部から記憶の分担を指定するとその優位が失われた。集団の記憶が、当人たちの中で育った分担に依存していることを示す。
+
+[^25]: A. Gawande, *The Checklist Manifesto*, Metropolitan Books, 2009 ／ A. B. Haynes et al., "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population," *New England Journal of Medicine*, 360(5), 491–499, 2009. 本文7-6。八つの病院で、導入前3,733例と導入後3,955例を比較し、術後の死亡率が1.5%から0.8%へ、合併症が11%から7%へ低下した。ただし無作為化比較ではなく導入前後の比較であり、同時期の変化を完全には切り分けられない。本書では因果効果の大きさを確定する数字ではなく、想起を記憶に依存させない仕組みを検討する材料として扱っている。
+
+[^26]: H. Pashler, M. McDaniel, D. Rohrer and R. Bjork, "Learning styles: Concepts and evidence," *Psychological Science in the Public Interest*, 9(3), 105–119, 2008. 本文8-1。学習スタイル仮説を検証するには、学習者のタイプと教え方を交差させ、タイプに合った組み合わせだけが伸びるという交互作用を示す必要がある、と設計要件を明示したうえで、その設計を満たす研究を探した。該当する研究はごく少なく、そのうち仮説を支持する結果はほとんど得られていない。なお本人が特定の形式を好むこと自体は否定されていない。
+
+[^27]: L. J. Cronbach and R. E. Snow, *Aptitudes and Instructional Methods: A Handbook for Research on Interactions*, Irvington, 1977. 本文8-1。学習者の適性と指導方法の組み合わせで効果が入れ替わる現象（適性処遇交互作用）を大規模に検討し、理論的には想定できるものの、実用に足る大きさで安定して再現される組み合わせは限られると結論した。
+
+[^28]: S. Kalyuga, P. Ayres, P. Chandler and J. Sweller, "The expertise reversal effect," *Educational Psychologist*, 38(1), 23–31, 2003. 本文8-3。初心者に有効な、手順や例示を丁寧に埋めた教材が、事前知識のある学習者では簡素な教材より成績を下げる。既に構造を持つ学習者は、冗長な説明と自分の既有知識との照合に作業記憶を費やすためと説明されている。本文第2幕の容量制約、第3幕の塊の話につながる。
+
+[^29]: G. Loewenstein, "The psychology of curiosity: A review and reinterpretation," *Psychological Bulletin*, 116(1), 75–98, 1994. 本文9-3。好奇心を、知識や理解の隙間を知覚することから生じる「認知的に誘発された剥奪」として整理した。無知の量ではなく、既に持っている枠に対する欠けが起動条件になる。
+
+[^30]: J. D. Cohen, S. M. McClure and A. J. Yu, "Should I stay or should I go? How the human brain manages the trade-off between exploitation and exploration," *Philosophical Transactions of the Royal Society B*, 362(1481), 933–942, 2007. 本文9-3。既知の選択肢を使い続ける活用と、費用を払って未知を試す探索の配分問題を扱う。本書では個々の手法ではなく、限られた学習時間を既知の問いと新しい領域へどう配るかに用いた。

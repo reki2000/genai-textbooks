@@ -1,0 +1,15 @@
+## 参考文献
+
+[^1]: Sadi Carnot, *Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance*, 1824. 高温源と低温源の間で動く熱機関を抽象化し、熱機関の能力が作動物質そのものではなく温度条件に制約されるという本書第4幕から第5幕の原型を与えた。
+
+[^2]: Rudolf Clausius, “On the Moving Force of Heat, and the Laws regarding the Nature of Heat itself which are deducible therefrom,” *Philosophical Magazine*, 1851. 熱と仕事を等価なエネルギー移動として扱いながら、熱が自然に流れる方向には別の制約があることを整理した。本書の第1法則と第2法則の分離に対応する。
+
+[^3]: Rudolf Clausius, “On Several Convenient Forms of the Fundamental Equations of the Mechanical Theory of Heat,” 1865. エントロピーという名称と、孤立系における増大則を明確化した。本書第5幕の第二の会計帳に対応する。
+
+[^4]: J. Willard Gibbs, “On the Equilibrium of Heterogeneous Substances,” *Transactions of the Connecticut Academy of Arts and Sciences*, 1876–1878. 自由エネルギー、化学ポテンシャル、相平衡を体系化した。本書第7幕の氷・水・水蒸気の安定相の切り替わりに対応する。
+
+[^5]: H. B. Callen, *Thermodynamics and an Introduction to Thermostatistics*, 2nd ed., Wiley, 1985. 状態量、基本関係、平衡条件、可逆性を公理的に整理した標準的教科書。本書全体の熱力学的記述の基礎とした。
+
+[^6]: Michael J. Moran, Howard N. Shapiro, Daisie D. Boettner, Margaret B. Bailey, *Fundamentals of Engineering Thermodynamics*, Wiley. 熱機関、冷凍機、エクセルギー解析を工学システムへ適用する枠組みを扱う。本書第6幕、第8幕、第9幕の工場分析に対応する。
+
+[^7]: Yunus A. Çengel and Michael A. Boles, *Thermodynamics: An Engineering Approach*, McGraw-Hill. エネルギー、エントロピー、冷凍サイクル、エクセルギーを具体的な工学例とともに扱う。本書の仕事の階段と工場改善の記述を整理する際に参照した。
