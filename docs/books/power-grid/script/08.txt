@@ -83,10 +83,10 @@
 @end
 
 @u3090 できる子
-第2幕と同じく、50 MWを出している1号機を脱落させます。
+第2幕と同じく、50 MWを出している1号機を脱落。
 全3台が同期機だった試験では、事故後に残る2台の $\sum HS=800$ MJ、実測RoCoFは約1.9 Hz/s。
-次に、**事故後に残る2台のうち1台**を同容量のインバータ電源へ置換しました。
-同じ1号機、同じ50 MWを脱落させると、残る同期機は1台で $\sum HS=400$ MJ。実測は約3.7 Hz/sです。
+次に、**事故後に残る2台のうち1台**を同容量のインバータ電源へ置換。
+同じ1号機、同じ50 MWを脱落。残る同期機は1台で $\sum HS=400$ MJ。実測は約3.7 Hz/s。
 @end
 
 @u0232 やる夫
@@ -144,9 +144,9 @@ $$\text{RoCoF} = \frac{50\times60}{2\times400} = 3.75 \text{ Hz/s}$$
 @end
 
 @u4edb できる子
-現場で呼ぶ名前を付けます。蓄電池の瞬発力は**高速周波数応答（fast frequency response）**。
+現場での呼び名。蓄電池の瞬発力は**高速周波数応答（fast frequency response）**。
 自分で基準を作る方式は**グリッドフォーミング・インバータ（grid-forming inverter）** で、従来の追従型はグリッドフォロイング（grid-following inverter）。
-回る機械だけを残すのが**同期調相機**、半導体で無効電力を出し入れするのが**静止型無効電力補償装置（static var compensator, SVC）／自励式無効電力補償装置（static synchronous compensator, STATCOM）** です。
+回る機械だけを残すのが**同期調相機**、半導体で無効電力を出し入れするのが**静止型無効電力補償装置（static var compensator, SVC）／自励式無効電力補償装置（static synchronous compensator, STATCOM）**。
 @end
 
 @u1c1b やる夫
