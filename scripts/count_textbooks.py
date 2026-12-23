@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 # 話者行の判定規則は scripts/yaruo_markdown.py が正本。yaruo_lint.py と共有する。
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from yaruo_markdown import (  # noqa: E402
     FULLWIDTH_SPACE,

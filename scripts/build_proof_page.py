@@ -6,7 +6,7 @@
 - `index.html` … `scripts/proof_template.html` そのもの（教材に依存しない）
 - `books.json` … 教材の一覧（ID・題名・本文ファイル）
 - `books/{ID}.json` … 本文（ブロック ID・話者・Markdown）、登場人物欄、アウトライン、
-  規約（`yaruo-rediscovery` の SKILL.md の抜粋と `editorial/rules.md`）、
+  規約（`yaruo-rediscovery` の SKILL.md の抜粋と `references/rules.md`）、
   過去の指摘（`editorial/feedback.jsonl`）
 - `books/{ID}/figs/` … 本文が参照する図版
 
@@ -36,7 +36,6 @@ import yaruo_script  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "scripts" / "proof_template.html"
 SKILL = ROOT / ".claude" / "skills" / "yaruo-rediscovery" / "SKILL.md"
-ANTI_PATTERNS = ROOT / ".claude" / "skills" / "yaruo-rediscovery" / "references" / "anti-patterns.md"
 EDITORIAL = ROOT / "editorial"
 RULE_SECTIONS = ("## 人物と書式", "## 面白味をつくる")
 FIG_REF = re.compile(r"\((figs/[^)\s]+)\)")
@@ -68,12 +67,11 @@ def skill_rules() -> str:
         start = text.index(heading)
         end = text.find("\n## ", start + len(heading))
         parts.append(text[start : end if end != -1 else len(text)].strip())
-    parts.append(ANTI_PATTERNS.read_text(encoding="utf-8").strip())
     return "\n\n".join(parts)
 
 
 def editorial_rules() -> str:
-    path = EDITORIAL / "rules.md"
+    path = SKILL.parent / "references" / "rules.md"
     return path.read_text(encoding="utf-8").strip() if path.exists() else ""
 
 

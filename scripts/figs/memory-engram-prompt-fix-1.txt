@@ -1,1 +1,25 @@
+## ChatGPTへの修正指示
+
+```text
+前回の図版を検査したところ、次の2ファイルだけ修正が必要でした。
+
+### `fig7-bdnf-feedback.png`
+
+- 現在の誤り：新しく合成されたBDNFが核の内部に置かれている。
+- 正しい状態：CREB依存の転写は核内で行い、BDNF mRNAを核外へ運び、BDNFタンパク質は細胞質で翻訳する。その後、局所分泌からTrkBへ戻る正のフィードバックを示す。
+- 変更するもの：核内の「新しいBDNF」の位置と、転写から翻訳までの経路だけ。
+- 変更禁止：活動スパイン、BDNFの局所分泌、TrkB、ERK、CREB、配色、他のラベルと構図。
+
+### `fig10-cerebellar-ltd.png`
+
+- 現在の誤り：「AMPA回収」の挿入図で、受容体が細胞内から膜へ上向きに移動している。
+- 正しい状態：既存の膜上AMPA受容体が、膜の内側・下向きに移動し、細胞内のエンドサイトーシス小胞へ回収される。
+- 変更するもの：AMPA受容体と回収矢印の向きだけ。
+- 変更禁止：平行線維、登上線維、プルキンエ細胞、代謝型グルタミン酸受容体、PKC、抑制解除、まばたき出力、配色、他のラベルと構図。
+
+修正対象2ファイルだけを再生成する。今後のスキルでは、新規ChatGPTセッションから修正対象だけをZIP納品させ、合格済み画像の再納品を求めない。
+```
+
+## fig2a-nmda-gate.png
+
 Edit the generated scientific diagram with one targeted change only: remove all decorative gradients, glows, drop shadows, glossy highlights, and 3D lighting. Make the entire background pure white and make both panels flat, clean 2D textbook panels with thin solid borders. Preserve the exact two-panel layout, membrane geometry, receptor shapes, ion directions, Mg plug placement, all labels and Japanese text exactly as they are, and all causal arrows. Do not redraw, translate, add, or remove any scientific object or label. Keep the color roles: blue for Na/Ca inward flow, orange for depolarization and Mg leaving, red for blocked Ca, gray for membrane and Mg. No watermark, no title, no extra text.
