@@ -1,19 +1,368 @@
-## 参考文献
+## 第8幕　1枚では言えないこと
 
-[^1]: O. Klein, [“Quantentheorie und fünfdimensionale Relativitätstheorie”](https://doi.org/10.1007/BF01397481), *Zeitschrift für Physik* 37, 895–906 (1926); W. Gordon, [“Der Comptoneffekt nach der Schrödingerschen Theorie”](https://doi.org/10.1007/BF01390840), *Zeitschrift für Physik* 40, 117–133 (1926); E. Schrödinger, [“Quantisierung als Eigenwertproblem (Vierte Mitteilung)”](https://doi.org/10.1002/andp.19263861802), *Annalen der Physik* 81, 109–139 (1926); W. Pauli and V. Weisskopf, “Über die Quantisierung der skalaren relativistischen Wellengleichung”, *Helvetica Physica Acta* 7, 709–731 (1934). 相対論版を先に書いて微細構造で失望した経緯と、場としての再解釈。対応：第1幕、第2幕。
-[^2]: P. A. M. Dirac, [“The Quantum Theory of the Electron”](https://doi.org/10.1098/rspa.1928.0023), *Proceedings of the Royal Society A* 117, 610–624 (1928); C. D. Anderson, [“The Positive Electron”](https://doi.org/10.1103/PhysRev.43.491), *Physical Review* 43, 491–494 (1933). 平方根の1次化と、空孔理論が予言した陽電子の発見。対応：第1幕。
-[^3]: E. Noether, “Invariante Variationsprobleme”, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen*, 235–257 (1918); 英訳 [M. A. Tavel, arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066). 連続対称性と保存量の対応の一次資料。対応：第2幕、第4幕。
-[^4]: R. L. Workman et al. (Particle Data Group), [“Review of Particle Physics”](https://doi.org/10.1093/ptep/ptac097), *Progress of Theoretical and Experimental Physics* 2022, 083C01 (2022), “Gauge and Higgs Bosons” の節. 光子質量の実験上限（$<10^{-18}\,\mathrm{eV}$ 水準）。対応：4-5。
-[^5]: R. L. Workman et al. (Particle Data Group), [“Review of Particle Physics”](https://doi.org/10.1093/ptep/ptac097), *Progress of Theoretical and Experimental Physics* 2022, 083C01 (2022), “Baryons” の節. 陽子・中性子の質量（938.272 MeV と 939.565 MeV）。対応：4-6。
-[^6]: W. Heisenberg, [“Über den Bau der Atomkerne. I”](https://doi.org/10.1007/BF01342433), *Zeitschrift für Physik* 77, 1–11 (1932). 陽子と中性子を1つの粒子の2状態として扱うアイソスピンの原論文。対応：4-6。
-[^7]: C. N. Yang and R. L. Mills, [“Conservation of Isotopic Spin and Isotopic Gauge Invariance”](https://doi.org/10.1103/PhysRev.96.191), *Physical Review* 96, 191–195 (1954); C. N. Yang, *Selected Papers 1945–1980 with Commentary* (W. H. Freeman, 1983), 1954年講演への注記. 非可換ゲージ理論の原論文と、パウリの質問の逸話に関する本人の回想。対応：4-6。
-[^8]: E. Fermi, [“Versuch einer Theorie der β-Strahlen. I”](https://doi.org/10.1007/BF01351864), *Zeitschrift für Physik* 88, 161–177 (1934); Particle Data Group, [“Review of Particle Physics”](https://doi.org/10.1093/ptep/ptac097) (2022), “Physical Constants” の節（$G_F = 1.1663788\times10^{-5}\,\mathrm{GeV}^{-2}$）. 4点接触相互作用と、その結合定数の現代値。対応：5-1。
-[^9]: J. Goldstone, [“Field Theories with «Superconductor» Solutions”](https://doi.org/10.1007/BF02812722), *Il Nuovo Cimento* 19, 154–164 (1961); J. Goldstone, A. Salam, and S. Weinberg, [“Broken Symmetries”](https://doi.org/10.1103/PhysRev.127.965), *Physical Review* 127, 965–970 (1962); Y. Nambu and G. Jona-Lasinio, [“Dynamical Model of Elementary Particles Based on an Analogy with Superconductivity. I”](https://doi.org/10.1103/PhysRev.122.345), *Physical Review* 122, 345–358 (1961). 自発的対称性の破れと質量ゼロ粒子の定理。対応：5-3。
-[^10]: F. Englert and R. Brout, [“Broken Symmetry and the Mass of Gauge Vector Mesons”](https://doi.org/10.1103/PhysRevLett.13.321), *Physical Review Letters* 13, 321–323 (1964); P. W. Higgs, [“Broken Symmetries and the Masses of Gauge Bosons”](https://doi.org/10.1103/PhysRevLett.13.508), *Physical Review Letters* 13, 508–509 (1964); G. S. Guralnik, C. R. Hagen, and T. W. B. Kibble, [“Global Conservation Laws and Massless Particles”](https://doi.org/10.1103/PhysRevLett.13.585), *Physical Review Letters* 13, 585–587 (1964). 1964年にほぼ同時に到達した3グループの原論文。対応：5-4。
-[^11]: S. L. Glashow, [“Partial-Symmetries of Weak Interactions”](https://doi.org/10.1016/0029-5582(61)90469-2), *Nuclear Physics* 22, 579–588 (1961); S. Weinberg, [“A Model of Leptons”](https://doi.org/10.1103/PhysRevLett.19.1264), *Physical Review Letters* 19, 1264–1266 (1967); G. ’t Hooft and M. Veltman, [“Regularization and Renormalization of Gauge Fields”](https://doi.org/10.1016/0550-3213(72)90279-9), *Nuclear Physics B* 44, 189–213 (1972). $SU(2)\times U(1)$ の構成、$Q = T^3 + Y/2$ と混合角、およびくりこみ可能性の証明。対応：5-2、5-4、第6幕。
-[^12]: C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, and R. P. Hudson, [“Experimental Test of Parity Conservation in Beta Decay”](https://doi.org/10.1103/PhysRev.105.1413), *Physical Review* 105, 1413–1415 (1957). 弱い相互作用のパリティ非保存の一次報告。対応：5-5。
-[^13]: J. Schwinger, [“On Quantum-Electrodynamics and the Magnetic Moment of the Electron”](https://doi.org/10.1103/PhysRev.73.416), *Physical Review* 73, 416–417 (1948); X. Fan, T. G. Myers, B. A. D. Sukra, and G. Gabrielse, [“Measurement of the Electron Magnetic Moment”](https://doi.org/10.1103/PhysRevLett.130.071801), *Physical Review Letters* 130, 071801 (2023). 1ループの $a_e = \alpha/2\pi$ と、現在の測定精度。対応：第6幕。
-[^14]: F. J. Hasert et al. (Gargamelle Collaboration), [“Observation of Neutrino-like Interactions without Muon or Electron in the Gargamelle Neutrino Experiment”](https://doi.org/10.1016/0370-2693(73)90499-1), *Physics Letters B* 46, 138–140 (1973). 中性カレントの発見。対応：第6幕。
-[^15]: G. Arnison et al. (UA1 Collaboration), [“Experimental Observation of Isolated Large Transverse Energy Electrons with Associated Missing Energy at $\sqrt{s} = 540$ GeV”](https://doi.org/10.1016/0370-2693(83)91177-2), *Physics Letters B* 122, 103–116 (1983); M. Banner et al. (UA2 Collaboration), [“Observation of Single Isolated Electrons of High Transverse Momentum in Events with Missing Transverse Energy at the CERN $\bar{p}p$ Collider”](https://doi.org/10.1016/0370-2693(83)91605-2), *Physics Letters B* 122, 476–485 (1983); 質量の現代値は Particle Data Group, [“Review of Particle Physics”](https://doi.org/10.1093/ptep/ptac097) (2022)（$m_W = 80.377$ GeV、$m_Z = 91.1876$ GeV）. 対応：第6幕。
-[^16]: ATLAS Collaboration, [“Observation of a New Particle in the Search for the Standard Model Higgs Boson with the ATLAS Detector at the LHC”](https://doi.org/10.1016/j.physletb.2012.08.020), *Physics Letters B* 716, 1–29 (2012); CMS Collaboration, [“Observation of a New Boson at a Mass of 125 GeV with the CMS Experiment at the LHC”](https://doi.org/10.1016/j.physletb.2012.08.021), *Physics Letters B* 716, 30–61 (2012). ヒッグス粒子の発見。対応：第6幕。
-[^17]: D. J. Gross and F. Wilczek, [“Ultraviolet Behavior of Non-Abelian Gauge Theories”](https://doi.org/10.1103/PhysRevLett.30.1343), *Physical Review Letters* 30, 1343–1346 (1973); H. D. Politzer, [“Reliable Perturbative Results for Strong Interactions?”](https://doi.org/10.1103/PhysRevLett.30.1346), *Physical Review Letters* 30, 1346–1349 (1973). ベータ関数の符号と漸近自由。対応：5-5。
+---
+### 8-1　止める側になる
+
+@uba9a できる夫
+用意してきたよ。
+真ん中の大きい札だ。
+「W粒子、発見」。
+印刷所には、まだ出してない。
+@end
+
+@u8e58 やる夫
+……できる夫、それは駄目だお。
+@end
+
+@u61af できる夫
+おや。
+合ってるんだろう。
+80 GeVなんだから。
+@end
+
+@uf18d やる夫
+合ってるお。
+でも、合ってることと、それしか無いことは違うお。
+やる夫も先々月、同じことを言いかけたお。
+@end
+
+@u788a やらない夫
+……。
+@end
+
+@u2549 やる夫
+なんで笑ってるお、やらない夫。
+@end
+
+@uf2e3 やらない夫
+続けろよ、解説員。
+@end
+
+@u242c やる夫
+表にするお。
+
+| 説明 | この1枚に合うか | どこまで消えたか |
+|---|---|---|
+| Wが電子とニュートリノに壊れた | 電子候補、足りない分、横質量の三つとも合う | ── |
+| ジェットが電子のふりをした | まれに起きる | 電子の条件を厳しくして減らしたが、残る |
+| 検出器の一部が死んでいた | 足りない分は作れる | その向きは記録で消えた |
+| 全体の目盛りがずれていた | 足りない分が少し変わる | 残る |
+
+いちばん上が、いちばんよく合うお。
+でも下のが消えてないお。
+@end
+
+@u0243 できる夫
+じゃあ、消えるまで待つのかい。
+@end
+
+@u4930 できる子
+1枚では消えない。
+枚数が要る。
+@end
+
+---
+### 8-2　何件あれば足りるか ── 断面積と系統誤差
+
+@ua69f やらない夫
+練習をしよう。
+ある探しものをする。
+反応の起こりやすさを断面積（cross section）といって、面積で表す。
+ぶつけた量と掛けると、件数になる。
+検出器が拾える割合も掛ける。
+@end
+
+@u9479 やる夫
+$0.05\,\mathrm{pb}$ で、ぶつけた量が $10\,\mathrm{fb}^{-1}$。
+$1\,\mathrm{pb}\times1\,\mathrm{fb}^{-1}$ が1,000件。
+拾えるのは20%。
+
+$$0.05\times10\times1{,}000\times0.20=100$$
+
+100件だお。
+……拾う割合が半分になったら、50件だお。
+理論が同じでも、装置で変わるんだお。
+@end
+
+@u48f2 やらない夫
+何も無いときの件数は4,900と見積もった。
+数えたら、5,012件だった。
+@end
+
+@u5072 やる夫
+112件多いお！
+100件のはずが112件、ばっちりだお！
+@end
+
+@u8a49 できる子
+偶然の揺れは。
+@end
+
+@u3238 やる夫
+件数の揺れは、だいたい平方根だお。
+$\sqrt{4{,}900}=70$。
+$112/70=1.6$ だお。
+……ちょっと多いだけかお。
+@end
+
+@u2331 やらない夫
+4,900という見積もりは、どれだけ確かだ。
+@end
+
+@u5e8d やる夫
+え、確かじゃないのかお。
+@end
+
+@u78ba やらない夫
+目盛りのずれや、ジェットの見間違いの割合で、3%ずれるとしよう。
+@end
+
+@u367c やる夫
+$4{,}900\times0.03=147$ だお。
+多かった分の112より大きいお。
+合わせると
+
+$$\sqrt{70^2+147^2}\approx163,\qquad\frac{112}{163}\approx0.69$$
+
+山が消えたお！
+@end
+
+@u3aa4 できる子
+件数を増やせば。
+@end
+
+@ue0e3 やる夫
+偶然の揺れは、割合では小さくなるお。
+でも3%のほうは、何枚集めても3%のままだお。
+@end
+
+@u0edf やらない夫
+系統誤差（systematic uncertainty）という。
+減らすには、装置を知るしかない。
+@end
+
+@u82e5 やる夫
+4月に見せてもらった保守記録だお。
+あのとき、つまんない紙だと思ってごめんお。
+@end
+
+@u8630 やらない夫
+俺に謝るな。
+……まあ、受け取っておく。
+@end
+
+---
+### 8-3　たくさん探せば、どこかで光る ── 5σ
+
+@u7890 できる夫
+テレビでは「5シグマ」って言ってたな。
+それが発見の線じゃないのかい。
+@end
+
+@u1702 やらない夫
+偶然の揺れの何倍か、という数だ。
+本当は何も無いのに、偶然5倍以上多く出る確率は、約350万分の1になる。
+@end
+
+@u14d4 やる夫
+どうしてそんなに厳しいお。
+宝くじより当たらないお。
+@end
+
+@u3a4c やらない夫
+その前に、逆の例を見ておこう。
+1983年のWは、最初の発表では一つの実験につき数件しか無かった。
+@end
+
+@u01ac やる夫
+100件集めても消えたのに、数件でいいのかお！
+@end
+
+@u22f7 できる子
+何も無いときの件数は。
+@end
+
+@u8c21 やらない夫
+条件が厳しくて、ほとんどゼロと見積もれた。
+しかも片方の実験は、二つの探し方をした。
+強い電子が一本だけの事象を探す。
+大きく足りない事象を探す。
+別々に探して、同じ事象に行き着いた。[^18]
+@end
+
+@u3a14 やる夫
+4,900件に112件足すのと、ゼロに5件足すのは、全然違うお。
+枚数の多さじゃなくて、ほかの説明がどれだけ残るかだお。
+@end
+
+@ufa78 できる子
+5倍を求める理由。
+探す場所の数。
+@end
+
+@uacf1 やらない夫
+この絵を4月から見てきて、何か所を怪しんだ。
+@end
+
+@u5442 やる夫
+右の跡、左の空白、下の束、縦の矢印……。
+怪しいところを、いっぱい探したお。
+いっぱい探せば、どこかは偶然変に見えるお。
+@end
+
+@u7cad やらない夫
+だから線を高くする。
+それに、見る前に手順を決めて、答えの場所は最後まで隠しておくこともある。
+@end
+
+@uc442 やる夫
+9月に、できる子が先に条件を決めさせたやつだお。
+@end
+
+@u356e できる子
+$5\sigma$ でも、目盛りがずれていれば間違う。
+@end
+
+@u1b95 やらない夫
+そうだ。
+だから別の装置でも確かめる。
+2012年のヒッグスは、二つの実験が同じ重さに山を見た。[^24]
+@end
+
+@u9041 できる夫
+じゃあ、「5シグマなら発見」も見出しにはできないか。
+@end
+
+@u598c やる夫
+「5シグマの後に、もう一回確かめる」だお。
+@end
+
+@u6a16 できる夫
+地味だねえ。
+でも、うちらしくなってきたよ。
+@end
+
+---
+### 8-4　外れたら何が壊れたか
+
+@uc3a9 やる夫
+この部屋の札は、「見つかった！」ばっかりだお。
+年表を作り直したいお。
+@end
+
+@uedcd できる子
+外れていたら、も書く。
+
+| 年 | 見つかったもの | 見つからなければ壊れたもの |
+|---|---|---|
+| 1973 | 電気をやりとりしない弱い力（中性カレント） | Zを持つ電弱理論 |
+| 1983 | WとZ、重さ約80と91 GeV | 重さの比と、真空の作り方 |
+| 1995 | トップクォーク、約175 GeV | ボトムクォークの相棒がいるという予想 |
+| 2012 | ヒッグス粒子、125 GeV | 重さを真空から出すやり方 |
+@end
+
+@u94c0 やらない夫
+中性カレントは、理論が先に「ある」と言って、CERNの泡箱が写した。[^25]
+トップは、ほかの測定から重さの見当まで付いていて、アメリカのテバトロンで見つかった。[^26]
+@end
+
+@ud099 やる夫
+1枚の決定的な写真じゃないお。
+違う機械が、違うところを押して、どこも壊れなかったんだお。
+@end
+
+@u8daa できる子
+この部屋の1枚の役目は。
+@end
+
+@u03ea やる夫
+証拠じゃないお。
+**読み方の見本**だお。
+足して、引いて、疑って、名前を付ける。
+それを自分でやってみるための1枚だお。
+@end
+
+@ubf8b やらない夫
+十年前の俺に聞かせてやりたいな。
+@end
+
+---
+### 8-5　真ん中の札と、白い札
+
+@uf395 やる夫
+真ん中の札、書けたお。
+
+> この絵の左上には、何も写っていません。
+> 写っているものを全部足すと、釣り合いが足りません。足りない分を、電子と組み合わせると、W粒子が壊れたときの数に合います。
+> だから「Wの候補」と呼びます。1枚だけでは、それ以上は言えません。
+@end
+
+@uea37 できる夫
+見出しは。
+@end
+
+@u2453 やる夫
+「ここ、どうして空いてるの」。
+@end
+
+@u6e47 できる夫
+……負けたよ。
+いい見出しだ。
+@end
+
+@uf297 できる子
+左上。
+最初は左と言っていた。
+@end
+
+@u8e9a やる夫
+足りない分の矢印は左上だお。
+下に束がいるから、真左じゃないんだお。
+4月は、それも見えてなかったお。
+@end
+
+@u9488 やらない夫
+札は八枚だったな。
+七枚は書けた。
+@end
+
+@uadc4 やる夫
+一枚余ったお。
+……できる子、あれを貼ろうお。
+今まで「書けないこと」に入れてたやつ。
+@end
+
+@u5f2e できる子
+重力。
+閉じ込めの証明。
+ニュートリノの重さ。
+結び付きの強さの違い。
+@end
+
+@u0e27 やらない夫
+暗黒物質もある。
+星や銀河の動きからは、あるはずなのに、この部屋のどの粒子でもない。
+宇宙に物質ばかり残って、反物質がほとんど無い理由もだ。
+@end
+
+@ua710 やる夫
+多いお。
+1枚に入るかお。
+@end
+
+@u5ccd できる子
+字を小さくしない。
+全部は書かない。
+白い所を残す。
+@end
+
+@u8ae3 やる夫
+え、それはできる子が書くのかお。
+@end
+
+@ued59 できる子
+書く。
+最初に聞いたのは、私。
+@end
+
+---
