@@ -33,7 +33,7 @@ python3 -m pip install -r requirements-dev.txt
 次回以降も作業前に `source .venv/bin/activate` を実行する。
 `git pull` で `requirements-dev.txt` が更新されたら、同じインストールコマンドを再実行する。
 Pillow は本文だけの改訂でもサイト全体のビルドに必要。
-`pip` や `venv` がない環境の準備は [`BUILD.md` のセットアップ手順](BUILD.md#依存関係のセットアップ) を参照。
+`pip` や `venv` がない環境の準備は [`BUILD.md`](BUILD.md#環境とビルド) を参照。
 
 新しい教材の基本フローは次のとおり。
 
@@ -45,7 +45,7 @@ Pillow は本文だけの改訂でもサイト全体のビルドに必要。
    python3 scripts/yaruo_lint.py docs/books/{ID}/README.md --check --verbose
    ```
 
-4. サイトをビルドして確認する。ローカルで見るときは `build/` を静的サーバで開く（BUILD.md「手動でのローカル確認」）。
+4. サイトをビルドして確認する。ローカルで見るときは `build/` を静的サーバで開く（BUILD.md「環境とビルド」）。
 
    ```bash
    python3 scripts/generate_site.py
@@ -57,4 +57,4 @@ Pillow は本文だけの改訂でもサイト全体のビルドに必要。
    git add docs/
    ```
 
-外部のモデルや別セッションが書いた教材は、カタログ登録前に `yaruo-review` で検査する。詳しいカタログ仕様、シリーズ（`follows`）、ローカル確認、デプロイ手順は [`BUILD.md`](BUILD.md) を参照。スマホでの校正は校正台（BUILD.md「台本形式」）。
+外部のモデルや別セッションが書いた教材は、カタログ登録前に `yaruo-review` で検査する。詳しいカタログ仕様、シリーズ（`follows`）、ローカル確認、デプロイ手順は [`BUILD.md`](BUILD.md) を参照。スマホでの校正は校正台（BUILD.md「校正台」）。

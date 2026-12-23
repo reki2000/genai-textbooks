@@ -6,7 +6,7 @@
 - `index.html` … `scripts/proof_template.html` そのもの（教材に依存しない）
 - `books.json` … 教材の一覧（ID・題名・本文ファイル）
 - `books/{ID}.json` … 本文（ブロック ID・話者・Markdown）、登場人物欄、アウトライン、
-  規約（`yaruo-rediscovery` の SKILL.md の抜粋と `editorial/rules.md`）、
+  規約（`yaruo-rediscovery` の SKILL.md の抜粋と `references/rules.md`）、
   過去の指摘（`editorial/feedback.jsonl`）
 - `books/{ID}/figs/` … 本文が参照する図版
 
@@ -71,7 +71,7 @@ def skill_rules() -> str:
 
 
 def editorial_rules() -> str:
-    path = EDITORIAL / "rules.md"
+    path = SKILL.parent / "references" / "rules.md"
     return path.read_text(encoding="utf-8").strip() if path.exists() else ""
 
 
