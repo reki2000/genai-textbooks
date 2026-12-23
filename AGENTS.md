@@ -45,6 +45,8 @@ documents:
 
 まだ読み返していない教材は、2で `draft: true` を付けて登録する。main にマージしてデプロイしても一覧には出ないので、`?draft=1` を付けたサイトで実際の表示のまま確認でき、よければ `draft: true` の1行を消して公開する。
 
+人物の話し方の正本は `editorial/rules.md`。事実・出典・数式の確認も `/yaruo-review` が受け持つ。
+
 外部（別モデル・別セッション）で書かれた教材を受け入れるときは、2の前に `/yaruo-review` で品質を検査する。判定基準と手順はスキルの `SKILL.md` を正本とする。
 
 ## 台本形式（@形式）
@@ -77,8 +79,6 @@ python3 scripts/yaruo_lint.py docs/books/{ID}/README.md --check --verbose
 - 話者行・非散文領域の判定は `scripts/yaruo_markdown.py` が正本。`yaruo_lint.py` と `count_textbooks.py` が共有する。
 - ルールを変えたら `python3 scripts/tests/run_lint_tests.py` を実行する（fixture は `scripts/tests/fixtures/<ルールID>/`）。
 
-会話の同型反復は `scripts/yaruo_beat_repetition.py`（`--show` / `--beats` / `--units`）。lint とは別系統で、**合否ではなくレビュー時の候補区間の絞り込み**に使う。ラベル体系と指標の正本は `.claude/skills/yaruo-review/references/beat-labels.md`。
-
 ## ビルドシステム
 
 ソース・生成の分離詳細は [`BUILD.md`](./BUILD.md) を参照。
@@ -90,4 +90,4 @@ python3 scripts/yaruo_lint.py docs/books/{ID}/README.md --check --verbose
 
 概算：ファイルサイズ ÷ 3
 
-正確な集計が必要なら `/yaruo-count` スキルを使用。
+正確な集計は `python3 scripts/count_textbooks.py docs/books/{ID}/README.md`（`--format json` 可）。話者行を除き、ルビは基底だけを数える。読了時間は数式10字/秒、それ以外40字/秒。

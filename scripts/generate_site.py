@@ -50,12 +50,9 @@ def find_repo_root() -> Path:
 
 
 ROOT = find_repo_root()
-COUNT_SCRIPT_DIR = ROOT / ".claude" / "skills" / "yaruo-count" / "scripts"
-sys.path.insert(0, str(COUNT_SCRIPT_DIR))
+sys.path.insert(0, str(ROOT / "scripts"))
 sys.dont_write_bytecode = True
 from count_textbooks import count_document  # noqa: E402
-
-sys.path.insert(0, str(ROOT / "scripts"))
 import render_static  # noqa: E402
 import yaruo_script  # noqa: E402
 

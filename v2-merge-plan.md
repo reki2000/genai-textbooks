@@ -15,7 +15,7 @@
 
 - v2 からは数値例、意思決定の道具、欠けている学習項目を取り込む。識別子の読み上げ、幕ごとに同じ型の装置、やる夫の用語先取り、やらない夫の命令駆動は持ち込まない。
 - v1 の定型的な節末総括、終盤の講義化、局所的な用語の先取りも直す。
-- 移植する数値は統合版の設定に合わせ、実在の値は `yaruo-proofread` で確かめる。統合版は元の教材 ID に書き戻し、v2 ディレクトリを削除する。
+- 移植する数値は統合版の設定に合わせ、実在の値は `yaruo-review` で確かめる。統合版は元の教材 ID に書き戻し、v2 ディレクトリを削除する。
 - `yaruo-rediscovery` と `yaruo-review` の現行基準に従う。登場人物の職務・上下関係に応じたできる子の口調も保つ。
 
 ## rhetoric
@@ -35,6 +35,6 @@
 ## 作業と検証
 
 1. 教材ごとに `yaruo-rediscovery` で統合版を書き、`yaruo-review` で学びと読み味を評価する。
-2. `yaruo-proofread` で移植した数値・事実を確かめる。
+2. `yaruo-review` で移植した数値・事実を確かめる。
 3. `python3 scripts/yaruo_lint.py docs/books/{ID}/README.md --check` の error を解消し、`python3 scripts/generate_site.py` でビルドを確かめる。
 4. 読み返していなければ `catalog.yml` に `draft: true` を付けて PR にする。

@@ -9,7 +9,7 @@
 解析器は**全話者を返す**。「主役2名だけを数える」といった限定は、解析ではなく
 ルール側のフィルタとして表現する。
 
-利用者: scripts/yaruo_lint.py, .claude/skills/yaruo-count/scripts/count_textbooks.py
+利用者: scripts/yaruo_lint.py, scripts/count_textbooks.py
 """
 
 from __future__ import annotations

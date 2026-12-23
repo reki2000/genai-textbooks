@@ -36,7 +36,6 @@ import yaruo_script  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "scripts" / "proof_template.html"
 SKILL = ROOT / ".claude" / "skills" / "yaruo-rediscovery" / "SKILL.md"
-ANTI_PATTERNS = ROOT / ".claude" / "skills" / "yaruo-rediscovery" / "references" / "anti-patterns.md"
 EDITORIAL = ROOT / "editorial"
 RULE_SECTIONS = ("## 人物と書式", "## 面白味をつくる")
 FIG_REF = re.compile(r"\((figs/[^)\s]+)\)")
@@ -68,7 +67,6 @@ def skill_rules() -> str:
         start = text.index(heading)
         end = text.find("\n## ", start + len(heading))
         parts.append(text[start : end if end != -1 else len(text)].strip())
-    parts.append(ANTI_PATTERNS.read_text(encoding="utf-8").strip())
     return "\n\n".join(parts)
 
 
