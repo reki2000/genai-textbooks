@@ -1,24 +1,581 @@
+## 第10幕　河口
+
+---
+### 10-1　五十年前と同じ雨 ── 流域という単位
+
+@ue8b4 やる夫
+三月だお！
+海だお！
+潮の匂いだお！
+源流から二日の道を、一年かけて歩いたお！
+@end
+
+@uc1b3 やらない夫
+膝が保ってよかった。
+@end
+
+@ue334 できる子
+川、広い。
+@end
+
+@uddf7 やる夫
+このへん、昔は田んぼだったのかお。
+やらない夫、写真持ってるのかお。
+@end
+
+@uf03d やらない夫
+五十年前の河口だ。
+ほとんど田んぼと松林だな。
+@end
+
+@u2813 やる夫
+今は倉庫と家と駐車場だお。
+……水都も、五十年前の地面に戻して、同じ雨を降らせてみるお。
+流れるのは三割だお。
+今のこの町なら八割だお。
+
+$$50{,}000\times0.3=15{,}000,\qquad50{,}000\times0.8=40{,}000$$
+
+雨は同じ50mmなのに、二・七倍だお！
+雨が強くなったんじゃなくて、地面のほうが変わったお。
+強い雨まで来て、100mm降ったら8万m³。
+昔の五倍を超えるお。
+@end
+
+@u7211 やらない夫
+管を五倍にするか。
+@end
+
+@u7e13 やる夫
+道の下に入らないお。
+田んぼと緑を戻すお。
+緑地20haに、100mmぶん染み込ませて。
+
+$$200{,}000\,\mathrm{m^2}\times0.1\,\mathrm{m}=20{,}000\,\mathrm{m^3}$$
+
+四分の一だお。
+全部は無理だけど、一番早く効く四分の一だお。
+しかも、土が濡れてたら、もっと減るお。
+@end
+
+@u54f0 やらない夫
+今日は先に気がついたな。
+@end
+
+@u55fa やる夫
+緑を「一番大きいのを一台」にするところだったお。
+えらいお、やる夫。
+……よし、いいことを考えたお。
+雨のあと、一番早く道の水をゼロにした町内に、賞金を出すお！
+みんな頑張るお！
+@end
+
+@ue5bc できる子
+席、替わる？
+@end
+
+@u2008 やる夫
+うっ。
+……下流は、やる夫だお。
+上流の三つの町が、よーいドンで、一時間に2,000m³ずつ流すお。
+
+$$\frac{3\times2{,}000}{3{,}600}\approx1.7\,\mathrm{m^3/s}$$
+
+下流に残ってる余裕は1.2だお。
+三つとも優等生なのに、下流が沈んだお。
+六月と同じことを、賞金付きでやってたお。
+@end
+
+@ufaa1 やらない夫
+水が集まってくる範囲を、流域（watershed）という。
+点を付けるなら、そこでだ。
+@end
+
+@u4bcf やる夫
+時間をずらすお。
+A町は雨のあと一時間、B町は三時間、C町は五時間たってから。
+これなら余裕の中だお。
+@end
+
+@ucdb9 できる子
+次の雨が、三時間後。
+@end
+
+@uc40c やる夫
+C町が空になる前に来るお……。
+時間割じゃなくて、予報を見て、その日の順番を決めるお。
+電話をかけ合う係が要るお。
+@end
+
+@uebd3 やらない夫
+川へ場所を返す所もある。
+オランダは、堤防を内側へ下げたり、水の通る道を増やしたりした[^21]。
+日本でも、流域のみんなで受け持つ、流域治水という決まりが出来た[^22]。
+@end
+
+@u3bb3 やる夫
+田んぼで受けて、公園で受けて、池で受けて、管で流して、逃げる。
+六月に見た霞堤が、計器を付けて戻ってきたみたいだお。
+@end
+
+---
+### 10-2　金色のゼロ ── 誰が引き受けるか
+
+@u2335 できる夫
+遅れてごめん。
+海なんて久しぶりだよ。
+やる夫、頼まれたとおり、君のゲームを一晩遊んだ。
+@end
+
+@u7aef やる夫
+できる夫にも、試遊をお願いしたんだお。
+どうだったお！
+@end
+
+@uc0c5 できる夫
+自動配置というボタンが便利だったね。
+被害額が最小の町を、勝手に作ってくれる。
+被害額ゼロ、金色の文字だったよ。
+@end
+
+@u4192 やる夫
+自信作だお！
+@end
+
+@uc392 できる夫
+低地の家を全部どけて、遊水地にするんだ。
+合理的だと思って、決定を押した。
+そうしたら、できる子が。
+@end
+
+@u36a1 できる子
+どいた人の一覧。
+出してみて。
+@end
+
+@ub450 やる夫
+出せるお。
+住民は一人ずつ作ってあるお。
+……お年寄りと、借りて住んでる人ばっかりだお。
+家賃が安いからだお。
+@end
+
+@uebfa できる子
+この人、病院に歩いて通っていた。
+この人は、一階が店。
+@end
+
+@u672f できる夫
+補償は土地の値段で計算してあったよね。
+借りている人には、ゼロ円だった。
+@end
+
+@ub438 やる夫
+……被害額って、土地と建物の値段で数えてたお。
+だから、安い所をどけるほど点が上がるお。
+金色のゼロは、この人たちの分を数えてなかっただけだお。
+@end
+
+@u6ad6 やらない夫
+遊水地をやめるか。
+@end
+
+@u510f やる夫
+やめたら、同じ人たちが毎年浸かるお。
+やめるんじゃないお。
+候補を三つ出して、早いうちから話を聞くお。
+近くに引っ越し先を作って、借りてる人にも払うお。
+普段は公園で、大水の日だけ池にする手もあるお。
+@end
+
+@ua547 やらない夫
+金は。
+@end
+
+@u38c5 やる夫
+助かるのは下流の町だお。
+下流も払うお。
+六月の田んぼの人にも、米の代金を払うお。
+@end
+
+@u874b できる夫
+正直に言うと、僕は毎日、ああいう一覧を見ているはずなんだ。
+でも、合計の欄しか見ていなかったよ。
+@end
+
+@uef05 できる子
+合計の人は、いない。
+@end
+
+@ua98c できる夫
+……平均の水を飲む人が、いないのと同じだね。
+やる夫から聞いたよ、その話。
+@end
+
+@u29cb やる夫
+どっちに決めるかは、計算では出ないお。
+でも、誰に何を押しつける案なのかは、出せるお。
+自動配置のボタンの隣に、一覧のボタンを付けるお。
+@end
+
+@udf6a できる夫
+会議用の資料みたいになるね。
+遊ぶ人は面倒がるよ。
+@end
+
+@uf5be やる夫
+面倒だけど、これが無いと、「安い所をどけたら勝ち」って教えるゲームになるお。
+やる夫が作ったのは道路でも堤防でもなくて、点数の付け方だったんだお。
+@end
+
+@udf1f できる夫
+……そのボタン、うちの課にも欲しいな。
+@end
+
+---
+### 10-3　もう一度、五十mm ── 埋まった帳簿
+
+@u24a4 できる子
+降らせていい？
+@end
+
+@u5749 やる夫
+待つお、心の準備が！
+一年前に沈んだ町だお。
+……どうぞだお。
+@end
+
+@u3fff できる子
+50mm。
+@end
+
+@u440b やる夫
+屋根のタンクが8,000m³。
+公園の下の池が12,000m³。
+最初の30分を、そこで受けたお。
+管とポンプは毎秒1.5m³ずつ、二時間。
+
+$$8{,}000+12{,}000+1.5\times7{,}200=30{,}800\,\mathrm{m^3}$$
+
+流れて来るのが32,500だから、残りは1,700m³だお。
+決めておいた道路に、浅く溜まるお。
+0.4km²に広げたら、4mmだお。
+@end
+
+@u0037 できる子
+床上、なし。
+下水、あふれてない。
+蛇口、出る。
+@end
+
+@u04b5 やる夫
+……出てるお。
+@end
+
+@u9fdd やらない夫
+帳簿は。
+@end
+
+@u5d08 やる夫
+四月に名前だけ書いた式だお。
+
+$$\Delta S=P+I-E-Q-F$$
+
+雨が50,000。
+川へ出したのが10,800。
+蒸発が500。
+地下へ12,000。
+町に溜めてるのが、くぼみの5,000と、タンクと池と道路で、26,700。
+……合ってるお。
+
+$$50{,}000-500-10{,}800-12{,}000=26{,}700$$
+
+$I$ は今日はゼロだお。
+測ってないんじゃなくて、二時間、外から引いてないからゼロだお。
+@end
+
+@uabd5 できる子
+不明の行は。
+@end
+
+@ude0e やる夫
+今日はゲームの中だから、0で合うお。
+でも画面には残すお。
+本物の町を作る人が、いつか使うかもしれないお。
+@end
+
+@ub10c やらない夫
+100mm。
+@end
+
+@uf6e4 やる夫
+言うと思ったお！
+流れて来るのが65,000m³だから……34,200m³あふれるお。
+全部は守れないお。
+水は決めておいた道と公園へ行かせて、地下街は先に閉めるお。
+病院と処理場の電気は高い所にあるお。
+お年寄りの家は、前の日に迎えに行ったお。
+@end
+
+@u7480 できる子
+低い家、浸かった。
+人は、いない。
+@end
+
+@u1961 やる夫
+一年前なら「失敗」って出してたお。
+いまは……どう書けばいいか分からないお。
+@end
+
+@u471d やらない夫
+書くことは二つだ。
+防げた分と、防げなかった分。
+@end
+
+@u0df0 やる夫
+両方書くお。
+@end
+
+@u8c87 できる夫
+この雨の数字は、どうやって決めたのかな。
+一時間に50mm。
+@end
+
+@uab77 やる夫
+昔の記録からだお。
+何十年分かを並べて、このくらいまで、って。
+@end
+
+@u71ab できる夫
+その記録の間に、気候が変わっていたら。
+百年に一度の雨は、これから先も百年に一度かな。
+@end
+
+@u1f9c やる夫
+……え。
+
+百年に一度って、昔と未来が同じサイコロだと思って言ってるお。
+サイコロのほうが変わってたら、何を数えた言葉なのか、分からなくなるお。
+
+やらない夫、答えは。
+@end
+
+@u7db2 やらない夫
+無い。
+非定常性（nonstationarity）といって、専門家が今も取り組んでる。
+やり方はいくつもあるが、これで決まりというのは無い。
+国によって、雨を割り増しして計画するところも出てきた。
+@end
+
+@u273a やる夫
+じゃあ、雨の数字の隣に書くお。
+「過去の記録から作りました。
+これからも同じとは限りません」。
+@end
+
+@ueddd できる夫
+売り文句としては、最悪だね。
+@end
+
+@u4b3e やる夫
+最悪だお。
+でも書くお。
+@end
+
+---
+### 10-4　一粒の行き先 ── 帳簿の一行
+
+@u8755 やる夫
+忘れてたお！
+あまつぶだお！
+五月に流したコップの水！
+もう、とっくに海に着いてるお！
+おーい、あまつぶー！
+@end
+
+@u7d7a できる子
+どれ。
+@end
+
+@ub75b やる夫
+……どれ、だろうお。
+@end
+
+@u77eb やらない夫
+途中で田んぼに入ったかもしれん。
+蒸発したかもな。
+浄水場に取られて、誰かが飲んで、処理場の泥に混じって、また川へ出たか。
+@end
+
+@ucd58 やる夫
+コップの水だけでも、何回も分かれて、混ざってるお。
+「これがあの一粒です」って言える水は、どこにも無いお。
+@end
+
+@uae64 できる子
+一年、何を追いかけた。
+@end
+
+@udc84 やる夫
+……。
+
+帳簿の一行だお。
+どこに、いつ、何m³いて、誰が測ったか。
+一粒は追えないけど、その行なら追えるお。
+途中で合わなくなったら、そこを見に行けばいいお。
+@end
+
+@ucbc4 やらない夫
+三十年かけて覚えることを、一年で言うな。
+@end
+
+@u8d7d やる夫
+褒めてるのかお！？
+@end
+
+@ua035 やらない夫
+半分な。
+@end
+
+@u18b0 できる子
+数えた。
+やる夫の「一番大きいのを一台」。
+ポンプ、堤防、塩素、配水池、ダム、井戸、発電機。
+七回。
+@end
+
+@u81fe やる夫
+数えてたのかお！
+しかも止めてくれなかったお！
+@end
+
+@ud4a7 できる子
+止めると、見られない。
+@end
+
+@u2c41 できる夫
+それで、ゲームはいつ出すんだい。
+@end
+
+@u20ac やる夫
+今日だお。
+@end
+
+@ub3a7 できる夫
+今日。
+@end
+
+@ud89b やる夫
+完成したからじゃないお。
+完成しないって分かったからだお。
+だったら、いつ出しても同じだお。
+バージョンは1.0、題名の画面に一行だけ足したお。
+@end
+
+@u4e2c できる子
+「この都市は、あなたが見ていない間も古くなる」。
+@end
+
+@u4904 やる夫
+できる子の遊び方だお。
+……送信、っと。
+出したお。
+@end
+
+@ud4b9 やらない夫
+よし、帰るぞ。
+腹が減った。
+@end
+
+@u9a52 やる夫
+帰りは電車だお。
+あ、待つお。
+ちょっとここ、見てほしいお。
+@end
+
+@ua17a やらない夫
+何だ。
+@end
+
+@u2afa やる夫
+横断歩道の手前だお。
+水たまりの跡が、丸いお。
+ここだけ、ちょっと下がってる気がするお。
+@end
+
+@u24fa やらない夫
+……。
+@end
+
+@u9013 やる夫
+水は出てないお。
+音もしないお。
+でも、隣のマンホールとの段差が、指一本ぶんあるお。
+@end
+
+@u8ca5 できる夫
+市の窓口なら、番号を知っているよ。
+新しい様式は、今月から使えるようになったんだ。
+@end
+
+@u94f6 やる夫
+もしもし。
+急ぎかどうかは分からないお。
+分からないけど、見たことを言うから、書いておいてほしいお。
+@end
+
+@u7022 できる子
+欄、足りる？
+@end
+
+@u1d62 やる夫
+……「余白にも書いていいですか」って、向こうが聞いてくれたお。
+@end
+
+@u1303 やらない夫
+海沿いは砂地だ。
+早めに見てもらうといい。
+@end
+
+@uc26d やる夫
+それにしても、もっと大きい虫眼鏡があれば、町中のへこみを一発で見つけられるお！
+一番大きいのを一台！
+@end
+
+@u39b3 できる子
+八回目。
+@end
+
+@u94f8 やらない夫
+帰るぞ。
+@end
+
+---
+
+**── 完 ──**
+
+---
 ## 参考文献
 
-[^1]: Food and Agriculture Organization of the United Nations, [Traditional drainage techniques and the need for alternative approaches](https://www.fao.org/4/Y3796E/y3796e06.htm), 2026年7月20日参照.
-[^2]: UNESCO World Heritage Centre, [Archaeological Ruins at Moenjodaro](https://whc.unesco.org/en/list/138/), 2026年7月20日参照.
-[^3]: 東京都水道局, [玉川上水の歴史](https://www.waterworks.metro.tokyo.lg.jp/kouhou/pr/tamagawa/rekishishiritai/rekishi), 2026年7月20日参照.
-[^4]: 東京都水道局, [東京水道100年のあゆみ](https://www.waterworks.metro.tokyo.lg.jp/suidojigyo/torikumi/seisaku/pastplans/step21/02), 2026年7月20日参照.
-[^5]: The National Archives (UK), [Coping with Cholera](https://www.nationalarchives.gov.uk/education/resources/coping-with-cholera/), 2026年7月20日参照.
-[^6]: UK Parliament, [Waste Water (Thames and Greater London)](https://hansard.parliament.uk/commons/2011-09-14/debates/11091482000004/WasteWater%28ThamesAndGreaterLondon%29), 2026年7月20日参照.
-[^7]: 東京都下水道局, [令和5年版 事業概要 第2章 区部下水道](https://www.gesui.metro.tokyo.lg.jp/documents/d/gesui/r5_nenpo_3-pdf), 2026年7月20日参照.
-[^8]: 東京都下水道局, [下水道の歴史](https://www.gesui.metro.tokyo.lg.jp/pr/kids/corner/history), 2026年7月20日参照.
-[^9]: 国土交通省関東地方整備局 荒川下流河川事務所, [荒川放水路の開削](https://www.ktr.mlit.go.jp/arage/arage00031.html), 2026年7月20日参照.
-[^10]: 国土交通省関東地方整備局 利根川水系砂防事務所, [昭和22年（1947）カスリーン台風](https://www.ktr.mlit.go.jp/tonesui/tonesui00033.html), 2026年7月20日参照.
-[^11]: U.S. Bureau of Reclamation, [Teton Dam History](https://www.usbr.gov/pn/snakeriver/dams/uppersnake/teton/index.html), 2026年7月20日参照.
-[^12]: Centers for Disease Control and Prevention, [Assessment of Inadequately Filtered Public Drinking Water — Washington, D.C., December 1993](https://www.cdc.gov/mmwr/preview/mmwrhtml/00032533.htm), 2026年7月20日参照.
-[^13]: Centers for Disease Control and Prevention, [History of Drinking Water Treatment](https://archive.cdc.gov/www_cdc_gov/healthywater/drinking/history.html), 2026年7月20日参照.
-[^14]: U.S. Environmental Protection Agency, [Combined Sewer Overflow Basics](https://www.epa.gov/npdes/combined-sewer-overflow-basics), 2026年7月20日参照.
-[^15]: Ministry of the Environment, Government of Japan, [Conservation of Ground Environment](https://www.env.go.jp/en/water/wq/wemj/ground.html), 2026年7月20日参照.
-[^16]: 環境省, [大阪府 大阪平野 地盤環境情報令和6年度](https://www.env.go.jp/water/jiban/directory/27oosaka.html), 2026年7月20日参照.
-[^17]: U.S. Environmental Protection Agency, [About Cuyahoga River Area of Concern](https://19january2017snapshot.epa.gov/cuyahoga-river-aoc/about-cuyahoga-river-aoc_.html), 2026年7月20日参照.
-[^18]: U.S. Environmental Protection Agency, [History of the Clean Water Act](https://www.epa.gov/laws-regulations/history-clean-water-act), 2026年7月20日参照.
-[^19]: U.S. Environmental Protection Agency, Office of Inspector General, [Management Weaknesses Delayed Response to Flint Water Crisis](https://www.epa.gov/sites/production/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf), 2026年7月20日参照.
-[^20]: Rijkswaterstaat, [Room for the River](https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river), 2026年7月20日参照.
-[^21]: 国土交通省, [流域治水関連法](https://www.mlit.go.jp/river/kasen/ryuiki_hoan/index.html), 2026年7月20日参照.
-[^22]: 国土交通省北陸地方整備局 金沢河川国道事務所, [手取川「霞堤」が土木遺産に認定](https://www.hrr.mlit.go.jp/kanazawa/mb2_jigyo/river/dobokuisan/dobokuisan.html), 2026年7月20日参照.
+[^1]: Food and Agriculture Organization of the United Nations, [Traditional drainage techniques and the need for alternative approaches](https://www.fao.org/4/Y3796E/y3796e06.htm), 2026年7月20日参照. 乾燥地の灌漑で、排水不足から塩類集積が繰り返されたこと。
+[^2]: UNESCO World Heritage Centre, [Archaeological Ruins at Moenjodaro](https://whc.unesco.org/en/list/138/), 2026年7月20日参照. 井戸、浴場、排水路などの遺構と都市計画。
+[^3]: 国土交通省北陸地方整備局 金沢河川国道事務所, [手取川「霞堤」が土木遺産に認定](https://www.hrr.mlit.go.jp/kanazawa/mb2_jigyo/river/dobokuisan/dobokuisan.html), 2026年7月20日参照. 手取川に残る霞堤と、その働き。
+[^4]: 東京都水道局, [玉川上水の歴史](https://www.waterworks.metro.tokyo.lg.jp/kouhou/pr/tamagawa/rekishishiritai/rekishi), 2026年7月20日参照. 1654年の完成と、飲用・田畑・水車への分水。
+[^5]: 東京都水道局, [東京水道100年のあゆみ](https://www.waterworks.metro.tokyo.lg.jp/suidojigyo/torikumi/seisaku/pastplans/step21/02), 2026年7月20日参照. 木の管の水道の限界と、1898年の淀橋浄水場からの給水。
+[^6]: The National Archives (UK), [Coping with Cholera](https://www.nationalarchives.gov.uk/education/resources/coping-with-cholera/), 2026年7月20日参照. 19世紀のコレラ流行と、スノウの調査の史料。
+[^7]: UK Parliament, [Waste Water (Thames and Greater London)](https://hansard.parliament.uk/commons/2011-09-14/debates/11091482000004/WasteWater%28ThamesAndGreaterLondon%29), 2026年7月20日参照. バザルジェットの下水道が町の下流まで汚水を運んだこと。
+[^8]: 東京都下水道局, [令和5年版 事業概要 第2章 区部下水道](https://www.gesui.metro.tokyo.lg.jp/documents/d/gesui/r5_nenpo_3-pdf), 2026年7月20日参照. 神田下水が約4kmで中止になった経緯。
+[^9]: 東京都下水道局, [下水道の歴史](https://www.gesui.metro.tokyo.lg.jp/pr/kids/corner/history), 2026年7月20日参照. 1922年の三河島の処理場と、隅田川の花火大会の中止・再開時の普及率（22%、70%）。
+[^10]: Centers for Disease Control and Prevention, [Assessment of Inadequately Filtered Public Drinking Water — Washington, D.C., December 1993](https://www.cdc.gov/mmwr/preview/mmwrhtml/00032533.htm), 2026年7月20日参照. 1993年のろ過不良による濁度上昇と煮沸の呼びかけ。
+[^11]: Centers for Disease Control and Prevention, [History of Drinking Water Treatment](https://archive.cdc.gov/www_cdc_gov/healthywater/drinking/history.html), 2026年7月20日参照. 1908年からの継続的な塩素消毒と、腸チフスの減少。
+[^12]: U.S. Environmental Protection Agency, Office of Inspector General, [Management Weaknesses Delayed Response to Flint Water Crisis](https://www.epa.gov/sites/production/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf), 2026年7月20日参照. 鉛管の記録不足と腐食防止の中断、行政の対応の遅れ。
+[^13]: U.S. Environmental Protection Agency, [Combined Sewer Overflow Basics](https://www.epa.gov/npdes/combined-sewer-overflow-basics), 2026年7月20日参照. 合流式下水道が大雨のときに越流する仕組み。
+[^14]: 国土交通省関東地方整備局 荒川下流河川事務所, [荒川放水路の開削](https://www.ktr.mlit.go.jp/arage/arage00031.html), 2026年7月20日参照. 着工・通水・完成の年、長さと幅、計画流量の配分。
+[^15]: 国土交通省関東地方整備局 利根川水系砂防事務所, [昭和22年（1947）カスリーン台風](https://www.ktr.mlit.go.jp/tonesui/tonesui00033.html), 2026年7月20日参照. 1947年の堤防の決壊箇所と浸水面積。
+[^16]: U.S. Bureau of Reclamation, [Teton Dam History](https://www.usbr.gov/pn/snakeriver/dams/uppersnake/teton/index.html), 2026年7月20日参照. 1976年の決壊の流出量と死者数、その後の安全計画。流出量と死者数は、資料によってこれより大きい値もある。
+[^17]: U.S. Environmental Protection Agency, [About Cuyahoga River Area of Concern](https://19january2017snapshot.epa.gov/cuyahoga-river-aoc/about-cuyahoga-river-aoc_.html), 2026年7月20日参照. カヤホガ川の汚染と、繰り返された火災。
+[^18]: U.S. Environmental Protection Agency, [History of the Clean Water Act](https://www.epa.gov/laws-regulations/history-clean-water-act), 2026年7月20日参照. 1972年の改正による許可制、工業排水の基準、処理場への支援。
+[^19]: Ministry of the Environment, Government of Japan, [Conservation of Ground Environment](https://www.env.go.jp/en/water/wq/wemj/ground.html), 2026年7月20日参照. 東京・大阪の地盤沈下の経過と、揚水との関係。
+[^20]: 環境省, [大阪府 大阪平野 地盤環境情報令和6年度](https://www.env.go.jp/water/jiban/directory/27oosaka.html), 2026年7月20日参照. 大阪の沈下量と、1934年の室戸台風の高潮被害。
+[^21]: Rijkswaterstaat, [Room for the River](https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river), 2026年7月20日参照. 堤防の移設や水路の追加で、川へ場所を返す対策。
+[^22]: 国土交通省, [流域治水関連法](https://www.mlit.go.jp/river/kasen/ryuiki_hoan/index.html), 2026年7月20日参照. 流域の関係者が協働する流域治水の制度。
